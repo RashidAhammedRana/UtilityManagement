@@ -33,6 +33,30 @@
             DevExpress.DataAccess.Sql.QueryParameter queryParameter1 = new DevExpress.DataAccess.Sql.QueryParameter();
             DevExpress.DataAccess.Sql.QueryParameter queryParameter2 = new DevExpress.DataAccess.Sql.QueryParameter();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(rptTklUtilityMaster));
+            DevExpress.XtraReports.UI.XRSummary xrSummary1 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary2 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary3 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary4 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary5 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary6 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary7 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary8 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary9 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary10 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary11 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary12 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary13 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary14 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary15 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary16 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary17 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary18 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary19 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary20 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary21 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary22 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary23 = new DevExpress.XtraReports.UI.XRSummary();
+            DevExpress.XtraReports.UI.XRSummary xrSummary24 = new DevExpress.XtraReports.UI.XRSummary();
             this.sqlDataSource1 = new DevExpress.DataAccess.Sql.SqlDataSource(this.components);
             this.TopMargin = new DevExpress.XtraReports.UI.TopMarginBand();
             this.BottomMargin = new DevExpress.XtraReports.UI.BottomMarginBand();
@@ -1153,10 +1177,371 @@
             this.xrTableCell1082 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrTableCell1085 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrTableCell1088 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.ReportFooter = new DevExpress.XtraReports.UI.ReportFooterBand();
+            this.xrTable3 = new DevExpress.XtraReports.UI.XRTable();
+            this.xrTableRow5 = new DevExpress.XtraReports.UI.XRTableRow();
+            this.xrTableCell1093 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1094 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1095 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1096 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1097 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1098 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1099 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1100 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1101 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1102 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1103 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1104 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1105 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1106 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1107 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1108 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1109 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1110 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1111 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1112 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1113 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1114 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1115 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1116 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1117 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1118 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1119 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1120 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1121 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1122 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1123 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1124 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1125 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1126 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1127 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1128 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1129 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1130 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1131 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1132 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1133 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1134 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1135 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1136 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1137 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1138 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1139 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1140 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1141 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1142 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1143 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1144 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1145 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1146 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1147 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1148 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1149 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1150 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1151 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1152 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1153 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1154 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1155 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1156 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1157 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1158 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1159 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1160 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1161 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1162 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1163 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1164 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1165 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1166 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1167 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1168 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1169 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1170 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1171 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1172 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1173 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1174 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1175 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1176 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1177 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1178 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1179 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1180 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1181 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1182 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1183 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1184 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1185 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1186 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1187 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1188 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1189 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1190 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1191 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1192 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1193 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1194 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1195 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1196 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1197 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1198 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1199 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1200 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1201 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1202 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1203 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1204 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1205 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1206 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1207 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1208 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1209 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1210 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1211 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1212 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1213 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1214 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1215 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1216 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1217 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1218 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1219 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1220 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1221 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1222 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1223 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1224 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1225 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1226 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1227 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1228 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1229 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1230 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1231 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1232 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1233 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1234 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1235 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1236 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1237 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1238 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1239 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1240 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1241 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1242 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1243 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1244 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1245 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1246 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1247 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1248 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1249 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1250 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1251 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1252 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1253 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1254 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1255 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1256 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1257 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1258 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1259 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1260 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1261 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1262 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1263 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1264 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1265 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1266 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1267 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1268 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1269 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1270 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1271 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1272 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1273 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1274 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1275 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1276 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1277 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1278 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1279 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1280 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1281 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1282 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1283 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1284 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1285 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1286 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1287 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1288 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1289 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1290 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1291 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1292 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1293 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1294 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1295 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1296 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1297 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1298 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1299 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1300 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1301 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1302 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1303 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1304 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1305 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1306 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1307 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1308 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1309 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1310 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1311 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1312 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1313 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1314 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1315 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1316 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1317 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1318 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1319 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1320 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1321 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1322 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1323 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1324 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1325 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1326 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1327 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1328 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1329 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1330 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1331 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1332 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1333 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1334 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1335 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1336 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1337 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1338 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1339 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1340 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1341 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1342 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1343 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1344 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1345 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1346 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1347 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1348 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1349 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1350 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1351 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1352 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1353 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1354 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1355 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1356 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1357 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1358 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1359 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1360 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1361 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1362 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1363 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1364 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1365 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1366 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1367 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1368 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1369 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1370 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1371 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1372 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1373 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1374 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1375 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1376 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1377 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1378 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1379 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1380 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1381 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1382 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1383 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1384 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1385 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1386 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1387 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1388 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1389 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1390 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1391 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1392 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1393 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1394 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1395 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1396 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1397 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1398 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1399 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1400 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1401 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1402 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1403 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1404 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1405 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1406 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1407 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1408 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1409 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1410 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1411 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1412 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1413 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1414 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1415 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1416 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1417 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1418 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1419 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1420 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1421 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1422 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1423 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1424 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1425 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1426 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1427 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1428 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1429 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1430 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1431 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1432 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1433 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1434 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1435 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1436 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1437 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1438 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1439 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1440 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1441 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1442 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1443 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1444 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1445 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1446 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1447 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1448 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell1449 = new DevExpress.XtraReports.UI.XRTableCell();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTable2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTable1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.xrTable3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this)).BeginInit();
             // 
             // sqlDataSource1
@@ -1188,13 +1573,13 @@
             this.BottomMargin.Controls.AddRange(new DevExpress.XtraReports.UI.XRControl[] {
             this.pageInfo1,
             this.pageInfo2});
-            this.BottomMargin.HeightF = 46.93101F;
+            this.BottomMargin.HeightF = 53.59764F;
             this.BottomMargin.Name = "BottomMargin";
             // 
             // pageInfo1
             // 
             this.pageInfo1.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
-            this.pageInfo1.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.pageInfo1.LocationFloat = new DevExpress.Utils.PointFloat(0F, 8F);
             this.pageInfo1.Name = "pageInfo1";
             this.pageInfo1.Padding = new DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 100F);
             this.pageInfo1.PageInfo = DevExpress.XtraPrinting.PageInfo.DateTime;
@@ -1206,7 +1591,7 @@
             // pageInfo2
             // 
             this.pageInfo2.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
-            this.pageInfo2.LocationFloat = new DevExpress.Utils.PointFloat(200F, 0F);
+            this.pageInfo2.LocationFloat = new DevExpress.Utils.PointFloat(200F, 8F);
             this.pageInfo2.Name = "pageInfo2";
             this.pageInfo2.Padding = new DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 100F);
             this.pageInfo2.SizeF = new System.Drawing.SizeF(83F, 20F);
@@ -19076,6 +19461,7039 @@
             this.xrTableCell1088.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
             this.xrTableCell1088.Weight = 12.640741952147232D;
             // 
+            // ReportFooter
+            // 
+            this.ReportFooter.Controls.AddRange(new DevExpress.XtraReports.UI.XRControl[] {
+            this.xrTable3});
+            this.ReportFooter.HeightF = 24F;
+            this.ReportFooter.Name = "ReportFooter";
+            // 
+            // xrTable3
+            // 
+            this.xrTable3.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
+            | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTable3.BorderWidth = 0.5F;
+            this.xrTable3.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTable3.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrTable3.Name = "xrTable3";
+            this.xrTable3.Padding = new DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 96F);
+            this.xrTable3.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
+            this.xrTableRow5});
+            this.xrTable3.SizeF = new System.Drawing.SizeF(37933.07F, 20F);
+            this.xrTable3.StylePriority.UseBorders = false;
+            this.xrTable3.StylePriority.UseBorderWidth = false;
+            this.xrTable3.StylePriority.UseFont = false;
+            // 
+            // xrTableRow5
+            // 
+            this.xrTableRow5.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
+            this.xrTableCell1093,
+            this.xrTableCell1094,
+            this.xrTableCell1095,
+            this.xrTableCell1096,
+            this.xrTableCell1097,
+            this.xrTableCell1098,
+            this.xrTableCell1099,
+            this.xrTableCell1100,
+            this.xrTableCell1101,
+            this.xrTableCell1102,
+            this.xrTableCell1103,
+            this.xrTableCell1104,
+            this.xrTableCell1105,
+            this.xrTableCell1106,
+            this.xrTableCell1107,
+            this.xrTableCell1108,
+            this.xrTableCell1109,
+            this.xrTableCell1110,
+            this.xrTableCell1111,
+            this.xrTableCell1112,
+            this.xrTableCell1113,
+            this.xrTableCell1114,
+            this.xrTableCell1115,
+            this.xrTableCell1116,
+            this.xrTableCell1117,
+            this.xrTableCell1118,
+            this.xrTableCell1119,
+            this.xrTableCell1120,
+            this.xrTableCell1121,
+            this.xrTableCell1122,
+            this.xrTableCell1123,
+            this.xrTableCell1124,
+            this.xrTableCell1125,
+            this.xrTableCell1126,
+            this.xrTableCell1127,
+            this.xrTableCell1128,
+            this.xrTableCell1129,
+            this.xrTableCell1130,
+            this.xrTableCell1131,
+            this.xrTableCell1132,
+            this.xrTableCell1133,
+            this.xrTableCell1134,
+            this.xrTableCell1135,
+            this.xrTableCell1136,
+            this.xrTableCell1137,
+            this.xrTableCell1138,
+            this.xrTableCell1139,
+            this.xrTableCell1140,
+            this.xrTableCell1141,
+            this.xrTableCell1142,
+            this.xrTableCell1143,
+            this.xrTableCell1144,
+            this.xrTableCell1145,
+            this.xrTableCell1146,
+            this.xrTableCell1147,
+            this.xrTableCell1148,
+            this.xrTableCell1149,
+            this.xrTableCell1150,
+            this.xrTableCell1151,
+            this.xrTableCell1152,
+            this.xrTableCell1153,
+            this.xrTableCell1154,
+            this.xrTableCell1155,
+            this.xrTableCell1156,
+            this.xrTableCell1157,
+            this.xrTableCell1158,
+            this.xrTableCell1159,
+            this.xrTableCell1160,
+            this.xrTableCell1161,
+            this.xrTableCell1162,
+            this.xrTableCell1163,
+            this.xrTableCell1164,
+            this.xrTableCell1165,
+            this.xrTableCell1166,
+            this.xrTableCell1167,
+            this.xrTableCell1168,
+            this.xrTableCell1169,
+            this.xrTableCell1170,
+            this.xrTableCell1171,
+            this.xrTableCell1172,
+            this.xrTableCell1173,
+            this.xrTableCell1174,
+            this.xrTableCell1175,
+            this.xrTableCell1176,
+            this.xrTableCell1177,
+            this.xrTableCell1178,
+            this.xrTableCell1179,
+            this.xrTableCell1180,
+            this.xrTableCell1181,
+            this.xrTableCell1182,
+            this.xrTableCell1183,
+            this.xrTableCell1184,
+            this.xrTableCell1185,
+            this.xrTableCell1186,
+            this.xrTableCell1187,
+            this.xrTableCell1188,
+            this.xrTableCell1189,
+            this.xrTableCell1190,
+            this.xrTableCell1191,
+            this.xrTableCell1192,
+            this.xrTableCell1193,
+            this.xrTableCell1194,
+            this.xrTableCell1195,
+            this.xrTableCell1196,
+            this.xrTableCell1197,
+            this.xrTableCell1198,
+            this.xrTableCell1199,
+            this.xrTableCell1200,
+            this.xrTableCell1201,
+            this.xrTableCell1202,
+            this.xrTableCell1203,
+            this.xrTableCell1204,
+            this.xrTableCell1205,
+            this.xrTableCell1206,
+            this.xrTableCell1207,
+            this.xrTableCell1208,
+            this.xrTableCell1209,
+            this.xrTableCell1210,
+            this.xrTableCell1211,
+            this.xrTableCell1212,
+            this.xrTableCell1213,
+            this.xrTableCell1214,
+            this.xrTableCell1215,
+            this.xrTableCell1216,
+            this.xrTableCell1217,
+            this.xrTableCell1218,
+            this.xrTableCell1219,
+            this.xrTableCell1220,
+            this.xrTableCell1221,
+            this.xrTableCell1222,
+            this.xrTableCell1223,
+            this.xrTableCell1224,
+            this.xrTableCell1225,
+            this.xrTableCell1226,
+            this.xrTableCell1227,
+            this.xrTableCell1228,
+            this.xrTableCell1229,
+            this.xrTableCell1230,
+            this.xrTableCell1231,
+            this.xrTableCell1232,
+            this.xrTableCell1233,
+            this.xrTableCell1234,
+            this.xrTableCell1235,
+            this.xrTableCell1236,
+            this.xrTableCell1237,
+            this.xrTableCell1238,
+            this.xrTableCell1239,
+            this.xrTableCell1240,
+            this.xrTableCell1241,
+            this.xrTableCell1242,
+            this.xrTableCell1243,
+            this.xrTableCell1244,
+            this.xrTableCell1245,
+            this.xrTableCell1246,
+            this.xrTableCell1247,
+            this.xrTableCell1248,
+            this.xrTableCell1249,
+            this.xrTableCell1250,
+            this.xrTableCell1251,
+            this.xrTableCell1252,
+            this.xrTableCell1253,
+            this.xrTableCell1254,
+            this.xrTableCell1255,
+            this.xrTableCell1256,
+            this.xrTableCell1257,
+            this.xrTableCell1258,
+            this.xrTableCell1259,
+            this.xrTableCell1260,
+            this.xrTableCell1261,
+            this.xrTableCell1262,
+            this.xrTableCell1263,
+            this.xrTableCell1264,
+            this.xrTableCell1265,
+            this.xrTableCell1266,
+            this.xrTableCell1267,
+            this.xrTableCell1268,
+            this.xrTableCell1269,
+            this.xrTableCell1270,
+            this.xrTableCell1271,
+            this.xrTableCell1272,
+            this.xrTableCell1273,
+            this.xrTableCell1274,
+            this.xrTableCell1275,
+            this.xrTableCell1276,
+            this.xrTableCell1277,
+            this.xrTableCell1278,
+            this.xrTableCell1279,
+            this.xrTableCell1280,
+            this.xrTableCell1281,
+            this.xrTableCell1282,
+            this.xrTableCell1283,
+            this.xrTableCell1284,
+            this.xrTableCell1285,
+            this.xrTableCell1286,
+            this.xrTableCell1287,
+            this.xrTableCell1288,
+            this.xrTableCell1289,
+            this.xrTableCell1290,
+            this.xrTableCell1291,
+            this.xrTableCell1292,
+            this.xrTableCell1293,
+            this.xrTableCell1294,
+            this.xrTableCell1295,
+            this.xrTableCell1296,
+            this.xrTableCell1297,
+            this.xrTableCell1298,
+            this.xrTableCell1299,
+            this.xrTableCell1300,
+            this.xrTableCell1301,
+            this.xrTableCell1302,
+            this.xrTableCell1303,
+            this.xrTableCell1304,
+            this.xrTableCell1305,
+            this.xrTableCell1306,
+            this.xrTableCell1307,
+            this.xrTableCell1308,
+            this.xrTableCell1309,
+            this.xrTableCell1310,
+            this.xrTableCell1311,
+            this.xrTableCell1312,
+            this.xrTableCell1313,
+            this.xrTableCell1314,
+            this.xrTableCell1315,
+            this.xrTableCell1316,
+            this.xrTableCell1317,
+            this.xrTableCell1318,
+            this.xrTableCell1319,
+            this.xrTableCell1320,
+            this.xrTableCell1321,
+            this.xrTableCell1322,
+            this.xrTableCell1323,
+            this.xrTableCell1324,
+            this.xrTableCell1325,
+            this.xrTableCell1326,
+            this.xrTableCell1327,
+            this.xrTableCell1328,
+            this.xrTableCell1329,
+            this.xrTableCell1330,
+            this.xrTableCell1331,
+            this.xrTableCell1332,
+            this.xrTableCell1333,
+            this.xrTableCell1334,
+            this.xrTableCell1335,
+            this.xrTableCell1336,
+            this.xrTableCell1337,
+            this.xrTableCell1338,
+            this.xrTableCell1339,
+            this.xrTableCell1340,
+            this.xrTableCell1341,
+            this.xrTableCell1342,
+            this.xrTableCell1343,
+            this.xrTableCell1344,
+            this.xrTableCell1345,
+            this.xrTableCell1346,
+            this.xrTableCell1347,
+            this.xrTableCell1348,
+            this.xrTableCell1349,
+            this.xrTableCell1350,
+            this.xrTableCell1351,
+            this.xrTableCell1352,
+            this.xrTableCell1353,
+            this.xrTableCell1354,
+            this.xrTableCell1355,
+            this.xrTableCell1356,
+            this.xrTableCell1357,
+            this.xrTableCell1358,
+            this.xrTableCell1359,
+            this.xrTableCell1360,
+            this.xrTableCell1361,
+            this.xrTableCell1362,
+            this.xrTableCell1363,
+            this.xrTableCell1364,
+            this.xrTableCell1365,
+            this.xrTableCell1366,
+            this.xrTableCell1367,
+            this.xrTableCell1368,
+            this.xrTableCell1369,
+            this.xrTableCell1370,
+            this.xrTableCell1371,
+            this.xrTableCell1372,
+            this.xrTableCell1373,
+            this.xrTableCell1374,
+            this.xrTableCell1375,
+            this.xrTableCell1376,
+            this.xrTableCell1377,
+            this.xrTableCell1378,
+            this.xrTableCell1379,
+            this.xrTableCell1380,
+            this.xrTableCell1381,
+            this.xrTableCell1382,
+            this.xrTableCell1383,
+            this.xrTableCell1384,
+            this.xrTableCell1385,
+            this.xrTableCell1386,
+            this.xrTableCell1387,
+            this.xrTableCell1388,
+            this.xrTableCell1389,
+            this.xrTableCell1390,
+            this.xrTableCell1391,
+            this.xrTableCell1392,
+            this.xrTableCell1393,
+            this.xrTableCell1394,
+            this.xrTableCell1395,
+            this.xrTableCell1396,
+            this.xrTableCell1397,
+            this.xrTableCell1398,
+            this.xrTableCell1399,
+            this.xrTableCell1400,
+            this.xrTableCell1401,
+            this.xrTableCell1402,
+            this.xrTableCell1403,
+            this.xrTableCell1404,
+            this.xrTableCell1405,
+            this.xrTableCell1406,
+            this.xrTableCell1407,
+            this.xrTableCell1408,
+            this.xrTableCell1409,
+            this.xrTableCell1410,
+            this.xrTableCell1411,
+            this.xrTableCell1412,
+            this.xrTableCell1413,
+            this.xrTableCell1414,
+            this.xrTableCell1415,
+            this.xrTableCell1416,
+            this.xrTableCell1417,
+            this.xrTableCell1418,
+            this.xrTableCell1419,
+            this.xrTableCell1420,
+            this.xrTableCell1421,
+            this.xrTableCell1422,
+            this.xrTableCell1423,
+            this.xrTableCell1424,
+            this.xrTableCell1425,
+            this.xrTableCell1426,
+            this.xrTableCell1427,
+            this.xrTableCell1428,
+            this.xrTableCell1429,
+            this.xrTableCell1430,
+            this.xrTableCell1431,
+            this.xrTableCell1432,
+            this.xrTableCell1433,
+            this.xrTableCell1434,
+            this.xrTableCell1435,
+            this.xrTableCell1436,
+            this.xrTableCell1437,
+            this.xrTableCell1438,
+            this.xrTableCell1439,
+            this.xrTableCell1440,
+            this.xrTableCell1441,
+            this.xrTableCell1442,
+            this.xrTableCell1443,
+            this.xrTableCell1444,
+            this.xrTableCell1445,
+            this.xrTableCell1446,
+            this.xrTableCell1447,
+            this.xrTableCell1448,
+            this.xrTableCell1449});
+            this.xrTableRow5.Name = "xrTableRow5";
+            this.xrTableRow5.Weight = 1D;
+            // 
+            // xrTableCell1093
+            // 
+            this.xrTableCell1093.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1093.BorderWidth = 1F;
+            this.xrTableCell1093.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1093.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1093.Multiline = true;
+            this.xrTableCell1093.Name = "xrTableCell1093";
+            this.xrTableCell1093.StylePriority.UseBorders = false;
+            this.xrTableCell1093.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1093.StylePriority.UseFont = false;
+            this.xrTableCell1093.StylePriority.UseForeColor = false;
+            this.xrTableCell1093.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1093.Text = "Avg./Daily :";
+            this.xrTableCell1093.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1093.TextFormatString = "{0:dd-MMM-yy}";
+            this.xrTableCell1093.Weight = 1D;
+            // 
+            // xrTableCell1094
+            // 
+            this.xrTableCell1094.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1094.BorderWidth = 1F;
+            this.xrTableCell1094.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_ELEC_GEN] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_ELEC_G" +
+                    "EN] != 0, [REB_ELEC_GEN], 0)) /\n    Sum(Iif([REB_ELEC_GEN] != 0, 1, 0))\n)")});
+            this.xrTableCell1094.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1094.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1094.Multiline = true;
+            this.xrTableCell1094.Name = "xrTableCell1094";
+            this.xrTableCell1094.StylePriority.UseBorders = false;
+            this.xrTableCell1094.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1094.StylePriority.UseFont = false;
+            this.xrTableCell1094.StylePriority.UseForeColor = false;
+            this.xrTableCell1094.StylePriority.UseTextAlignment = false;
+            xrSummary1.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1094.Summary = xrSummary1;
+            this.xrTableCell1094.Text = "xrTableCell3";
+            this.xrTableCell1094.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1094.TextFormatString = "{0:n0}";
+            this.xrTableCell1094.Weight = 1D;
+            // 
+            // xrTableCell1095
+            // 
+            this.xrTableCell1095.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1095.BorderWidth = 1F;
+            this.xrTableCell1095.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_RUN_HR] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_RUN_HR] " +
+                    "!= 0, [REB_RUN_HR], 0)) /\n    Sum(Iif([REB_RUN_HR] != 0, 1, 0))\n)")});
+            this.xrTableCell1095.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1095.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1095.Multiline = true;
+            this.xrTableCell1095.Name = "xrTableCell1095";
+            this.xrTableCell1095.StylePriority.UseBorders = false;
+            this.xrTableCell1095.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1095.StylePriority.UseFont = false;
+            this.xrTableCell1095.StylePriority.UseForeColor = false;
+            this.xrTableCell1095.StylePriority.UseTextAlignment = false;
+            xrSummary2.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1095.Summary = xrSummary2;
+            this.xrTableCell1095.Text = "xrTableCell4";
+            this.xrTableCell1095.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1095.TextFormatString = "{0:n2}";
+            this.xrTableCell1095.Weight = 1D;
+            // 
+            // xrTableCell1096
+            // 
+            this.xrTableCell1096.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1096.BorderWidth = 1F;
+            this.xrTableCell1096.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_BDT_KWH] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_BDT_KWH" +
+                    "] != 0, [REB_BDT_KWH], 0)) /\n    Sum(Iif([REB_BDT_KWH] != 0, 1, 0))\n)")});
+            this.xrTableCell1096.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1096.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1096.Multiline = true;
+            this.xrTableCell1096.Name = "xrTableCell1096";
+            this.xrTableCell1096.StylePriority.UseBorders = false;
+            this.xrTableCell1096.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1096.StylePriority.UseFont = false;
+            this.xrTableCell1096.StylePriority.UseForeColor = false;
+            this.xrTableCell1096.StylePriority.UseTextAlignment = false;
+            xrSummary3.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1096.Summary = xrSummary3;
+            this.xrTableCell1096.Text = "xrTableCell8";
+            this.xrTableCell1096.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1096.TextFormatString = "{0:n0}";
+            this.xrTableCell1096.Weight = 1D;
+            // 
+            // xrTableCell1097
+            // 
+            this.xrTableCell1097.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1097.BorderWidth = 1F;
+            this.xrTableCell1097.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_OT_CONSUMABLE] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_O" +
+                    "T_CONSUMABLE] != 0, [REB_OT_CONSUMABLE], 0)) /\n    Sum(Iif([REB_OT_CONSUMABLE] !" +
+                    "= 0, 1, 0))\n)")});
+            this.xrTableCell1097.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1097.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1097.Multiline = true;
+            this.xrTableCell1097.Name = "xrTableCell1097";
+            this.xrTableCell1097.StylePriority.UseBorders = false;
+            this.xrTableCell1097.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1097.StylePriority.UseFont = false;
+            this.xrTableCell1097.StylePriority.UseForeColor = false;
+            this.xrTableCell1097.StylePriority.UseTextAlignment = false;
+            xrSummary4.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1097.Summary = xrSummary4;
+            this.xrTableCell1097.Text = "xrTableCell10";
+            this.xrTableCell1097.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1097.TextFormatString = "{0:n0}";
+            this.xrTableCell1097.Weight = 1D;
+            // 
+            // xrTableCell1098
+            // 
+            this.xrTableCell1098.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1098.BorderWidth = 1F;
+            this.xrTableCell1098.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_TROUBLESHOOT] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_TR" +
+                    "OUBLESHOOT] != 0, [REB_TROUBLESHOOT], 0)) /\n    Sum(Iif([REB_TROUBLESHOOT] != 0," +
+                    " 1, 0))\n)")});
+            this.xrTableCell1098.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1098.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1098.Multiline = true;
+            this.xrTableCell1098.Name = "xrTableCell1098";
+            this.xrTableCell1098.StylePriority.UseBorders = false;
+            this.xrTableCell1098.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1098.StylePriority.UseFont = false;
+            this.xrTableCell1098.StylePriority.UseForeColor = false;
+            this.xrTableCell1098.StylePriority.UseTextAlignment = false;
+            xrSummary5.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1098.Summary = xrSummary5;
+            this.xrTableCell1098.Text = "xrTableCell12";
+            this.xrTableCell1098.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1098.TextFormatString = "{0:n0}";
+            this.xrTableCell1098.Weight = 1.1999993896484376D;
+            // 
+            // xrTableCell1099
+            // 
+            this.xrTableCell1099.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1099.BorderWidth = 1F;
+            this.xrTableCell1099.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_SERVICE_CHARGE] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_" +
+                    "SERVICE_CHARGE] != 0, [REB_SERVICE_CHARGE], 0)) /\n    Sum(Iif([REB_SERVICE_CHARG" +
+                    "E] != 0, 1, 0))\n)")});
+            this.xrTableCell1099.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1099.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1099.Multiline = true;
+            this.xrTableCell1099.Name = "xrTableCell1099";
+            this.xrTableCell1099.StylePriority.UseBorders = false;
+            this.xrTableCell1099.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1099.StylePriority.UseFont = false;
+            this.xrTableCell1099.StylePriority.UseForeColor = false;
+            this.xrTableCell1099.StylePriority.UseTextAlignment = false;
+            xrSummary6.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1099.Summary = xrSummary6;
+            this.xrTableCell1099.Text = "xrTableCell14";
+            this.xrTableCell1099.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1099.TextFormatString = "{0:n0}";
+            this.xrTableCell1099.Weight = 1.3000006103515627D;
+            // 
+            // xrTableCell1100
+            // 
+            this.xrTableCell1100.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1100.BorderWidth = 1F;
+            this.xrTableCell1100.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_TOTAL] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_TOTAL] !=" +
+                    " 0, [REB_TOTAL], 0)) /\n    Sum(Iif([REB_TOTAL] != 0, 1, 0))\n)")});
+            this.xrTableCell1100.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1100.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1100.Multiline = true;
+            this.xrTableCell1100.Name = "xrTableCell1100";
+            this.xrTableCell1100.StylePriority.UseBorders = false;
+            this.xrTableCell1100.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1100.StylePriority.UseFont = false;
+            this.xrTableCell1100.StylePriority.UseForeColor = false;
+            this.xrTableCell1100.StylePriority.UseTextAlignment = false;
+            xrSummary7.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1100.Summary = xrSummary7;
+            this.xrTableCell1100.Text = "xrTableCell16";
+            this.xrTableCell1100.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1100.TextFormatString = "{0:n0}";
+            this.xrTableCell1100.Weight = 1D;
+            // 
+            // xrTableCell1101
+            // 
+            this.xrTableCell1101.Borders = DevExpress.XtraPrinting.BorderSide.Top;
+            this.xrTableCell1101.BorderWidth = 1F;
+            this.xrTableCell1101.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([REB_TK_KWH] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([REB_TK_KWH] " +
+                    "!= 0, [REB_TK_KWH], 0)) /\n    Sum(Iif([REB_TK_KWH] != 0, 1, 0))\n)")});
+            this.xrTableCell1101.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1101.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1101.Multiline = true;
+            this.xrTableCell1101.Name = "xrTableCell1101";
+            this.xrTableCell1101.StylePriority.UseBorders = false;
+            this.xrTableCell1101.StylePriority.UseBorderWidth = false;
+            this.xrTableCell1101.StylePriority.UseFont = false;
+            this.xrTableCell1101.StylePriority.UseForeColor = false;
+            this.xrTableCell1101.StylePriority.UseTextAlignment = false;
+            xrSummary8.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1101.Summary = xrSummary8;
+            this.xrTableCell1101.Text = "xrTableCell18";
+            this.xrTableCell1101.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1101.TextFormatString = "{0:n2}";
+            this.xrTableCell1101.Weight = 0.99954498721955931D;
+            // 
+            // xrTableCell1102
+            // 
+            this.xrTableCell1102.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1102.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_CONSUMPTION_M] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01" +
+                    "_CONSUMPTION_M] != 0, [NG01_CONSUMPTION_M], 0)) /\n    Sum(Iif([NG01_CONSUMPTION_" +
+                    "M] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1102.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1102.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1102.Multiline = true;
+            this.xrTableCell1102.Name = "xrTableCell1102";
+            this.xrTableCell1102.StylePriority.UseBorders = false;
+            this.xrTableCell1102.StylePriority.UseFont = false;
+            this.xrTableCell1102.StylePriority.UseForeColor = false;
+            this.xrTableCell1102.StylePriority.UseTextAlignment = false;
+            xrSummary9.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1102.Summary = xrSummary9;
+            this.xrTableCell1102.Text = "xrTableCell20";
+            this.xrTableCell1102.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1102.TextFormatString = "{0:n0}";
+            this.xrTableCell1102.Weight = 1.0004550127804406D;
+            // 
+            // xrTableCell1103
+            // 
+            this.xrTableCell1103.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1103.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_CNG_CONSUMPTION] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG" +
+                    "01_CNG_CONSUMPTION] != 0, [NG01_CNG_CONSUMPTION], 0)) /\n    Sum(Iif([NG01_CNG_CO" +
+                    "NSUMPTION] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1103.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1103.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1103.Multiline = true;
+            this.xrTableCell1103.Name = "xrTableCell1103";
+            this.xrTableCell1103.StylePriority.UseBorders = false;
+            this.xrTableCell1103.StylePriority.UseFont = false;
+            this.xrTableCell1103.StylePriority.UseForeColor = false;
+            this.xrTableCell1103.StylePriority.UseTextAlignment = false;
+            xrSummary10.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1103.Summary = xrSummary10;
+            this.xrTableCell1103.Text = "xrTableCell25";
+            this.xrTableCell1103.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1103.TextFormatString = "{0:n0}";
+            this.xrTableCell1103.Weight = 1D;
+            // 
+            // xrTableCell1104
+            // 
+            this.xrTableCell1104.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1104.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_E_GENERATION] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_" +
+                    "E_GENERATION] != 0, [NG01_E_GENERATION], 0)) /\n    Sum(Iif([NG01_E_GENERATION] !" +
+                    "= 0, 1, 0))\n)\n")});
+            this.xrTableCell1104.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1104.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1104.Multiline = true;
+            this.xrTableCell1104.Name = "xrTableCell1104";
+            this.xrTableCell1104.StylePriority.UseBorders = false;
+            this.xrTableCell1104.StylePriority.UseFont = false;
+            this.xrTableCell1104.StylePriority.UseForeColor = false;
+            this.xrTableCell1104.StylePriority.UseTextAlignment = false;
+            xrSummary11.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1104.Summary = xrSummary11;
+            this.xrTableCell1104.Text = "xrTableCell27";
+            this.xrTableCell1104.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1104.TextFormatString = "{0:n0}";
+            this.xrTableCell1104.Weight = 1D;
+            // 
+            // xrTableCell1105
+            // 
+            this.xrTableCell1105.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1105.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_RUNNING_HR] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_RU" +
+                    "NNING_HR] != 0, [NG01_RUNNING_HR], 0)) /\n    Sum(Iif([NG01_RUNNING_HR] != 0, 1, " +
+                    "0))\n)\n")});
+            this.xrTableCell1105.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1105.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1105.Multiline = true;
+            this.xrTableCell1105.Name = "xrTableCell1105";
+            this.xrTableCell1105.StylePriority.UseBorders = false;
+            this.xrTableCell1105.StylePriority.UseFont = false;
+            this.xrTableCell1105.StylePriority.UseForeColor = false;
+            this.xrTableCell1105.StylePriority.UseTextAlignment = false;
+            xrSummary12.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1105.Summary = xrSummary12;
+            this.xrTableCell1105.Text = "xrTableCell29";
+            this.xrTableCell1105.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1105.TextFormatString = "{0:n2}";
+            this.xrTableCell1105.Weight = 1D;
+            // 
+            // xrTableCell1106
+            // 
+            this.xrTableCell1106.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1106.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_CONSUMPTION_HR] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG0" +
+                    "1_CONSUMPTION_HR] != 0, [NG01_CONSUMPTION_HR], 0)) /\n    Sum(Iif([NG01_CONSUMPTI" +
+                    "ON_HR] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1106.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1106.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1106.Multiline = true;
+            this.xrTableCell1106.Name = "xrTableCell1106";
+            this.xrTableCell1106.StylePriority.UseBorders = false;
+            this.xrTableCell1106.StylePriority.UseFont = false;
+            this.xrTableCell1106.StylePriority.UseForeColor = false;
+            this.xrTableCell1106.StylePriority.UseTextAlignment = false;
+            xrSummary13.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1106.Summary = xrSummary13;
+            this.xrTableCell1106.Text = "xrTableCell31";
+            this.xrTableCell1106.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1106.TextFormatString = "{0:n0}";
+            this.xrTableCell1106.Weight = 1D;
+            // 
+            // xrTableCell1107
+            // 
+            this.xrTableCell1107.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1107.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_CONSUMPTION_KWH] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG" +
+                    "01_CONSUMPTION_KWH] != 0, [NG01_CONSUMPTION_KWH], 0)) /\n    Sum(Iif([NG01_CONSUM" +
+                    "PTION_KWH] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1107.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1107.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1107.Multiline = true;
+            this.xrTableCell1107.Name = "xrTableCell1107";
+            this.xrTableCell1107.StylePriority.UseBorders = false;
+            this.xrTableCell1107.StylePriority.UseFont = false;
+            this.xrTableCell1107.StylePriority.UseForeColor = false;
+            this.xrTableCell1107.StylePriority.UseTextAlignment = false;
+            xrSummary14.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1107.Summary = xrSummary14;
+            this.xrTableCell1107.Text = "xrTableCell33";
+            this.xrTableCell1107.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1107.TextFormatString = "{0:n2}";
+            this.xrTableCell1107.Weight = 1.25D;
+            // 
+            // xrTableCell1108
+            // 
+            this.xrTableCell1108.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1108.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_KWH_UNIT] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_KWH_" +
+                    "UNIT] != 0, [NG01_KWH_UNIT], 0)) /\n    Sum(Iif([NG01_KWH_UNIT] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1108.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1108.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1108.Multiline = true;
+            this.xrTableCell1108.Name = "xrTableCell1108";
+            this.xrTableCell1108.StylePriority.UseBorders = false;
+            this.xrTableCell1108.StylePriority.UseFont = false;
+            this.xrTableCell1108.StylePriority.UseForeColor = false;
+            this.xrTableCell1108.StylePriority.UseTextAlignment = false;
+            xrSummary15.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1108.Summary = xrSummary15;
+            this.xrTableCell1108.Text = "xrTableCell35";
+            this.xrTableCell1108.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1108.TextFormatString = "{0:n2}";
+            this.xrTableCell1108.Weight = 1.6000012207031249D;
+            // 
+            // xrTableCell1109
+            // 
+            this.xrTableCell1109.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1109.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_LUB_OIL] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_LUB_O" +
+                    "IL] != 0, [NG01_LUB_OIL], 0)) /\n    Sum(Iif([NG01_LUB_OIL] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1109.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1109.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1109.Multiline = true;
+            this.xrTableCell1109.Name = "xrTableCell1109";
+            this.xrTableCell1109.StylePriority.UseBorders = false;
+            this.xrTableCell1109.StylePriority.UseFont = false;
+            this.xrTableCell1109.StylePriority.UseForeColor = false;
+            this.xrTableCell1109.StylePriority.UseTextAlignment = false;
+            xrSummary16.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1109.Summary = xrSummary16;
+            this.xrTableCell1109.Text = "xrTableCell37";
+            this.xrTableCell1109.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1109.TextFormatString = "{0:n0}";
+            this.xrTableCell1109.Weight = 1D;
+            // 
+            // xrTableCell1110
+            // 
+            this.xrTableCell1110.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1110.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_TK_M] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_TK_M] !=" +
+                    " 0, [NG01_TK_M], 0)) /\n    Sum(Iif([NG01_TK_M] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1110.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1110.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1110.Multiline = true;
+            this.xrTableCell1110.Name = "xrTableCell1110";
+            this.xrTableCell1110.StylePriority.UseBorders = false;
+            this.xrTableCell1110.StylePriority.UseFont = false;
+            this.xrTableCell1110.StylePriority.UseForeColor = false;
+            this.xrTableCell1110.StylePriority.UseTextAlignment = false;
+            xrSummary17.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1110.Summary = xrSummary17;
+            this.xrTableCell1110.Text = "xrTableCell39";
+            this.xrTableCell1110.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1110.TextFormatString = "{0:n0}";
+            this.xrTableCell1110.Weight = 1D;
+            // 
+            // xrTableCell1111
+            // 
+            this.xrTableCell1111.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1111.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_CHEMICAL_COST] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01" +
+                    "_CHEMICAL_COST] != 0, [NG01_CHEMICAL_COST], 0)) /\n    Sum(Iif([NG01_CHEMICAL_COS" +
+                    "T] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1111.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1111.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1111.Multiline = true;
+            this.xrTableCell1111.Name = "xrTableCell1111";
+            this.xrTableCell1111.StylePriority.UseBorders = false;
+            this.xrTableCell1111.StylePriority.UseFont = false;
+            this.xrTableCell1111.StylePriority.UseForeColor = false;
+            this.xrTableCell1111.StylePriority.UseTextAlignment = false;
+            xrSummary18.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1111.Summary = xrSummary18;
+            this.xrTableCell1111.Text = "xrTableCell41";
+            this.xrTableCell1111.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1111.TextFormatString = "{0:n0}";
+            this.xrTableCell1111.Weight = 1D;
+            // 
+            // xrTableCell1112
+            // 
+            this.xrTableCell1112.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1112.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_LUB_OIL_COST] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_" +
+                    "LUB_OIL_COST] != 0, [NG01_LUB_OIL_COST], 0)) /\n    Sum(Iif([NG01_LUB_OIL_COST] !" +
+                    "= 0, 1, 0))\n)\n")});
+            this.xrTableCell1112.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1112.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1112.Multiline = true;
+            this.xrTableCell1112.Name = "xrTableCell1112";
+            this.xrTableCell1112.StylePriority.UseBorders = false;
+            this.xrTableCell1112.StylePriority.UseFont = false;
+            this.xrTableCell1112.StylePriority.UseForeColor = false;
+            this.xrTableCell1112.StylePriority.UseTextAlignment = false;
+            xrSummary19.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1112.Summary = xrSummary19;
+            this.xrTableCell1112.Text = "xrTableCell43";
+            this.xrTableCell1112.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1112.TextFormatString = "{0:n0}";
+            this.xrTableCell1112.Weight = 1D;
+            // 
+            // xrTableCell1113
+            // 
+            this.xrTableCell1113.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1113.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_CNG_COST] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_CNG_" +
+                    "COST] != 0, [NG01_CNG_COST], 0)) /\n    Sum(Iif([NG01_CNG_COST] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1113.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1113.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1113.Multiline = true;
+            this.xrTableCell1113.Name = "xrTableCell1113";
+            this.xrTableCell1113.StylePriority.UseBorders = false;
+            this.xrTableCell1113.StylePriority.UseFont = false;
+            this.xrTableCell1113.StylePriority.UseForeColor = false;
+            this.xrTableCell1113.StylePriority.UseTextAlignment = false;
+            xrSummary20.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1113.Summary = xrSummary20;
+            this.xrTableCell1113.Text = "xrTableCell45";
+            this.xrTableCell1113.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1113.TextFormatString = "{0:n0}";
+            this.xrTableCell1113.Weight = 1D;
+            // 
+            // xrTableCell1114
+            // 
+            this.xrTableCell1114.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1114.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_TROUBLESHOOTING] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG" +
+                    "01_TROUBLESHOOTING] != 0, [NG01_TROUBLESHOOTING], 0)) /\n    Sum(Iif([NG01_TROUBL" +
+                    "ESHOOTING] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1114.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1114.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1114.Multiline = true;
+            this.xrTableCell1114.Name = "xrTableCell1114";
+            this.xrTableCell1114.StylePriority.UseBorders = false;
+            this.xrTableCell1114.StylePriority.UseFont = false;
+            this.xrTableCell1114.StylePriority.UseForeColor = false;
+            this.xrTableCell1114.StylePriority.UseTextAlignment = false;
+            xrSummary21.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1114.Summary = xrSummary21;
+            this.xrTableCell1114.Text = "xrTableCell47";
+            this.xrTableCell1114.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1114.TextFormatString = "{0:n0}";
+            this.xrTableCell1114.Weight = 1D;
+            // 
+            // xrTableCell1115
+            // 
+            this.xrTableCell1115.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1115.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_SERVICE_CHARGE] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG0" +
+                    "1_SERVICE_CHARGE] != 0, [NG01_SERVICE_CHARGE], 0)) /\n    Sum(Iif([NG01_SERVICE_C" +
+                    "HARGE] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1115.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1115.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1115.Multiline = true;
+            this.xrTableCell1115.Name = "xrTableCell1115";
+            this.xrTableCell1115.StylePriority.UseBorders = false;
+            this.xrTableCell1115.StylePriority.UseFont = false;
+            this.xrTableCell1115.StylePriority.UseForeColor = false;
+            this.xrTableCell1115.StylePriority.UseTextAlignment = false;
+            xrSummary22.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1115.Summary = xrSummary22;
+            this.xrTableCell1115.Text = "xrTableCell49";
+            this.xrTableCell1115.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1115.TextFormatString = "{0:n0}";
+            this.xrTableCell1115.Weight = 1D;
+            // 
+            // xrTableCell1116
+            // 
+            this.xrTableCell1116.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1116.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    Sum(Iif([NG01_TOTAL] != 0, 1, 0)) == 0,\n    0,\n    Sum(Iif([NG01_TOTAL] " +
+                    "!= 0, [NG01_TOTAL], 0)) /\n    Sum(Iif([NG01_TOTAL] != 0, 1, 0))\n)\n")});
+            this.xrTableCell1116.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1116.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1116.Multiline = true;
+            this.xrTableCell1116.Name = "xrTableCell1116";
+            this.xrTableCell1116.StylePriority.UseBorders = false;
+            this.xrTableCell1116.StylePriority.UseFont = false;
+            this.xrTableCell1116.StylePriority.UseForeColor = false;
+            this.xrTableCell1116.StylePriority.UseTextAlignment = false;
+            xrSummary23.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1116.Summary = xrSummary23;
+            this.xrTableCell1116.Text = "xrTableCell51";
+            this.xrTableCell1116.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1116.TextFormatString = "{0:n0}";
+            this.xrTableCell1116.Weight = 1D;
+            // 
+            // xrTableCell1117
+            // 
+            this.xrTableCell1117.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1117.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1117.ExpressionBindings"))});
+            this.xrTableCell1117.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
+            this.xrTableCell1117.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1117.Multiline = true;
+            this.xrTableCell1117.Name = "xrTableCell1117";
+            this.xrTableCell1117.StylePriority.UseBorders = false;
+            this.xrTableCell1117.StylePriority.UseFont = false;
+            this.xrTableCell1117.StylePriority.UseForeColor = false;
+            this.xrTableCell1117.StylePriority.UseTextAlignment = false;
+            xrSummary24.Running = DevExpress.XtraReports.UI.SummaryRunning.Report;
+            this.xrTableCell1117.Summary = xrSummary24;
+            this.xrTableCell1117.Text = "xrTableCell55";
+            this.xrTableCell1117.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1117.TextFormatString = "{0:n2}";
+            this.xrTableCell1117.Weight = 0.99872834456331572D;
+            // 
+            // xrTableCell1118
+            // 
+            this.xrTableCell1118.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1118.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_CONSUMPTION_M],0)")});
+            this.xrTableCell1118.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1118.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1118.Multiline = true;
+            this.xrTableCell1118.Name = "xrTableCell1118";
+            this.xrTableCell1118.StylePriority.UseBorders = false;
+            this.xrTableCell1118.StylePriority.UseFont = false;
+            this.xrTableCell1118.StylePriority.UseForeColor = false;
+            this.xrTableCell1118.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1118.Text = "xrTableCell56";
+            this.xrTableCell1118.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1118.TextFormatString = "{0:n0}";
+            this.xrTableCell1118.Weight = 1.0012716554366843D;
+            // 
+            // xrTableCell1119
+            // 
+            this.xrTableCell1119.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1119.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_CNG_CONSUMPTION],0)")});
+            this.xrTableCell1119.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1119.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1119.Multiline = true;
+            this.xrTableCell1119.Name = "xrTableCell1119";
+            this.xrTableCell1119.StylePriority.UseBorders = false;
+            this.xrTableCell1119.StylePriority.UseFont = false;
+            this.xrTableCell1119.StylePriority.UseForeColor = false;
+            this.xrTableCell1119.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1119.Text = "xrTableCell58";
+            this.xrTableCell1119.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1119.TextFormatString = "{0:n0}";
+            this.xrTableCell1119.Weight = 1D;
+            // 
+            // xrTableCell1120
+            // 
+            this.xrTableCell1120.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1120.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_E_GENERATION],0)")});
+            this.xrTableCell1120.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1120.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1120.Multiline = true;
+            this.xrTableCell1120.Name = "xrTableCell1120";
+            this.xrTableCell1120.StylePriority.UseBorders = false;
+            this.xrTableCell1120.StylePriority.UseFont = false;
+            this.xrTableCell1120.StylePriority.UseForeColor = false;
+            this.xrTableCell1120.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1120.Text = "xrTableCell60";
+            this.xrTableCell1120.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1120.TextFormatString = "{0:n0}";
+            this.xrTableCell1120.Weight = 1D;
+            // 
+            // xrTableCell1121
+            // 
+            this.xrTableCell1121.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1121.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_RUNNING_HR],0)")});
+            this.xrTableCell1121.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1121.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1121.Multiline = true;
+            this.xrTableCell1121.Name = "xrTableCell1121";
+            this.xrTableCell1121.StylePriority.UseBorders = false;
+            this.xrTableCell1121.StylePriority.UseFont = false;
+            this.xrTableCell1121.StylePriority.UseForeColor = false;
+            this.xrTableCell1121.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1121.Text = "xrTableCell62";
+            this.xrTableCell1121.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1121.TextFormatString = "{0:n2}";
+            this.xrTableCell1121.Weight = 1D;
+            // 
+            // xrTableCell1122
+            // 
+            this.xrTableCell1122.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1122.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_CONSUMPTION_HR],0)")});
+            this.xrTableCell1122.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1122.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1122.Multiline = true;
+            this.xrTableCell1122.Name = "xrTableCell1122";
+            this.xrTableCell1122.StylePriority.UseBorders = false;
+            this.xrTableCell1122.StylePriority.UseFont = false;
+            this.xrTableCell1122.StylePriority.UseForeColor = false;
+            this.xrTableCell1122.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1122.Text = "xrTableCell64";
+            this.xrTableCell1122.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1122.TextFormatString = "{0:n0}";
+            this.xrTableCell1122.Weight = 1D;
+            // 
+            // xrTableCell1123
+            // 
+            this.xrTableCell1123.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1123.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_CONSUMPTION_KWH],0)")});
+            this.xrTableCell1123.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1123.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1123.Multiline = true;
+            this.xrTableCell1123.Name = "xrTableCell1123";
+            this.xrTableCell1123.StylePriority.UseBorders = false;
+            this.xrTableCell1123.StylePriority.UseFont = false;
+            this.xrTableCell1123.StylePriority.UseForeColor = false;
+            this.xrTableCell1123.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1123.Text = "xrTableCell66";
+            this.xrTableCell1123.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1123.TextFormatString = "{0:n2}";
+            this.xrTableCell1123.Weight = 1.2499780364936437D;
+            // 
+            // xrTableCell1124
+            // 
+            this.xrTableCell1124.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1124.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_KWH_UNIT],0)")});
+            this.xrTableCell1124.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1124.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1124.Multiline = true;
+            this.xrTableCell1124.Name = "xrTableCell1124";
+            this.xrTableCell1124.StylePriority.UseBorders = false;
+            this.xrTableCell1124.StylePriority.UseFont = false;
+            this.xrTableCell1124.StylePriority.UseForeColor = false;
+            this.xrTableCell1124.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1124.Text = "xrTableCell68";
+            this.xrTableCell1124.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1124.TextFormatString = "{0:n2}";
+            this.xrTableCell1124.Weight = 1.5500000201315358D;
+            // 
+            // xrTableCell1125
+            // 
+            this.xrTableCell1125.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1125.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_LUB_OIL],0)")});
+            this.xrTableCell1125.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1125.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1125.Multiline = true;
+            this.xrTableCell1125.Name = "xrTableCell1125";
+            this.xrTableCell1125.StylePriority.UseBorders = false;
+            this.xrTableCell1125.StylePriority.UseFont = false;
+            this.xrTableCell1125.StylePriority.UseForeColor = false;
+            this.xrTableCell1125.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1125.Text = "xrTableCell70";
+            this.xrTableCell1125.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1125.TextFormatString = "{0:n0}";
+            this.xrTableCell1125.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1126
+            // 
+            this.xrTableCell1126.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1126.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_TK_M],0)")});
+            this.xrTableCell1126.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1126.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1126.Multiline = true;
+            this.xrTableCell1126.Name = "xrTableCell1126";
+            this.xrTableCell1126.StylePriority.UseBorders = false;
+            this.xrTableCell1126.StylePriority.UseFont = false;
+            this.xrTableCell1126.StylePriority.UseForeColor = false;
+            this.xrTableCell1126.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1126.Text = "xrTableCell72";
+            this.xrTableCell1126.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1126.TextFormatString = "{0:n0}";
+            this.xrTableCell1126.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1127
+            // 
+            this.xrTableCell1127.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1127.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_CHEMICAL_COST],0)")});
+            this.xrTableCell1127.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1127.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1127.Multiline = true;
+            this.xrTableCell1127.Name = "xrTableCell1127";
+            this.xrTableCell1127.StylePriority.UseBorders = false;
+            this.xrTableCell1127.StylePriority.UseFont = false;
+            this.xrTableCell1127.StylePriority.UseForeColor = false;
+            this.xrTableCell1127.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1127.Text = "xrTableCell74";
+            this.xrTableCell1127.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1127.TextFormatString = "{0:n0}";
+            this.xrTableCell1127.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1128
+            // 
+            this.xrTableCell1128.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1128.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_LUB_OIL_COST],0)")});
+            this.xrTableCell1128.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1128.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1128.Multiline = true;
+            this.xrTableCell1128.Name = "xrTableCell1128";
+            this.xrTableCell1128.StylePriority.UseBorders = false;
+            this.xrTableCell1128.StylePriority.UseFont = false;
+            this.xrTableCell1128.StylePriority.UseForeColor = false;
+            this.xrTableCell1128.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1128.Text = "xrTableCell76";
+            this.xrTableCell1128.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1128.TextFormatString = "{0:n0}";
+            this.xrTableCell1128.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1129
+            // 
+            this.xrTableCell1129.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1129.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_CNG_COST],0)")});
+            this.xrTableCell1129.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1129.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1129.Multiline = true;
+            this.xrTableCell1129.Name = "xrTableCell1129";
+            this.xrTableCell1129.StylePriority.UseBorders = false;
+            this.xrTableCell1129.StylePriority.UseFont = false;
+            this.xrTableCell1129.StylePriority.UseForeColor = false;
+            this.xrTableCell1129.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1129.Text = "xrTableCell78";
+            this.xrTableCell1129.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1129.TextFormatString = "{0:n0}";
+            this.xrTableCell1129.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1130
+            // 
+            this.xrTableCell1130.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1130.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_TROUBLESHOOTING],0)")});
+            this.xrTableCell1130.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1130.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1130.Multiline = true;
+            this.xrTableCell1130.Name = "xrTableCell1130";
+            this.xrTableCell1130.StylePriority.UseBorders = false;
+            this.xrTableCell1130.StylePriority.UseFont = false;
+            this.xrTableCell1130.StylePriority.UseForeColor = false;
+            this.xrTableCell1130.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1130.Text = "xrTableCell80";
+            this.xrTableCell1130.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1130.TextFormatString = "{0:n0}";
+            this.xrTableCell1130.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1131
+            // 
+            this.xrTableCell1131.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1131.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_SERVICE_CHARGE],0)")});
+            this.xrTableCell1131.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1131.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1131.Multiline = true;
+            this.xrTableCell1131.Name = "xrTableCell1131";
+            this.xrTableCell1131.StylePriority.UseBorders = false;
+            this.xrTableCell1131.StylePriority.UseFont = false;
+            this.xrTableCell1131.StylePriority.UseForeColor = false;
+            this.xrTableCell1131.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1131.Text = "xrTableCell82";
+            this.xrTableCell1131.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1131.TextFormatString = "{0:n0}";
+            this.xrTableCell1131.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1132
+            // 
+            this.xrTableCell1132.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1132.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG02_TOTAL],0)")});
+            this.xrTableCell1132.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1132.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1132.Multiline = true;
+            this.xrTableCell1132.Name = "xrTableCell1132";
+            this.xrTableCell1132.StylePriority.UseBorders = false;
+            this.xrTableCell1132.StylePriority.UseFont = false;
+            this.xrTableCell1132.StylePriority.UseForeColor = false;
+            this.xrTableCell1132.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1132.Text = "xrTableCell84";
+            this.xrTableCell1132.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1132.TextFormatString = "{0:n0}";
+            this.xrTableCell1132.Weight = 1.0020651055171228D;
+            // 
+            // xrTableCell1133
+            // 
+            this.xrTableCell1133.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1133.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "iif(\n    IsNull([NG02_E_GENERATION], 0) = 0,\n    0,\n    iif(\n        IsNull([NG02" +
+                    "_TOTAL], 0) = 0,\n        0,\n        [NG02_TOTAL] / [NG02_E_GENERATION]\n    )\n)\n")});
+            this.xrTableCell1133.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1133.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1133.Multiline = true;
+            this.xrTableCell1133.Name = "xrTableCell1133";
+            this.xrTableCell1133.StylePriority.UseBorders = false;
+            this.xrTableCell1133.StylePriority.UseFont = false;
+            this.xrTableCell1133.StylePriority.UseForeColor = false;
+            this.xrTableCell1133.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1133.Text = "xrTableCell86";
+            this.xrTableCell1133.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1133.TextFormatString = "{0:n2}";
+            this.xrTableCell1133.Weight = 0.99793489561069493D;
+            // 
+            // xrTableCell1134
+            // 
+            this.xrTableCell1134.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1134.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_CONSUMPTION_M]")});
+            this.xrTableCell1134.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1134.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1134.Multiline = true;
+            this.xrTableCell1134.Name = "xrTableCell1134";
+            this.xrTableCell1134.StylePriority.UseBorders = false;
+            this.xrTableCell1134.StylePriority.UseFont = false;
+            this.xrTableCell1134.StylePriority.UseForeColor = false;
+            this.xrTableCell1134.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1134.Text = "xrTableCell90";
+            this.xrTableCell1134.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1134.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1135
+            // 
+            this.xrTableCell1135.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1135.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_CNG_CONSUMPTION]")});
+            this.xrTableCell1135.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1135.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1135.Multiline = true;
+            this.xrTableCell1135.Name = "xrTableCell1135";
+            this.xrTableCell1135.StylePriority.UseBorders = false;
+            this.xrTableCell1135.StylePriority.UseFont = false;
+            this.xrTableCell1135.StylePriority.UseForeColor = false;
+            this.xrTableCell1135.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1135.Text = "xrTableCell122";
+            this.xrTableCell1135.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1135.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1136
+            // 
+            this.xrTableCell1136.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1136.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_E_GENERATION]")});
+            this.xrTableCell1136.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1136.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1136.Multiline = true;
+            this.xrTableCell1136.Name = "xrTableCell1136";
+            this.xrTableCell1136.StylePriority.UseBorders = false;
+            this.xrTableCell1136.StylePriority.UseFont = false;
+            this.xrTableCell1136.StylePriority.UseForeColor = false;
+            this.xrTableCell1136.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1136.Text = "xrTableCell123";
+            this.xrTableCell1136.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1136.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1137
+            // 
+            this.xrTableCell1137.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1137.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_RUNNING_HR]")});
+            this.xrTableCell1137.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1137.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1137.Multiline = true;
+            this.xrTableCell1137.Name = "xrTableCell1137";
+            this.xrTableCell1137.StylePriority.UseBorders = false;
+            this.xrTableCell1137.StylePriority.UseFont = false;
+            this.xrTableCell1137.StylePriority.UseForeColor = false;
+            this.xrTableCell1137.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1137.Text = "xrTableCell124";
+            this.xrTableCell1137.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1137.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1138
+            // 
+            this.xrTableCell1138.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1138.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_CONSUMPTION_HR]")});
+            this.xrTableCell1138.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1138.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1138.Multiline = true;
+            this.xrTableCell1138.Name = "xrTableCell1138";
+            this.xrTableCell1138.StylePriority.UseBorders = false;
+            this.xrTableCell1138.StylePriority.UseFont = false;
+            this.xrTableCell1138.StylePriority.UseForeColor = false;
+            this.xrTableCell1138.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1138.Text = "xrTableCell125";
+            this.xrTableCell1138.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1138.Weight = 1.0000000005639089D;
+            // 
+            // xrTableCell1139
+            // 
+            this.xrTableCell1139.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1139.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_CONSUMPTION_KWH]")});
+            this.xrTableCell1139.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1139.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1139.Multiline = true;
+            this.xrTableCell1139.Name = "xrTableCell1139";
+            this.xrTableCell1139.StylePriority.UseBorders = false;
+            this.xrTableCell1139.StylePriority.UseFont = false;
+            this.xrTableCell1139.StylePriority.UseForeColor = false;
+            this.xrTableCell1139.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1139.Text = "xrTableCell126";
+            this.xrTableCell1139.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1139.Weight = 1.2499560492353581D;
+            // 
+            // xrTableCell1140
+            // 
+            this.xrTableCell1140.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1140.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_KWH_UNIT]")});
+            this.xrTableCell1140.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1140.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1140.Multiline = true;
+            this.xrTableCell1140.Name = "xrTableCell1140";
+            this.xrTableCell1140.StylePriority.UseBorders = false;
+            this.xrTableCell1140.StylePriority.UseFont = false;
+            this.xrTableCell1140.StylePriority.UseForeColor = false;
+            this.xrTableCell1140.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1140.Text = "xrTableCell127";
+            this.xrTableCell1140.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1140.Weight = 1.5999951038382036D;
+            // 
+            // xrTableCell1141
+            // 
+            this.xrTableCell1141.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1141.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_LUB_OIL]")});
+            this.xrTableCell1141.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1141.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1141.Multiline = true;
+            this.xrTableCell1141.Name = "xrTableCell1141";
+            this.xrTableCell1141.StylePriority.UseBorders = false;
+            this.xrTableCell1141.StylePriority.UseFont = false;
+            this.xrTableCell1141.StylePriority.UseForeColor = false;
+            this.xrTableCell1141.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1141.Text = "xrTableCell128";
+            this.xrTableCell1141.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1141.Weight = 0.90004883033768213D;
+            // 
+            // xrTableCell1142
+            // 
+            this.xrTableCell1142.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1142.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_TK_M]")});
+            this.xrTableCell1142.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1142.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1142.Multiline = true;
+            this.xrTableCell1142.Name = "xrTableCell1142";
+            this.xrTableCell1142.StylePriority.UseBorders = false;
+            this.xrTableCell1142.StylePriority.UseFont = false;
+            this.xrTableCell1142.StylePriority.UseForeColor = false;
+            this.xrTableCell1142.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1142.Text = "xrTableCell129";
+            this.xrTableCell1142.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1142.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1143
+            // 
+            this.xrTableCell1143.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1143.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_CHEMICAL_COST]")});
+            this.xrTableCell1143.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1143.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1143.Multiline = true;
+            this.xrTableCell1143.Name = "xrTableCell1143";
+            this.xrTableCell1143.StylePriority.UseBorders = false;
+            this.xrTableCell1143.StylePriority.UseFont = false;
+            this.xrTableCell1143.StylePriority.UseForeColor = false;
+            this.xrTableCell1143.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1143.Text = "xrTableCell130";
+            this.xrTableCell1143.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1143.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1144
+            // 
+            this.xrTableCell1144.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1144.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_LUB_OIL_COST]")});
+            this.xrTableCell1144.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1144.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1144.Multiline = true;
+            this.xrTableCell1144.Name = "xrTableCell1144";
+            this.xrTableCell1144.StylePriority.UseBorders = false;
+            this.xrTableCell1144.StylePriority.UseFont = false;
+            this.xrTableCell1144.StylePriority.UseForeColor = false;
+            this.xrTableCell1144.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1144.Text = "xrTableCell131";
+            this.xrTableCell1144.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1144.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1145
+            // 
+            this.xrTableCell1145.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1145.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_CNG_COST]")});
+            this.xrTableCell1145.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1145.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1145.Multiline = true;
+            this.xrTableCell1145.Name = "xrTableCell1145";
+            this.xrTableCell1145.StylePriority.UseBorders = false;
+            this.xrTableCell1145.StylePriority.UseFont = false;
+            this.xrTableCell1145.StylePriority.UseForeColor = false;
+            this.xrTableCell1145.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1145.Text = "xrTableCell132";
+            this.xrTableCell1145.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1145.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1146
+            // 
+            this.xrTableCell1146.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1146.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_TROUBLESHOOTING]")});
+            this.xrTableCell1146.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1146.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1146.Multiline = true;
+            this.xrTableCell1146.Name = "xrTableCell1146";
+            this.xrTableCell1146.StylePriority.UseBorders = false;
+            this.xrTableCell1146.StylePriority.UseFont = false;
+            this.xrTableCell1146.StylePriority.UseForeColor = false;
+            this.xrTableCell1146.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1146.Text = "xrTableCell133";
+            this.xrTableCell1146.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1146.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1147
+            // 
+            this.xrTableCell1147.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1147.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_SERVICE_CHARGE]")});
+            this.xrTableCell1147.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1147.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1147.Multiline = true;
+            this.xrTableCell1147.Name = "xrTableCell1147";
+            this.xrTableCell1147.StylePriority.UseBorders = false;
+            this.xrTableCell1147.StylePriority.UseFont = false;
+            this.xrTableCell1147.StylePriority.UseForeColor = false;
+            this.xrTableCell1147.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1147.Text = "xrTableCell134";
+            this.xrTableCell1147.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1147.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1148
+            // 
+            this.xrTableCell1148.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1148.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[NG03_TOTAL]")});
+            this.xrTableCell1148.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1148.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1148.Multiline = true;
+            this.xrTableCell1148.Name = "xrTableCell1148";
+            this.xrTableCell1148.StylePriority.UseBorders = false;
+            this.xrTableCell1148.StylePriority.UseFont = false;
+            this.xrTableCell1148.StylePriority.UseForeColor = false;
+            this.xrTableCell1148.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1148.Text = "xrTableCell135";
+            this.xrTableCell1148.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1148.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1149
+            // 
+            this.xrTableCell1149.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1149.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "iif(\n    IsNull([NG03_E_GENERATION], 0) = 0,\n    0,\n    iif(\n        IsNull([NG03" +
+                    "_TOTAL], 0) = 0,\n        0,\n        [NG03_TOTAL] / [NG03_E_GENERATION]\n    )\n)\n")});
+            this.xrTableCell1149.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1149.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1149.Multiline = true;
+            this.xrTableCell1149.Name = "xrTableCell1149";
+            this.xrTableCell1149.StylePriority.UseBorders = false;
+            this.xrTableCell1149.StylePriority.UseFont = false;
+            this.xrTableCell1149.StylePriority.UseForeColor = false;
+            this.xrTableCell1149.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1149.Text = "xrTableCell136";
+            this.xrTableCell1149.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1149.TextFormatString = "{0:n2}";
+            this.xrTableCell1149.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1150
+            // 
+            this.xrTableCell1150.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1150.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_DIESEL_CONSUMPTION_LTR],0)")});
+            this.xrTableCell1150.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1150.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1150.Multiline = true;
+            this.xrTableCell1150.Name = "xrTableCell1150";
+            this.xrTableCell1150.StylePriority.UseBorders = false;
+            this.xrTableCell1150.StylePriority.UseFont = false;
+            this.xrTableCell1150.StylePriority.UseForeColor = false;
+            this.xrTableCell1150.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1150.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1150.TextFormatString = "{0:n0}";
+            this.xrTableCell1150.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1151
+            // 
+            this.xrTableCell1151.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1151.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_ELECTRICITY_GENERATION_KWH],0)")});
+            this.xrTableCell1151.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1151.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1151.Multiline = true;
+            this.xrTableCell1151.Name = "xrTableCell1151";
+            this.xrTableCell1151.StylePriority.UseBorders = false;
+            this.xrTableCell1151.StylePriority.UseFont = false;
+            this.xrTableCell1151.StylePriority.UseForeColor = false;
+            this.xrTableCell1151.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1151.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1151.TextFormatString = "{0:n0}";
+            this.xrTableCell1151.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1152
+            // 
+            this.xrTableCell1152.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1152.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_RUNNING_HR],0)")});
+            this.xrTableCell1152.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1152.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1152.Multiline = true;
+            this.xrTableCell1152.Name = "xrTableCell1152";
+            this.xrTableCell1152.StylePriority.UseBorders = false;
+            this.xrTableCell1152.StylePriority.UseFont = false;
+            this.xrTableCell1152.StylePriority.UseForeColor = false;
+            this.xrTableCell1152.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1152.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1152.TextFormatString = "{0:n2}";
+            this.xrTableCell1152.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1153
+            // 
+            this.xrTableCell1153.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1153.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_DIESEL_CONSUMPTION_HR],0)")});
+            this.xrTableCell1153.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1153.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1153.Multiline = true;
+            this.xrTableCell1153.Name = "xrTableCell1153";
+            this.xrTableCell1153.StylePriority.UseBorders = false;
+            this.xrTableCell1153.StylePriority.UseFont = false;
+            this.xrTableCell1153.StylePriority.UseForeColor = false;
+            this.xrTableCell1153.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1153.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1153.TextFormatString = "{0:n0}";
+            this.xrTableCell1153.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1154
+            // 
+            this.xrTableCell1154.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1154.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_DIESEL_CONSUMPTION_KWH],0)")});
+            this.xrTableCell1154.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1154.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1154.Multiline = true;
+            this.xrTableCell1154.Name = "xrTableCell1154";
+            this.xrTableCell1154.StylePriority.UseBorders = false;
+            this.xrTableCell1154.StylePriority.UseFont = false;
+            this.xrTableCell1154.StylePriority.UseForeColor = false;
+            this.xrTableCell1154.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1154.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1154.TextFormatString = "{0:n2}";
+            this.xrTableCell1154.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1155
+            // 
+            this.xrTableCell1155.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1155.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_LUB_OIL_CONSUMPTION],0)")});
+            this.xrTableCell1155.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1155.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1155.Multiline = true;
+            this.xrTableCell1155.Name = "xrTableCell1155";
+            this.xrTableCell1155.StylePriority.UseBorders = false;
+            this.xrTableCell1155.StylePriority.UseFont = false;
+            this.xrTableCell1155.StylePriority.UseForeColor = false;
+            this.xrTableCell1155.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1155.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1155.TextFormatString = "{0:n0}";
+            this.xrTableCell1155.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1156
+            // 
+            this.xrTableCell1156.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1156.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_DIESEL_TK_LTR],0)")});
+            this.xrTableCell1156.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1156.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1156.Multiline = true;
+            this.xrTableCell1156.Name = "xrTableCell1156";
+            this.xrTableCell1156.StylePriority.UseBorders = false;
+            this.xrTableCell1156.StylePriority.UseFont = false;
+            this.xrTableCell1156.StylePriority.UseForeColor = false;
+            this.xrTableCell1156.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1156.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1156.TextFormatString = "{0:n0}";
+            this.xrTableCell1156.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1157
+            // 
+            this.xrTableCell1157.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1157.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_CHEMICAL],0)")});
+            this.xrTableCell1157.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1157.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1157.Multiline = true;
+            this.xrTableCell1157.Name = "xrTableCell1157";
+            this.xrTableCell1157.StylePriority.UseBorders = false;
+            this.xrTableCell1157.StylePriority.UseFont = false;
+            this.xrTableCell1157.StylePriority.UseForeColor = false;
+            this.xrTableCell1157.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1157.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1157.TextFormatString = "{0:n0}";
+            this.xrTableCell1157.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1158
+            // 
+            this.xrTableCell1158.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1158.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_OTHERS_CONSUMABLE],0)")});
+            this.xrTableCell1158.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1158.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1158.Multiline = true;
+            this.xrTableCell1158.Name = "xrTableCell1158";
+            this.xrTableCell1158.StylePriority.UseBorders = false;
+            this.xrTableCell1158.StylePriority.UseFont = false;
+            this.xrTableCell1158.StylePriority.UseForeColor = false;
+            this.xrTableCell1158.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1158.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1158.TextFormatString = "{0:n0}";
+            this.xrTableCell1158.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1159
+            // 
+            this.xrTableCell1159.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1159.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_TROUBLESHOOTING],0)")});
+            this.xrTableCell1159.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1159.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1159.Multiline = true;
+            this.xrTableCell1159.Name = "xrTableCell1159";
+            this.xrTableCell1159.StylePriority.UseBorders = false;
+            this.xrTableCell1159.StylePriority.UseFont = false;
+            this.xrTableCell1159.StylePriority.UseForeColor = false;
+            this.xrTableCell1159.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1159.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1159.TextFormatString = "{0:n0}";
+            this.xrTableCell1159.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1160
+            // 
+            this.xrTableCell1160.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1160.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_SERVICE_CHARGE],0)")});
+            this.xrTableCell1160.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1160.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1160.Multiline = true;
+            this.xrTableCell1160.Name = "xrTableCell1160";
+            this.xrTableCell1160.StylePriority.UseBorders = false;
+            this.xrTableCell1160.StylePriority.UseFont = false;
+            this.xrTableCell1160.StylePriority.UseForeColor = false;
+            this.xrTableCell1160.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1160.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1160.TextFormatString = "{0:n0}";
+            this.xrTableCell1160.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1161
+            // 
+            this.xrTableCell1161.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1161.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_TOTAL],0)")});
+            this.xrTableCell1161.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1161.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1161.Multiline = true;
+            this.xrTableCell1161.Name = "xrTableCell1161";
+            this.xrTableCell1161.StylePriority.UseBorders = false;
+            this.xrTableCell1161.StylePriority.UseFont = false;
+            this.xrTableCell1161.StylePriority.UseForeColor = false;
+            this.xrTableCell1161.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1161.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1161.TextFormatString = "{0:n0}";
+            this.xrTableCell1161.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1162
+            // 
+            this.xrTableCell1162.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1162.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_TK_KWH],0)")});
+            this.xrTableCell1162.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1162.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1162.Multiline = true;
+            this.xrTableCell1162.Name = "xrTableCell1162";
+            this.xrTableCell1162.StylePriority.UseBorders = false;
+            this.xrTableCell1162.StylePriority.UseFont = false;
+            this.xrTableCell1162.StylePriority.UseForeColor = false;
+            this.xrTableCell1162.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1162.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1162.TextFormatString = "{0:n2}";
+            this.xrTableCell1162.Weight = 0.99563511276870509D;
+            // 
+            // xrTableCell1163
+            // 
+            this.xrTableCell1163.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1163.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_DIESEL_CONSUMPTION_LTR],0)")});
+            this.xrTableCell1163.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1163.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1163.Multiline = true;
+            this.xrTableCell1163.Name = "xrTableCell1163";
+            this.xrTableCell1163.StylePriority.UseBorders = false;
+            this.xrTableCell1163.StylePriority.UseFont = false;
+            this.xrTableCell1163.StylePriority.UseForeColor = false;
+            this.xrTableCell1163.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1163.Text = "xrTableCell141";
+            this.xrTableCell1163.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1163.TextFormatString = "{0:n0}";
+            this.xrTableCell1163.Weight = 1.0044527782804775D;
+            // 
+            // xrTableCell1164
+            // 
+            this.xrTableCell1164.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1164.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_ELECTRICITY_GENERATION_KWH],0)")});
+            this.xrTableCell1164.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1164.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1164.Multiline = true;
+            this.xrTableCell1164.Name = "xrTableCell1164";
+            this.xrTableCell1164.StylePriority.UseBorders = false;
+            this.xrTableCell1164.StylePriority.UseFont = false;
+            this.xrTableCell1164.StylePriority.UseForeColor = false;
+            this.xrTableCell1164.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1164.Text = "xrTableCell178";
+            this.xrTableCell1164.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1164.TextFormatString = "{0:n0}";
+            this.xrTableCell1164.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1165
+            // 
+            this.xrTableCell1165.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1165.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_RUNNING_HR],0)")});
+            this.xrTableCell1165.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1165.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1165.Multiline = true;
+            this.xrTableCell1165.Name = "xrTableCell1165";
+            this.xrTableCell1165.StylePriority.UseBorders = false;
+            this.xrTableCell1165.StylePriority.UseFont = false;
+            this.xrTableCell1165.StylePriority.UseForeColor = false;
+            this.xrTableCell1165.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1165.Text = "xrTableCell179";
+            this.xrTableCell1165.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1165.TextFormatString = "{0:n2}";
+            this.xrTableCell1165.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1166
+            // 
+            this.xrTableCell1166.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1166.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_DIESEL_CONSUMPTION_HR],0)")});
+            this.xrTableCell1166.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1166.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1166.Multiline = true;
+            this.xrTableCell1166.Name = "xrTableCell1166";
+            this.xrTableCell1166.StylePriority.UseBorders = false;
+            this.xrTableCell1166.StylePriority.UseFont = false;
+            this.xrTableCell1166.StylePriority.UseForeColor = false;
+            this.xrTableCell1166.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1166.Text = "xrTableCell180";
+            this.xrTableCell1166.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1166.TextFormatString = "{0:n0}";
+            this.xrTableCell1166.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1167
+            // 
+            this.xrTableCell1167.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1167.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_DIESEL_CONSUMPTION_KWH],0)")});
+            this.xrTableCell1167.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1167.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1167.Multiline = true;
+            this.xrTableCell1167.Name = "xrTableCell1167";
+            this.xrTableCell1167.StylePriority.UseBorders = false;
+            this.xrTableCell1167.StylePriority.UseFont = false;
+            this.xrTableCell1167.StylePriority.UseForeColor = false;
+            this.xrTableCell1167.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1167.Text = "xrTableCell181";
+            this.xrTableCell1167.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1167.TextFormatString = "{0:n2}";
+            this.xrTableCell1167.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1168
+            // 
+            this.xrTableCell1168.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1168.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_LUB_OIL_CONSUMPTION],0)")});
+            this.xrTableCell1168.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1168.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1168.Multiline = true;
+            this.xrTableCell1168.Name = "xrTableCell1168";
+            this.xrTableCell1168.StylePriority.UseBorders = false;
+            this.xrTableCell1168.StylePriority.UseFont = false;
+            this.xrTableCell1168.StylePriority.UseForeColor = false;
+            this.xrTableCell1168.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1168.Text = "xrTableCell182";
+            this.xrTableCell1168.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1168.TextFormatString = "{0:n0}";
+            this.xrTableCell1168.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1169
+            // 
+            this.xrTableCell1169.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1169.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_DIESEL_TK_LTR],0)")});
+            this.xrTableCell1169.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1169.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1169.Multiline = true;
+            this.xrTableCell1169.Name = "xrTableCell1169";
+            this.xrTableCell1169.StylePriority.UseBorders = false;
+            this.xrTableCell1169.StylePriority.UseFont = false;
+            this.xrTableCell1169.StylePriority.UseForeColor = false;
+            this.xrTableCell1169.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1169.Text = "xrTableCell183";
+            this.xrTableCell1169.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1169.TextFormatString = "{0:n0}";
+            this.xrTableCell1169.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1170
+            // 
+            this.xrTableCell1170.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1170.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_CHEMICAL],0)")});
+            this.xrTableCell1170.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1170.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1170.Multiline = true;
+            this.xrTableCell1170.Name = "xrTableCell1170";
+            this.xrTableCell1170.StylePriority.UseBorders = false;
+            this.xrTableCell1170.StylePriority.UseFont = false;
+            this.xrTableCell1170.StylePriority.UseForeColor = false;
+            this.xrTableCell1170.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1170.Text = "xrTableCell184";
+            this.xrTableCell1170.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1170.TextFormatString = "{0:n0}";
+            this.xrTableCell1170.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1171
+            // 
+            this.xrTableCell1171.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1171.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_OTHERS_CONSUMABLE],0)")});
+            this.xrTableCell1171.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1171.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1171.Multiline = true;
+            this.xrTableCell1171.Name = "xrTableCell1171";
+            this.xrTableCell1171.StylePriority.UseBorders = false;
+            this.xrTableCell1171.StylePriority.UseFont = false;
+            this.xrTableCell1171.StylePriority.UseForeColor = false;
+            this.xrTableCell1171.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1171.Text = "xrTableCell185";
+            this.xrTableCell1171.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1171.TextFormatString = "{0:n0}";
+            this.xrTableCell1171.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1172
+            // 
+            this.xrTableCell1172.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1172.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_TROUBLESHOOTING],0)")});
+            this.xrTableCell1172.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1172.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1172.Multiline = true;
+            this.xrTableCell1172.Name = "xrTableCell1172";
+            this.xrTableCell1172.StylePriority.UseBorders = false;
+            this.xrTableCell1172.StylePriority.UseFont = false;
+            this.xrTableCell1172.StylePriority.UseForeColor = false;
+            this.xrTableCell1172.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1172.Text = "xrTableCell186";
+            this.xrTableCell1172.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1172.TextFormatString = "{0:n0}";
+            this.xrTableCell1172.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1173
+            // 
+            this.xrTableCell1173.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1173.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_SERVICE_CHARGE],0)")});
+            this.xrTableCell1173.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1173.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1173.Multiline = true;
+            this.xrTableCell1173.Name = "xrTableCell1173";
+            this.xrTableCell1173.StylePriority.UseBorders = false;
+            this.xrTableCell1173.StylePriority.UseFont = false;
+            this.xrTableCell1173.StylePriority.UseForeColor = false;
+            this.xrTableCell1173.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1173.Text = "xrTableCell187";
+            this.xrTableCell1173.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1173.TextFormatString = "{0:n0}";
+            this.xrTableCell1173.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1174
+            // 
+            this.xrTableCell1174.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1174.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_TOTAL],0)")});
+            this.xrTableCell1174.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1174.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1174.Multiline = true;
+            this.xrTableCell1174.Name = "xrTableCell1174";
+            this.xrTableCell1174.StylePriority.UseBorders = false;
+            this.xrTableCell1174.StylePriority.UseFont = false;
+            this.xrTableCell1174.StylePriority.UseForeColor = false;
+            this.xrTableCell1174.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1174.Text = "xrTableCell188";
+            this.xrTableCell1174.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1174.TextFormatString = "{0:n0}";
+            this.xrTableCell1174.Weight = 1.0000439455245913D;
+            // 
+            // xrTableCell1175
+            // 
+            this.xrTableCell1175.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1175.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR02_TK_KWH],0)")});
+            this.xrTableCell1175.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1175.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1175.Multiline = true;
+            this.xrTableCell1175.Name = "xrTableCell1175";
+            this.xrTableCell1175.StylePriority.UseBorders = false;
+            this.xrTableCell1175.StylePriority.UseFont = false;
+            this.xrTableCell1175.StylePriority.UseForeColor = false;
+            this.xrTableCell1175.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1175.Text = "xrTableCell189";
+            this.xrTableCell1175.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1175.TextFormatString = "{0:n2}";
+            this.xrTableCell1175.Weight = 0.99444371780234675D;
+            // 
+            // xrTableCell1176
+            // 
+            this.xrTableCell1176.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1176.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_DIESEL_CONSUMPTION_LTR],0)")});
+            this.xrTableCell1176.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1176.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1176.Multiline = true;
+            this.xrTableCell1176.Name = "xrTableCell1176";
+            this.xrTableCell1176.StylePriority.UseBorders = false;
+            this.xrTableCell1176.StylePriority.UseFont = false;
+            this.xrTableCell1176.StylePriority.UseForeColor = false;
+            this.xrTableCell1176.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1176.Text = "xrTableCell200";
+            this.xrTableCell1176.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1176.TextFormatString = "{0:n0}";
+            this.xrTableCell1176.Weight = 0.99995147813862661D;
+            // 
+            // xrTableCell1177
+            // 
+            this.xrTableCell1177.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1177.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_ELECTRICITY_GENERATION_KWH],0)")});
+            this.xrTableCell1177.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1177.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1177.Multiline = true;
+            this.xrTableCell1177.Name = "xrTableCell1177";
+            this.xrTableCell1177.StylePriority.UseBorders = false;
+            this.xrTableCell1177.StylePriority.UseFont = false;
+            this.xrTableCell1177.StylePriority.UseForeColor = false;
+            this.xrTableCell1177.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1177.Text = "xrTableCell201";
+            this.xrTableCell1177.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1177.TextFormatString = "{0:n0}";
+            this.xrTableCell1177.Weight = 0.99995147813862661D;
+            // 
+            // xrTableCell1178
+            // 
+            this.xrTableCell1178.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1178.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_RUNNING_HR],0)")});
+            this.xrTableCell1178.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1178.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1178.Multiline = true;
+            this.xrTableCell1178.Name = "xrTableCell1178";
+            this.xrTableCell1178.StylePriority.UseBorders = false;
+            this.xrTableCell1178.StylePriority.UseFont = false;
+            this.xrTableCell1178.StylePriority.UseForeColor = false;
+            this.xrTableCell1178.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1178.Text = "xrTableCell202";
+            this.xrTableCell1178.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1178.TextFormatString = "{0:n2}";
+            this.xrTableCell1178.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1179
+            // 
+            this.xrTableCell1179.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1179.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_DIESEL_CONSUMPTION_HR],0)")});
+            this.xrTableCell1179.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1179.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1179.Multiline = true;
+            this.xrTableCell1179.Name = "xrTableCell1179";
+            this.xrTableCell1179.StylePriority.UseBorders = false;
+            this.xrTableCell1179.StylePriority.UseFont = false;
+            this.xrTableCell1179.StylePriority.UseForeColor = false;
+            this.xrTableCell1179.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1179.Text = "xrTableCell203";
+            this.xrTableCell1179.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1179.TextFormatString = "{0:n0}";
+            this.xrTableCell1179.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1180
+            // 
+            this.xrTableCell1180.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1180.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_DIESEL_CONSUMPTION_KWH],0)")});
+            this.xrTableCell1180.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1180.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1180.Multiline = true;
+            this.xrTableCell1180.Name = "xrTableCell1180";
+            this.xrTableCell1180.StylePriority.UseBorders = false;
+            this.xrTableCell1180.StylePriority.UseFont = false;
+            this.xrTableCell1180.StylePriority.UseForeColor = false;
+            this.xrTableCell1180.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1180.Text = "xrTableCell204";
+            this.xrTableCell1180.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1180.TextFormatString = "{0:n0}";
+            this.xrTableCell1180.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1181
+            // 
+            this.xrTableCell1181.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1181.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_LUB_OIL_CONSUMPTION],0)")});
+            this.xrTableCell1181.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1181.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1181.Multiline = true;
+            this.xrTableCell1181.Name = "xrTableCell1181";
+            this.xrTableCell1181.StylePriority.UseBorders = false;
+            this.xrTableCell1181.StylePriority.UseFont = false;
+            this.xrTableCell1181.StylePriority.UseForeColor = false;
+            this.xrTableCell1181.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1181.Text = "xrTableCell205";
+            this.xrTableCell1181.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1181.TextFormatString = "{0:n0}";
+            this.xrTableCell1181.Weight = 0.99995146156980108D;
+            // 
+            // xrTableCell1182
+            // 
+            this.xrTableCell1182.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1182.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_DIESEL_TK_LTR],0)")});
+            this.xrTableCell1182.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1182.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1182.Multiline = true;
+            this.xrTableCell1182.Name = "xrTableCell1182";
+            this.xrTableCell1182.StylePriority.UseBorders = false;
+            this.xrTableCell1182.StylePriority.UseFont = false;
+            this.xrTableCell1182.StylePriority.UseForeColor = false;
+            this.xrTableCell1182.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1182.Text = "xrTableCell206";
+            this.xrTableCell1182.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1182.TextFormatString = "{0:n0}";
+            this.xrTableCell1182.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1183
+            // 
+            this.xrTableCell1183.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1183.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_CHEMICAL],0)")});
+            this.xrTableCell1183.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1183.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1183.Multiline = true;
+            this.xrTableCell1183.Name = "xrTableCell1183";
+            this.xrTableCell1183.StylePriority.UseBorders = false;
+            this.xrTableCell1183.StylePriority.UseFont = false;
+            this.xrTableCell1183.StylePriority.UseForeColor = false;
+            this.xrTableCell1183.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1183.Text = "xrTableCell207";
+            this.xrTableCell1183.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1183.TextFormatString = "{0:n0}";
+            this.xrTableCell1183.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1184
+            // 
+            this.xrTableCell1184.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1184.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_OTHERS_CONSUMABLE],0)")});
+            this.xrTableCell1184.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1184.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1184.Multiline = true;
+            this.xrTableCell1184.Name = "xrTableCell1184";
+            this.xrTableCell1184.StylePriority.UseBorders = false;
+            this.xrTableCell1184.StylePriority.UseFont = false;
+            this.xrTableCell1184.StylePriority.UseForeColor = false;
+            this.xrTableCell1184.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1184.Text = "xrTableCell208";
+            this.xrTableCell1184.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1184.TextFormatString = "{0:n0}";
+            this.xrTableCell1184.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1185
+            // 
+            this.xrTableCell1185.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1185.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_TROUBLESHOOTING],0)")});
+            this.xrTableCell1185.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1185.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1185.Multiline = true;
+            this.xrTableCell1185.Name = "xrTableCell1185";
+            this.xrTableCell1185.StylePriority.UseBorders = false;
+            this.xrTableCell1185.StylePriority.UseFont = false;
+            this.xrTableCell1185.StylePriority.UseForeColor = false;
+            this.xrTableCell1185.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1185.Text = "xrTableCell209";
+            this.xrTableCell1185.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1185.TextFormatString = "{0:n0}";
+            this.xrTableCell1185.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1186
+            // 
+            this.xrTableCell1186.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1186.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_SERVICE_CHARGE],0)")});
+            this.xrTableCell1186.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1186.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1186.Multiline = true;
+            this.xrTableCell1186.Name = "xrTableCell1186";
+            this.xrTableCell1186.StylePriority.UseBorders = false;
+            this.xrTableCell1186.StylePriority.UseFont = false;
+            this.xrTableCell1186.StylePriority.UseForeColor = false;
+            this.xrTableCell1186.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1186.Text = "xrTableCell210";
+            this.xrTableCell1186.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1186.TextFormatString = "{0:n0}";
+            this.xrTableCell1186.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1187
+            // 
+            this.xrTableCell1187.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1187.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_TOTAL],0)")});
+            this.xrTableCell1187.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1187.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1187.Multiline = true;
+            this.xrTableCell1187.Name = "xrTableCell1187";
+            this.xrTableCell1187.StylePriority.UseBorders = false;
+            this.xrTableCell1187.StylePriority.UseFont = false;
+            this.xrTableCell1187.StylePriority.UseForeColor = false;
+            this.xrTableCell1187.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1187.Text = "xrTableCell211";
+            this.xrTableCell1187.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1187.TextFormatString = "{0:n0}";
+            this.xrTableCell1187.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1188
+            // 
+            this.xrTableCell1188.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1188.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR03_TK_KWH],0)")});
+            this.xrTableCell1188.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1188.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1188.Multiline = true;
+            this.xrTableCell1188.Name = "xrTableCell1188";
+            this.xrTableCell1188.StylePriority.UseBorders = false;
+            this.xrTableCell1188.StylePriority.UseFont = false;
+            this.xrTableCell1188.StylePriority.UseForeColor = false;
+            this.xrTableCell1188.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1188.Text = "xrTableCell212";
+            this.xrTableCell1188.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1188.TextFormatString = "{0:n2}";
+            this.xrTableCell1188.Weight = 0.98660197862708054D;
+            // 
+            // xrTableCell1189
+            // 
+            this.xrTableCell1189.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1189.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SOLAR_SERVICE_CHARGE_COST],0)")});
+            this.xrTableCell1189.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1189.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1189.Multiline = true;
+            this.xrTableCell1189.Name = "xrTableCell1189";
+            this.xrTableCell1189.StylePriority.UseBorders = false;
+            this.xrTableCell1189.StylePriority.UseFont = false;
+            this.xrTableCell1189.StylePriority.UseForeColor = false;
+            this.xrTableCell1189.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1189.Text = "xrTableCell196";
+            this.xrTableCell1189.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1189.TextFormatString = "{0:n0}";
+            this.xrTableCell1189.Weight = 1.0133009445125218D;
+            // 
+            // xrTableCell1190
+            // 
+            this.xrTableCell1190.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1190.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SOLAR_SPARE_PARTS_COST],0)")});
+            this.xrTableCell1190.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1190.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1190.Multiline = true;
+            this.xrTableCell1190.Name = "xrTableCell1190";
+            this.xrTableCell1190.StylePriority.UseBorders = false;
+            this.xrTableCell1190.StylePriority.UseFont = false;
+            this.xrTableCell1190.StylePriority.UseForeColor = false;
+            this.xrTableCell1190.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1190.Text = "xrTableCell198";
+            this.xrTableCell1190.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1190.TextFormatString = "{0:n0}";
+            this.xrTableCell1190.Weight = 0.99995146156980119D;
+            // 
+            // xrTableCell1191
+            // 
+            this.xrTableCell1191.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1191.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SOLAR_TOTAL_COST],0)")});
+            this.xrTableCell1191.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1191.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1191.Multiline = true;
+            this.xrTableCell1191.Name = "xrTableCell1191";
+            this.xrTableCell1191.StylePriority.UseBorders = false;
+            this.xrTableCell1191.StylePriority.UseFont = false;
+            this.xrTableCell1191.StylePriority.UseForeColor = false;
+            this.xrTableCell1191.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1191.Text = "xrTableCell215";
+            this.xrTableCell1191.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1191.TextFormatString = "{0:n0}";
+            this.xrTableCell1191.Weight = 0.99996122710231239D;
+            // 
+            // xrTableCell1192
+            // 
+            this.xrTableCell1192.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1192.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SOLAR_GENERATION_KWH],0)")});
+            this.xrTableCell1192.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1192.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1192.Multiline = true;
+            this.xrTableCell1192.Name = "xrTableCell1192";
+            this.xrTableCell1192.StylePriority.UseBorders = false;
+            this.xrTableCell1192.StylePriority.UseFont = false;
+            this.xrTableCell1192.StylePriority.UseForeColor = false;
+            this.xrTableCell1192.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1192.Text = "xrTableCell216";
+            this.xrTableCell1192.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1192.TextFormatString = "{0:n0}";
+            this.xrTableCell1192.Weight = 0.99993193050477891D;
+            // 
+            // xrTableCell1193
+            // 
+            this.xrTableCell1193.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1193.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SOLAR_PER_UNIT_GEN_COST],0)")});
+            this.xrTableCell1193.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1193.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1193.Multiline = true;
+            this.xrTableCell1193.Name = "xrTableCell1193";
+            this.xrTableCell1193.StylePriority.UseBorders = false;
+            this.xrTableCell1193.StylePriority.UseFont = false;
+            this.xrTableCell1193.StylePriority.UseForeColor = false;
+            this.xrTableCell1193.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1193.Text = "xrTableCell217";
+            this.xrTableCell1193.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1193.TextFormatString = "{0:n2}";
+            this.xrTableCell1193.Weight = 0.97798877951603924D;
+            // 
+            // xrTableCell1194
+            // 
+            this.xrTableCell1194.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1194.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([GGRR_NG_CONSUMPTION],0)")});
+            this.xrTableCell1194.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1194.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1194.Multiline = true;
+            this.xrTableCell1194.Name = "xrTableCell1194";
+            this.xrTableCell1194.StylePriority.UseBorders = false;
+            this.xrTableCell1194.StylePriority.UseFont = false;
+            this.xrTableCell1194.StylePriority.UseForeColor = false;
+            this.xrTableCell1194.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1194.Text = "xrTableCell143";
+            this.xrTableCell1194.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1194.TextFormatString = "{0:n0}";
+            this.xrTableCell1194.Weight = 1.2219122540405147D;
+            // 
+            // xrTableCell1195
+            // 
+            this.xrTableCell1195.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1195.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([GGRR_NG_TK],0)")});
+            this.xrTableCell1195.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1195.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1195.Multiline = true;
+            this.xrTableCell1195.Name = "xrTableCell1195";
+            this.xrTableCell1195.StylePriority.UseBorders = false;
+            this.xrTableCell1195.StylePriority.UseFont = false;
+            this.xrTableCell1195.StylePriority.UseForeColor = false;
+            this.xrTableCell1195.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1195.Text = "xrTableCell225";
+            this.xrTableCell1195.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1195.TextFormatString = "{0:n0}";
+            this.xrTableCell1195.Weight = 0.99996122621980355D;
+            // 
+            // xrTableCell1196
+            // 
+            this.xrTableCell1196.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1196.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([GGRR_TOAL_RH],0)")});
+            this.xrTableCell1196.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1196.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1196.Multiline = true;
+            this.xrTableCell1196.Name = "xrTableCell1196";
+            this.xrTableCell1196.StylePriority.UseBorders = false;
+            this.xrTableCell1196.StylePriority.UseFont = false;
+            this.xrTableCell1196.StylePriority.UseForeColor = false;
+            this.xrTableCell1196.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1196.Text = "xrTableCell226";
+            this.xrTableCell1196.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1196.TextFormatString = "{0:n2}";
+            this.xrTableCell1196.Weight = 0.99994169611092976D;
+            // 
+            // xrTableCell1197
+            // 
+            this.xrTableCell1197.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1197.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([GGRR_TK_HR],0)")});
+            this.xrTableCell1197.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1197.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1197.Multiline = true;
+            this.xrTableCell1197.Name = "xrTableCell1197";
+            this.xrTableCell1197.StylePriority.UseBorders = false;
+            this.xrTableCell1197.StylePriority.UseFont = false;
+            this.xrTableCell1197.StylePriority.UseForeColor = false;
+            this.xrTableCell1197.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1197.Text = "xrTableCell227";
+            this.xrTableCell1197.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1197.TextFormatString = "{0:n0}";
+            this.xrTableCell1197.Weight = 0.99996122735645865D;
+            // 
+            // xrTableCell1198
+            // 
+            this.xrTableCell1198.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1198.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([GGRR_NG_CONSUMPTION_HR],0)")});
+            this.xrTableCell1198.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1198.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1198.Multiline = true;
+            this.xrTableCell1198.Name = "xrTableCell1198";
+            this.xrTableCell1198.StylePriority.UseBorders = false;
+            this.xrTableCell1198.StylePriority.UseFont = false;
+            this.xrTableCell1198.StylePriority.UseForeColor = false;
+            this.xrTableCell1198.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1198.Text = "xrTableCell228";
+            this.xrTableCell1198.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1198.TextFormatString = "{0:n0}";
+            this.xrTableCell1198.Weight = 0.99996122735645865D;
+            // 
+            // xrTableCell1199
+            // 
+            this.xrTableCell1199.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1199.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BRR_NG_CONSUMPTION],0)")});
+            this.xrTableCell1199.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1199.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1199.Multiline = true;
+            this.xrTableCell1199.Name = "xrTableCell1199";
+            this.xrTableCell1199.StylePriority.UseBorders = false;
+            this.xrTableCell1199.StylePriority.UseFont = false;
+            this.xrTableCell1199.StylePriority.UseForeColor = false;
+            this.xrTableCell1199.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1199.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1199.TextFormatString = "{0:n0}";
+            this.xrTableCell1199.Weight = 1.1999397823864615D;
+            // 
+            // xrTableCell1200
+            // 
+            this.xrTableCell1200.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1200.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BRR_NG_TK],0)")});
+            this.xrTableCell1200.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1200.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1200.Multiline = true;
+            this.xrTableCell1200.Name = "xrTableCell1200";
+            this.xrTableCell1200.StylePriority.UseBorders = false;
+            this.xrTableCell1200.StylePriority.UseFont = false;
+            this.xrTableCell1200.StylePriority.UseForeColor = false;
+            this.xrTableCell1200.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1200.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1200.TextFormatString = "{0:n0}";
+            this.xrTableCell1200.Weight = 0.99996121318408915D;
+            // 
+            // xrTableCell1201
+            // 
+            this.xrTableCell1201.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1201.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BRR_TK_HR],0)")});
+            this.xrTableCell1201.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1201.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1201.Multiline = true;
+            this.xrTableCell1201.Name = "xrTableCell1201";
+            this.xrTableCell1201.StylePriority.UseBorders = false;
+            this.xrTableCell1201.StylePriority.UseFont = false;
+            this.xrTableCell1201.StylePriority.UseForeColor = false;
+            this.xrTableCell1201.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1201.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1201.TextFormatString = "{0:n2}";
+            this.xrTableCell1201.Weight = 0.999961213184089D;
+            // 
+            // xrTableCell1202
+            // 
+            this.xrTableCell1202.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1202.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BRR_TK_HR],0)")});
+            this.xrTableCell1202.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1202.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1202.Multiline = true;
+            this.xrTableCell1202.Name = "xrTableCell1202";
+            this.xrTableCell1202.StylePriority.UseBorders = false;
+            this.xrTableCell1202.StylePriority.UseFont = false;
+            this.xrTableCell1202.StylePriority.UseForeColor = false;
+            this.xrTableCell1202.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1202.Text = "xrTableCell230";
+            this.xrTableCell1202.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1202.TextFormatString = "{0:n0}";
+            this.xrTableCell1202.Weight = 0.999961213184089D;
+            // 
+            // xrTableCell1203
+            // 
+            this.xrTableCell1203.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1203.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BRR_NG_CONSUMPTION_HR],0)")});
+            this.xrTableCell1203.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1203.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1203.Multiline = true;
+            this.xrTableCell1203.Name = "xrTableCell1203";
+            this.xrTableCell1203.StylePriority.UseBorders = false;
+            this.xrTableCell1203.StylePriority.UseFont = false;
+            this.xrTableCell1203.StylePriority.UseForeColor = false;
+            this.xrTableCell1203.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1203.Text = "xrTableCell232";
+            this.xrTableCell1203.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1203.Weight = 1.0049318708036381D;
+            // 
+            // xrTableCell1204
+            // 
+            this.xrTableCell1204.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1204.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_DSL_CON_LTR],0 )")});
+            this.xrTableCell1204.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1204.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1204.Multiline = true;
+            this.xrTableCell1204.Name = "xrTableCell1204";
+            this.xrTableCell1204.StylePriority.UseBorders = false;
+            this.xrTableCell1204.StylePriority.UseFont = false;
+            this.xrTableCell1204.StylePriority.UseForeColor = false;
+            this.xrTableCell1204.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1204.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1204.TextFormatString = "{0:n0}";
+            this.xrTableCell1204.Weight = 0.99505090664649321D;
+            // 
+            // xrTableCell1205
+            // 
+            this.xrTableCell1205.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1205.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_DSL_RH],0)")});
+            this.xrTableCell1205.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1205.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1205.Multiline = true;
+            this.xrTableCell1205.Name = "xrTableCell1205";
+            this.xrTableCell1205.StylePriority.UseBorders = false;
+            this.xrTableCell1205.StylePriority.UseFont = false;
+            this.xrTableCell1205.StylePriority.UseForeColor = false;
+            this.xrTableCell1205.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1205.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1205.TextFormatString = "{0:n2}";
+            this.xrTableCell1205.Weight = 1.0000393390155597D;
+            // 
+            // xrTableCell1206
+            // 
+            this.xrTableCell1206.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1206.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_DSL_LTR_HR],0)")});
+            this.xrTableCell1206.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1206.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1206.Multiline = true;
+            this.xrTableCell1206.Name = "xrTableCell1206";
+            this.xrTableCell1206.StylePriority.UseBorders = false;
+            this.xrTableCell1206.StylePriority.UseFont = false;
+            this.xrTableCell1206.StylePriority.UseForeColor = false;
+            this.xrTableCell1206.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1206.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1206.TextFormatString = "{0:n0}";
+            this.xrTableCell1206.Weight = 1.0000198079505374D;
+            // 
+            // xrTableCell1207
+            // 
+            this.xrTableCell1207.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1207.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_NG_CON_M],0)")});
+            this.xrTableCell1207.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1207.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1207.Multiline = true;
+            this.xrTableCell1207.Name = "xrTableCell1207";
+            this.xrTableCell1207.StylePriority.UseBorders = false;
+            this.xrTableCell1207.StylePriority.UseFont = false;
+            this.xrTableCell1207.StylePriority.UseForeColor = false;
+            this.xrTableCell1207.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1207.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1207.TextFormatString = "{0:n0}";
+            this.xrTableCell1207.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1208
+            // 
+            this.xrTableCell1208.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1208.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_NG_RH],0)")});
+            this.xrTableCell1208.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1208.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1208.Multiline = true;
+            this.xrTableCell1208.Name = "xrTableCell1208";
+            this.xrTableCell1208.StylePriority.UseBorders = false;
+            this.xrTableCell1208.StylePriority.UseFont = false;
+            this.xrTableCell1208.StylePriority.UseForeColor = false;
+            this.xrTableCell1208.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1208.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1208.TextFormatString = "{0:n2}";
+            this.xrTableCell1208.Weight = 1.0000393390155595D;
+            // 
+            // xrTableCell1209
+            // 
+            this.xrTableCell1209.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1209.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_NG_M_HR],0)")});
+            this.xrTableCell1209.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1209.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1209.Multiline = true;
+            this.xrTableCell1209.Name = "xrTableCell1209";
+            this.xrTableCell1209.StylePriority.UseBorders = false;
+            this.xrTableCell1209.StylePriority.UseFont = false;
+            this.xrTableCell1209.StylePriority.UseForeColor = false;
+            this.xrTableCell1209.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1209.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1209.TextFormatString = "{0:n0}";
+            this.xrTableCell1209.Weight = 1.0000198079505376D;
+            // 
+            // xrTableCell1210
+            // 
+            this.xrTableCell1210.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1210.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_CNG_CON_M],0)")});
+            this.xrTableCell1210.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1210.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1210.Multiline = true;
+            this.xrTableCell1210.Name = "xrTableCell1210";
+            this.xrTableCell1210.StylePriority.UseBorders = false;
+            this.xrTableCell1210.StylePriority.UseFont = false;
+            this.xrTableCell1210.StylePriority.UseForeColor = false;
+            this.xrTableCell1210.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1210.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1210.TextFormatString = "{0:n0}";
+            this.xrTableCell1210.Weight = 1.0000295734830484D;
+            // 
+            // xrTableCell1211
+            // 
+            this.xrTableCell1211.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1211.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_CNG_RH],0)")});
+            this.xrTableCell1211.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1211.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1211.Multiline = true;
+            this.xrTableCell1211.Name = "xrTableCell1211";
+            this.xrTableCell1211.StylePriority.UseBorders = false;
+            this.xrTableCell1211.StylePriority.UseFont = false;
+            this.xrTableCell1211.StylePriority.UseForeColor = false;
+            this.xrTableCell1211.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1211.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1211.TextFormatString = "{0:n2}";
+            this.xrTableCell1211.Weight = 1.0000198079505376D;
+            // 
+            // xrTableCell1212
+            // 
+            this.xrTableCell1212.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1212.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_CNG_M_HR],0)")});
+            this.xrTableCell1212.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1212.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1212.Multiline = true;
+            this.xrTableCell1212.Name = "xrTableCell1212";
+            this.xrTableCell1212.StylePriority.UseBorders = false;
+            this.xrTableCell1212.StylePriority.UseFont = false;
+            this.xrTableCell1212.StylePriority.UseForeColor = false;
+            this.xrTableCell1212.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1212.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1212.TextFormatString = "{0:n0}";
+            this.xrTableCell1212.Weight = 1.0000393390155595D;
+            // 
+            // xrTableCell1213
+            // 
+            this.xrTableCell1213.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1213.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_LPG_CON_KG],0)")});
+            this.xrTableCell1213.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1213.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1213.Multiline = true;
+            this.xrTableCell1213.Name = "xrTableCell1213";
+            this.xrTableCell1213.StylePriority.UseBorders = false;
+            this.xrTableCell1213.StylePriority.UseFont = false;
+            this.xrTableCell1213.StylePriority.UseForeColor = false;
+            this.xrTableCell1213.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1213.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1213.TextFormatString = "{0:n0}";
+            this.xrTableCell1213.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1214
+            // 
+            this.xrTableCell1214.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1214.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_LPG_RH],0)")});
+            this.xrTableCell1214.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1214.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1214.Multiline = true;
+            this.xrTableCell1214.Name = "xrTableCell1214";
+            this.xrTableCell1214.StylePriority.UseBorders = false;
+            this.xrTableCell1214.StylePriority.UseFont = false;
+            this.xrTableCell1214.StylePriority.UseForeColor = false;
+            this.xrTableCell1214.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1214.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1214.TextFormatString = "{0:n2}";
+            this.xrTableCell1214.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1215
+            // 
+            this.xrTableCell1215.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1215.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_LPG_KG_HR],0)")});
+            this.xrTableCell1215.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1215.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1215.Multiline = true;
+            this.xrTableCell1215.Name = "xrTableCell1215";
+            this.xrTableCell1215.StylePriority.UseBorders = false;
+            this.xrTableCell1215.StylePriority.UseFont = false;
+            this.xrTableCell1215.StylePriority.UseForeColor = false;
+            this.xrTableCell1215.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1215.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1215.TextFormatString = "{0:n0}";
+            this.xrTableCell1215.Weight = 1.0000295734830484D;
+            // 
+            // xrTableCell1216
+            // 
+            this.xrTableCell1216.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1216.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_WATER_INLET_LTR],0)")});
+            this.xrTableCell1216.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1216.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1216.Multiline = true;
+            this.xrTableCell1216.Name = "xrTableCell1216";
+            this.xrTableCell1216.StylePriority.UseBorders = false;
+            this.xrTableCell1216.StylePriority.UseFont = false;
+            this.xrTableCell1216.StylePriority.UseForeColor = false;
+            this.xrTableCell1216.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1216.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1216.TextFormatString = "{0:n0}";
+            this.xrTableCell1216.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1217
+            // 
+            this.xrTableCell1217.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1217.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_STAEM_GEN_KG],0)")});
+            this.xrTableCell1217.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1217.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1217.Multiline = true;
+            this.xrTableCell1217.Name = "xrTableCell1217";
+            this.xrTableCell1217.StylePriority.UseBorders = false;
+            this.xrTableCell1217.StylePriority.UseFont = false;
+            this.xrTableCell1217.StylePriority.UseForeColor = false;
+            this.xrTableCell1217.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1217.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1217.TextFormatString = "{0:n0}";
+            this.xrTableCell1217.Weight = 1.0000295734830484D;
+            // 
+            // xrTableCell1218
+            // 
+            this.xrTableCell1218.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1218.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_TOTAL_RH],0)")});
+            this.xrTableCell1218.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1218.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1218.Multiline = true;
+            this.xrTableCell1218.Name = "xrTableCell1218";
+            this.xrTableCell1218.StylePriority.UseBorders = false;
+            this.xrTableCell1218.StylePriority.UseFont = false;
+            this.xrTableCell1218.StylePriority.UseForeColor = false;
+            this.xrTableCell1218.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1218.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1218.TextFormatString = "{0:n2}";
+            this.xrTableCell1218.Weight = 1.0000393390155597D;
+            // 
+            // xrTableCell1219
+            // 
+            this.xrTableCell1219.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1219.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_STEAM_KG_HR],0)")});
+            this.xrTableCell1219.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1219.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1219.Multiline = true;
+            this.xrTableCell1219.Name = "xrTableCell1219";
+            this.xrTableCell1219.StylePriority.UseBorders = false;
+            this.xrTableCell1219.StylePriority.UseFont = false;
+            this.xrTableCell1219.StylePriority.UseForeColor = false;
+            this.xrTableCell1219.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1219.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1219.TextFormatString = "{0:n0}";
+            this.xrTableCell1219.Weight = 1.0000198079505376D;
+            // 
+            // xrTableCell1220
+            // 
+            this.xrTableCell1220.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1220.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_NG_TK_M],0)")});
+            this.xrTableCell1220.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1220.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1220.Multiline = true;
+            this.xrTableCell1220.Name = "xrTableCell1220";
+            this.xrTableCell1220.StylePriority.UseBorders = false;
+            this.xrTableCell1220.StylePriority.UseFont = false;
+            this.xrTableCell1220.StylePriority.UseForeColor = false;
+            this.xrTableCell1220.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1220.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1220.TextFormatString = "{0:n0}";
+            this.xrTableCell1220.Weight = 1.0000295734830484D;
+            // 
+            // xrTableCell1221
+            // 
+            this.xrTableCell1221.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1221.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_DSL_TK_LTR],0)")});
+            this.xrTableCell1221.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1221.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1221.Multiline = true;
+            this.xrTableCell1221.Name = "xrTableCell1221";
+            this.xrTableCell1221.StylePriority.UseBorders = false;
+            this.xrTableCell1221.StylePriority.UseFont = false;
+            this.xrTableCell1221.StylePriority.UseForeColor = false;
+            this.xrTableCell1221.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1221.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1221.TextFormatString = "{0:n0}";
+            this.xrTableCell1221.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1222
+            // 
+            this.xrTableCell1222.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1222.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_CNG_TK_M],0)")});
+            this.xrTableCell1222.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1222.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1222.Multiline = true;
+            this.xrTableCell1222.Name = "xrTableCell1222";
+            this.xrTableCell1222.StylePriority.UseBorders = false;
+            this.xrTableCell1222.StylePriority.UseFont = false;
+            this.xrTableCell1222.StylePriority.UseForeColor = false;
+            this.xrTableCell1222.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1222.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1222.TextFormatString = "{0:n0}";
+            this.xrTableCell1222.Weight = 1.0000295734830484D;
+            // 
+            // xrTableCell1223
+            // 
+            this.xrTableCell1223.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1223.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_LPG_TK_LTR],0)")});
+            this.xrTableCell1223.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1223.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1223.Multiline = true;
+            this.xrTableCell1223.Name = "xrTableCell1223";
+            this.xrTableCell1223.StylePriority.UseBorders = false;
+            this.xrTableCell1223.StylePriority.UseFont = false;
+            this.xrTableCell1223.StylePriority.UseForeColor = false;
+            this.xrTableCell1223.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1223.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1223.TextFormatString = "{0:n0}";
+            this.xrTableCell1223.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1224
+            // 
+            this.xrTableCell1224.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1224.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_CHEMICAL_TK],0)")});
+            this.xrTableCell1224.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1224.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1224.Multiline = true;
+            this.xrTableCell1224.Name = "xrTableCell1224";
+            this.xrTableCell1224.StylePriority.UseBorders = false;
+            this.xrTableCell1224.StylePriority.UseFont = false;
+            this.xrTableCell1224.StylePriority.UseForeColor = false;
+            this.xrTableCell1224.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1224.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1224.TextFormatString = "{0:n0}";
+            this.xrTableCell1224.Weight = 1.0000295734830484D;
+            // 
+            // xrTableCell1225
+            // 
+            this.xrTableCell1225.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1225.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_OTHER_CONSUMABLE],0)")});
+            this.xrTableCell1225.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1225.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1225.Multiline = true;
+            this.xrTableCell1225.Name = "xrTableCell1225";
+            this.xrTableCell1225.StylePriority.UseBorders = false;
+            this.xrTableCell1225.StylePriority.UseFont = false;
+            this.xrTableCell1225.StylePriority.UseForeColor = false;
+            this.xrTableCell1225.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1225.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1225.TextFormatString = "{0:n0}";
+            this.xrTableCell1225.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1226
+            // 
+            this.xrTableCell1226.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1226.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_MAINTENANCE],0)")});
+            this.xrTableCell1226.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1226.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1226.Multiline = true;
+            this.xrTableCell1226.Name = "xrTableCell1226";
+            this.xrTableCell1226.StylePriority.UseBorders = false;
+            this.xrTableCell1226.StylePriority.UseFont = false;
+            this.xrTableCell1226.StylePriority.UseForeColor = false;
+            this.xrTableCell1226.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1226.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1226.TextFormatString = "{0:n0}";
+            this.xrTableCell1226.Weight = 1.0000295734830487D;
+            // 
+            // xrTableCell1227
+            // 
+            this.xrTableCell1227.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1227.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_TROUBLESHOOTING],0)")});
+            this.xrTableCell1227.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1227.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1227.Multiline = true;
+            this.xrTableCell1227.Name = "xrTableCell1227";
+            this.xrTableCell1227.StylePriority.UseBorders = false;
+            this.xrTableCell1227.StylePriority.UseFont = false;
+            this.xrTableCell1227.StylePriority.UseForeColor = false;
+            this.xrTableCell1227.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1227.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1227.TextFormatString = "{0:n0}";
+            this.xrTableCell1227.Weight = 1.0000393390155595D;
+            // 
+            // xrTableCell1228
+            // 
+            this.xrTableCell1228.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1228.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_SERVICE_CHARGE],0)")});
+            this.xrTableCell1228.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1228.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1228.Multiline = true;
+            this.xrTableCell1228.Name = "xrTableCell1228";
+            this.xrTableCell1228.StylePriority.UseBorders = false;
+            this.xrTableCell1228.StylePriority.UseFont = false;
+            this.xrTableCell1228.StylePriority.UseForeColor = false;
+            this.xrTableCell1228.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1228.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1228.TextFormatString = "{0:n0}";
+            this.xrTableCell1228.Weight = 1.0000198079505376D;
+            // 
+            // xrTableCell1229
+            // 
+            this.xrTableCell1229.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1229.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_KWH],0)")});
+            this.xrTableCell1229.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1229.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1229.Multiline = true;
+            this.xrTableCell1229.Name = "xrTableCell1229";
+            this.xrTableCell1229.StylePriority.UseBorders = false;
+            this.xrTableCell1229.StylePriority.UseFont = false;
+            this.xrTableCell1229.StylePriority.UseForeColor = false;
+            this.xrTableCell1229.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1229.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1229.TextFormatString = "{0:n0}";
+            this.xrTableCell1229.Weight = 1.0000295734830484D;
+            // 
+            // xrTableCell1230
+            // 
+            this.xrTableCell1230.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1230.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_TOTAL],0)")});
+            this.xrTableCell1230.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1230.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1230.Multiline = true;
+            this.xrTableCell1230.Name = "xrTableCell1230";
+            this.xrTableCell1230.StylePriority.UseBorders = false;
+            this.xrTableCell1230.StylePriority.UseFont = false;
+            this.xrTableCell1230.StylePriority.UseForeColor = false;
+            this.xrTableCell1230.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1230.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1230.TextFormatString = "{0:n0}";
+            this.xrTableCell1230.Weight = 1.0000198079505376D;
+            // 
+            // xrTableCell1231
+            // 
+            this.xrTableCell1231.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1231.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_TK_KG_STEAM_GEN_COST],0)")});
+            this.xrTableCell1231.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1231.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1231.Multiline = true;
+            this.xrTableCell1231.Name = "xrTableCell1231";
+            this.xrTableCell1231.StylePriority.UseBorders = false;
+            this.xrTableCell1231.StylePriority.UseFont = false;
+            this.xrTableCell1231.StylePriority.UseForeColor = false;
+            this.xrTableCell1231.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1231.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1231.TextFormatString = "{0:n2}";
+            this.xrTableCell1231.Weight = 1.1998616947238967D;
+            // 
+            // xrTableCell1232
+            // 
+            this.xrTableCell1232.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1232.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_DSL_CON_LTR],0)")});
+            this.xrTableCell1232.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1232.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1232.Multiline = true;
+            this.xrTableCell1232.Name = "xrTableCell1232";
+            this.xrTableCell1232.StylePriority.UseBorders = false;
+            this.xrTableCell1232.StylePriority.UseFont = false;
+            this.xrTableCell1232.StylePriority.UseForeColor = false;
+            this.xrTableCell1232.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1232.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1232.TextFormatString = "{0:n0}";
+            this.xrTableCell1232.Weight = 1.0000002797648482D;
+            // 
+            // xrTableCell1233
+            // 
+            this.xrTableCell1233.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1233.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_DSL_RH],0)")});
+            this.xrTableCell1233.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1233.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1233.Multiline = true;
+            this.xrTableCell1233.Name = "xrTableCell1233";
+            this.xrTableCell1233.StylePriority.UseBorders = false;
+            this.xrTableCell1233.StylePriority.UseFont = false;
+            this.xrTableCell1233.StylePriority.UseForeColor = false;
+            this.xrTableCell1233.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1233.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1233.TextFormatString = "{0:n2}";
+            this.xrTableCell1233.Weight = 0.99998074869982578D;
+            // 
+            // xrTableCell1234
+            // 
+            this.xrTableCell1234.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1234.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_DSL_LTR_HR],0)")});
+            this.xrTableCell1234.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1234.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1234.Multiline = true;
+            this.xrTableCell1234.Name = "xrTableCell1234";
+            this.xrTableCell1234.StylePriority.UseBorders = false;
+            this.xrTableCell1234.StylePriority.UseFont = false;
+            this.xrTableCell1234.StylePriority.UseForeColor = false;
+            this.xrTableCell1234.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1234.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1234.TextFormatString = "{0:n0}";
+            this.xrTableCell1234.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1235
+            // 
+            this.xrTableCell1235.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1235.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_NG_CON_M],0)")});
+            this.xrTableCell1235.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1235.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1235.Multiline = true;
+            this.xrTableCell1235.Name = "xrTableCell1235";
+            this.xrTableCell1235.StylePriority.UseBorders = false;
+            this.xrTableCell1235.StylePriority.UseFont = false;
+            this.xrTableCell1235.StylePriority.UseForeColor = false;
+            this.xrTableCell1235.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1235.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1235.TextFormatString = "{0:n0}";
+            this.xrTableCell1235.Weight = 0.99998074869982589D;
+            // 
+            // xrTableCell1236
+            // 
+            this.xrTableCell1236.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1236.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_NG_RH],0)")});
+            this.xrTableCell1236.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1236.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1236.Multiline = true;
+            this.xrTableCell1236.Name = "xrTableCell1236";
+            this.xrTableCell1236.StylePriority.UseBorders = false;
+            this.xrTableCell1236.StylePriority.UseFont = false;
+            this.xrTableCell1236.StylePriority.UseForeColor = false;
+            this.xrTableCell1236.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1236.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1236.TextFormatString = "{0:n2}";
+            this.xrTableCell1236.Weight = 1.000000279764848D;
+            // 
+            // xrTableCell1237
+            // 
+            this.xrTableCell1237.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1237.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_NG_M_HR],0)")});
+            this.xrTableCell1237.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1237.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1237.Multiline = true;
+            this.xrTableCell1237.Name = "xrTableCell1237";
+            this.xrTableCell1237.StylePriority.UseBorders = false;
+            this.xrTableCell1237.StylePriority.UseFont = false;
+            this.xrTableCell1237.StylePriority.UseForeColor = false;
+            this.xrTableCell1237.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1237.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1237.TextFormatString = "{0:n0}";
+            this.xrTableCell1237.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1238
+            // 
+            this.xrTableCell1238.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1238.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_CNG_CON_M],0)")});
+            this.xrTableCell1238.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1238.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1238.Multiline = true;
+            this.xrTableCell1238.Name = "xrTableCell1238";
+            this.xrTableCell1238.StylePriority.UseBorders = false;
+            this.xrTableCell1238.StylePriority.UseFont = false;
+            this.xrTableCell1238.StylePriority.UseForeColor = false;
+            this.xrTableCell1238.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1238.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1238.TextFormatString = "{0:n0}";
+            this.xrTableCell1238.Weight = 0.99999051423233687D;
+            // 
+            // xrTableCell1239
+            // 
+            this.xrTableCell1239.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1239.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_CNG_RH],0)")});
+            this.xrTableCell1239.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1239.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1239.Multiline = true;
+            this.xrTableCell1239.Name = "xrTableCell1239";
+            this.xrTableCell1239.StylePriority.UseBorders = false;
+            this.xrTableCell1239.StylePriority.UseFont = false;
+            this.xrTableCell1239.StylePriority.UseForeColor = false;
+            this.xrTableCell1239.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1239.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1239.TextFormatString = "{0:n2}";
+            this.xrTableCell1239.Weight = 0.99998074869982578D;
+            // 
+            // xrTableCell1240
+            // 
+            this.xrTableCell1240.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1240.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_CNG_M_HR],0)")});
+            this.xrTableCell1240.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1240.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1240.Multiline = true;
+            this.xrTableCell1240.Name = "xrTableCell1240";
+            this.xrTableCell1240.StylePriority.UseBorders = false;
+            this.xrTableCell1240.StylePriority.UseFont = false;
+            this.xrTableCell1240.StylePriority.UseForeColor = false;
+            this.xrTableCell1240.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1240.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1240.TextFormatString = "{0:n0}";
+            this.xrTableCell1240.Weight = 1.0000002797648482D;
+            // 
+            // xrTableCell1241
+            // 
+            this.xrTableCell1241.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1241.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_LPG_CON_KG],0)")});
+            this.xrTableCell1241.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1241.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1241.Multiline = true;
+            this.xrTableCell1241.Name = "xrTableCell1241";
+            this.xrTableCell1241.StylePriority.UseBorders = false;
+            this.xrTableCell1241.StylePriority.UseFont = false;
+            this.xrTableCell1241.StylePriority.UseForeColor = false;
+            this.xrTableCell1241.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1241.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1241.TextFormatString = "{0:n0}";
+            this.xrTableCell1241.Weight = 0.99999051423233687D;
+            // 
+            // xrTableCell1242
+            // 
+            this.xrTableCell1242.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1242.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_LPG_RH],0)")});
+            this.xrTableCell1242.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1242.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1242.Multiline = true;
+            this.xrTableCell1242.Name = "xrTableCell1242";
+            this.xrTableCell1242.StylePriority.UseBorders = false;
+            this.xrTableCell1242.StylePriority.UseFont = false;
+            this.xrTableCell1242.StylePriority.UseForeColor = false;
+            this.xrTableCell1242.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1242.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1242.TextFormatString = "{0:n2}";
+            this.xrTableCell1242.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1243
+            // 
+            this.xrTableCell1243.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1243.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_LPG_KG_HR],0)")});
+            this.xrTableCell1243.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1243.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1243.Multiline = true;
+            this.xrTableCell1243.Name = "xrTableCell1243";
+            this.xrTableCell1243.StylePriority.UseBorders = false;
+            this.xrTableCell1243.StylePriority.UseFont = false;
+            this.xrTableCell1243.StylePriority.UseForeColor = false;
+            this.xrTableCell1243.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1243.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1243.TextFormatString = "{0:n0}";
+            this.xrTableCell1243.Weight = 0.99999051423233687D;
+            // 
+            // xrTableCell1244
+            // 
+            this.xrTableCell1244.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1244.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_WATER_INLET_LTR],0)")});
+            this.xrTableCell1244.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1244.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1244.Multiline = true;
+            this.xrTableCell1244.Name = "xrTableCell1244";
+            this.xrTableCell1244.StylePriority.UseBorders = false;
+            this.xrTableCell1244.StylePriority.UseFont = false;
+            this.xrTableCell1244.StylePriority.UseForeColor = false;
+            this.xrTableCell1244.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1244.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1244.TextFormatString = "{0:n0}";
+            this.xrTableCell1244.Weight = 1.0000002797648482D;
+            // 
+            // xrTableCell1245
+            // 
+            this.xrTableCell1245.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1245.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_STAEM_GEN_KG],0)")});
+            this.xrTableCell1245.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1245.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1245.Multiline = true;
+            this.xrTableCell1245.Name = "xrTableCell1245";
+            this.xrTableCell1245.StylePriority.UseBorders = false;
+            this.xrTableCell1245.StylePriority.UseFont = false;
+            this.xrTableCell1245.StylePriority.UseForeColor = false;
+            this.xrTableCell1245.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1245.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1245.TextFormatString = "{0:n0}";
+            this.xrTableCell1245.Weight = 0.99998074869982578D;
+            // 
+            // xrTableCell1246
+            // 
+            this.xrTableCell1246.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1246.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_TOTAL_RH],0)")});
+            this.xrTableCell1246.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1246.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1246.Multiline = true;
+            this.xrTableCell1246.Name = "xrTableCell1246";
+            this.xrTableCell1246.StylePriority.UseBorders = false;
+            this.xrTableCell1246.StylePriority.UseFont = false;
+            this.xrTableCell1246.StylePriority.UseForeColor = false;
+            this.xrTableCell1246.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1246.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1246.TextFormatString = "{0:n2}";
+            this.xrTableCell1246.Weight = 0.99999051423233687D;
+            // 
+            // xrTableCell1247
+            // 
+            this.xrTableCell1247.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1247.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_STEAM_KG_HR],0)")});
+            this.xrTableCell1247.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1247.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1247.Multiline = true;
+            this.xrTableCell1247.Name = "xrTableCell1247";
+            this.xrTableCell1247.StylePriority.UseBorders = false;
+            this.xrTableCell1247.StylePriority.UseFont = false;
+            this.xrTableCell1247.StylePriority.UseForeColor = false;
+            this.xrTableCell1247.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1247.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1247.TextFormatString = "{0:n0}";
+            this.xrTableCell1247.Weight = 0.99998074869982589D;
+            // 
+            // xrTableCell1248
+            // 
+            this.xrTableCell1248.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1248.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_NG_TK_M],0)")});
+            this.xrTableCell1248.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1248.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1248.Multiline = true;
+            this.xrTableCell1248.Name = "xrTableCell1248";
+            this.xrTableCell1248.StylePriority.UseBorders = false;
+            this.xrTableCell1248.StylePriority.UseFont = false;
+            this.xrTableCell1248.StylePriority.UseForeColor = false;
+            this.xrTableCell1248.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1248.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1248.TextFormatString = "{0:n0}";
+            this.xrTableCell1248.Weight = 1.0000002797648482D;
+            // 
+            // xrTableCell1249
+            // 
+            this.xrTableCell1249.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1249.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_DSL_TK_LTR],0)")});
+            this.xrTableCell1249.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1249.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1249.Multiline = true;
+            this.xrTableCell1249.Name = "xrTableCell1249";
+            this.xrTableCell1249.StylePriority.UseBorders = false;
+            this.xrTableCell1249.StylePriority.UseFont = false;
+            this.xrTableCell1249.StylePriority.UseForeColor = false;
+            this.xrTableCell1249.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1249.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1249.TextFormatString = "{0:n0}";
+            this.xrTableCell1249.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1250
+            // 
+            this.xrTableCell1250.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1250.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_CNG_TK_M],0)")});
+            this.xrTableCell1250.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1250.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1250.Multiline = true;
+            this.xrTableCell1250.Name = "xrTableCell1250";
+            this.xrTableCell1250.StylePriority.UseBorders = false;
+            this.xrTableCell1250.StylePriority.UseFont = false;
+            this.xrTableCell1250.StylePriority.UseForeColor = false;
+            this.xrTableCell1250.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1250.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1250.TextFormatString = "{0:n0}";
+            this.xrTableCell1250.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1251
+            // 
+            this.xrTableCell1251.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1251.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_LPG_TK_LTR],0)")});
+            this.xrTableCell1251.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1251.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1251.Multiline = true;
+            this.xrTableCell1251.Name = "xrTableCell1251";
+            this.xrTableCell1251.StylePriority.UseBorders = false;
+            this.xrTableCell1251.StylePriority.UseFont = false;
+            this.xrTableCell1251.StylePriority.UseForeColor = false;
+            this.xrTableCell1251.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1251.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1251.TextFormatString = "{0:n0}";
+            this.xrTableCell1251.Weight = 0.99998074869982578D;
+            // 
+            // xrTableCell1252
+            // 
+            this.xrTableCell1252.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1252.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_CHEMICAL_TK],0)")});
+            this.xrTableCell1252.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1252.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1252.Multiline = true;
+            this.xrTableCell1252.Name = "xrTableCell1252";
+            this.xrTableCell1252.StylePriority.UseBorders = false;
+            this.xrTableCell1252.StylePriority.UseFont = false;
+            this.xrTableCell1252.StylePriority.UseForeColor = false;
+            this.xrTableCell1252.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1252.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1252.TextFormatString = "{0:n0}";
+            this.xrTableCell1252.Weight = 1.000000279764848D;
+            // 
+            // xrTableCell1253
+            // 
+            this.xrTableCell1253.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1253.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_OTHER_CONSUMABLE],0)")});
+            this.xrTableCell1253.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1253.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1253.Multiline = true;
+            this.xrTableCell1253.Name = "xrTableCell1253";
+            this.xrTableCell1253.StylePriority.UseBorders = false;
+            this.xrTableCell1253.StylePriority.UseFont = false;
+            this.xrTableCell1253.StylePriority.UseForeColor = false;
+            this.xrTableCell1253.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1253.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1253.TextFormatString = "{0:n0}";
+            this.xrTableCell1253.Weight = 0.99999051423233709D;
+            // 
+            // xrTableCell1254
+            // 
+            this.xrTableCell1254.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1254.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_MAINTENANCE],0)")});
+            this.xrTableCell1254.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1254.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1254.Multiline = true;
+            this.xrTableCell1254.Name = "xrTableCell1254";
+            this.xrTableCell1254.StylePriority.UseBorders = false;
+            this.xrTableCell1254.StylePriority.UseFont = false;
+            this.xrTableCell1254.StylePriority.UseForeColor = false;
+            this.xrTableCell1254.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1254.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1254.TextFormatString = "{0:n0}";
+            this.xrTableCell1254.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1255
+            // 
+            this.xrTableCell1255.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1255.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_TROUBLESHOOTING],0)")});
+            this.xrTableCell1255.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1255.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1255.Multiline = true;
+            this.xrTableCell1255.Name = "xrTableCell1255";
+            this.xrTableCell1255.StylePriority.UseBorders = false;
+            this.xrTableCell1255.StylePriority.UseFont = false;
+            this.xrTableCell1255.StylePriority.UseForeColor = false;
+            this.xrTableCell1255.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1255.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1255.TextFormatString = "{0:n0}";
+            this.xrTableCell1255.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1256
+            // 
+            this.xrTableCell1256.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1256.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_SERVICE_CHARGE],0)")});
+            this.xrTableCell1256.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1256.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1256.Multiline = true;
+            this.xrTableCell1256.Name = "xrTableCell1256";
+            this.xrTableCell1256.StylePriority.UseBorders = false;
+            this.xrTableCell1256.StylePriority.UseFont = false;
+            this.xrTableCell1256.StylePriority.UseForeColor = false;
+            this.xrTableCell1256.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1256.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1256.TextFormatString = "{0:n0}";
+            this.xrTableCell1256.Weight = 0.99999051423233687D;
+            // 
+            // xrTableCell1257
+            // 
+            this.xrTableCell1257.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1257.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_KWH],0)")});
+            this.xrTableCell1257.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1257.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1257.Multiline = true;
+            this.xrTableCell1257.Name = "xrTableCell1257";
+            this.xrTableCell1257.StylePriority.UseBorders = false;
+            this.xrTableCell1257.StylePriority.UseFont = false;
+            this.xrTableCell1257.StylePriority.UseForeColor = false;
+            this.xrTableCell1257.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1257.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1257.TextFormatString = "{0:n0}";
+            this.xrTableCell1257.Weight = 0.999990514232337D;
+            // 
+            // xrTableCell1258
+            // 
+            this.xrTableCell1258.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1258.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_TOTAL],0)")});
+            this.xrTableCell1258.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1258.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1258.Multiline = true;
+            this.xrTableCell1258.Name = "xrTableCell1258";
+            this.xrTableCell1258.StylePriority.UseBorders = false;
+            this.xrTableCell1258.StylePriority.UseFont = false;
+            this.xrTableCell1258.StylePriority.UseForeColor = false;
+            this.xrTableCell1258.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1258.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1258.TextFormatString = "{0:n0}";
+            this.xrTableCell1258.Weight = 0.99999051423233709D;
+            // 
+            // xrTableCell1259
+            // 
+            this.xrTableCell1259.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1259.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_TK_KG_STEAM_GEN_COST],0)")});
+            this.xrTableCell1259.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1259.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1259.Multiline = true;
+            this.xrTableCell1259.Name = "xrTableCell1259";
+            this.xrTableCell1259.StylePriority.UseBorders = false;
+            this.xrTableCell1259.StylePriority.UseFont = false;
+            this.xrTableCell1259.StylePriority.UseForeColor = false;
+            this.xrTableCell1259.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1259.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1259.TextFormatString = "{0:n2}";
+            this.xrTableCell1259.Weight = 1.1999495810617316D;
+            // 
+            // xrTableCell1260
+            // 
+            this.xrTableCell1260.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1260.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_DSL_CON_LTR],0)")});
+            this.xrTableCell1260.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1260.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1260.Multiline = true;
+            this.xrTableCell1260.Name = "xrTableCell1260";
+            this.xrTableCell1260.StylePriority.UseBorders = false;
+            this.xrTableCell1260.StylePriority.UseFont = false;
+            this.xrTableCell1260.StylePriority.UseForeColor = false;
+            this.xrTableCell1260.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1260.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1260.TextFormatString = "{0:n0}";
+            this.xrTableCell1260.Weight = 0.99995146330990148D;
+            // 
+            // xrTableCell1261
+            // 
+            this.xrTableCell1261.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1261.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_DSL_RH],0)")});
+            this.xrTableCell1261.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1261.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1261.Multiline = true;
+            this.xrTableCell1261.Name = "xrTableCell1261";
+            this.xrTableCell1261.StylePriority.UseBorders = false;
+            this.xrTableCell1261.StylePriority.UseFont = false;
+            this.xrTableCell1261.StylePriority.UseForeColor = false;
+            this.xrTableCell1261.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1261.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1261.TextFormatString = "{0:n2}";
+            this.xrTableCell1261.Weight = 0.99995144689487625D;
+            // 
+            // xrTableCell1262
+            // 
+            this.xrTableCell1262.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1262.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_DSL_LTR_HR],0)")});
+            this.xrTableCell1262.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1262.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1262.Multiline = true;
+            this.xrTableCell1262.Name = "xrTableCell1262";
+            this.xrTableCell1262.StylePriority.UseBorders = false;
+            this.xrTableCell1262.StylePriority.UseFont = false;
+            this.xrTableCell1262.StylePriority.UseForeColor = false;
+            this.xrTableCell1262.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1262.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1262.TextFormatString = "{0:n0}";
+            this.xrTableCell1262.Weight = 0.99995144689487658D;
+            // 
+            // xrTableCell1263
+            // 
+            this.xrTableCell1263.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1263.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_NG_CON_M],0)")});
+            this.xrTableCell1263.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1263.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1263.Multiline = true;
+            this.xrTableCell1263.Name = "xrTableCell1263";
+            this.xrTableCell1263.StylePriority.UseBorders = false;
+            this.xrTableCell1263.StylePriority.UseFont = false;
+            this.xrTableCell1263.StylePriority.UseForeColor = false;
+            this.xrTableCell1263.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1263.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1263.TextFormatString = "{0:n0}";
+            this.xrTableCell1263.Weight = 0.99995145615354841D;
+            // 
+            // xrTableCell1264
+            // 
+            this.xrTableCell1264.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1264.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_NG_RH],0)")});
+            this.xrTableCell1264.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1264.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1264.Multiline = true;
+            this.xrTableCell1264.Name = "xrTableCell1264";
+            this.xrTableCell1264.StylePriority.UseBorders = false;
+            this.xrTableCell1264.StylePriority.UseFont = false;
+            this.xrTableCell1264.StylePriority.UseForeColor = false;
+            this.xrTableCell1264.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1264.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1264.TextFormatString = "{0:n2}";
+            this.xrTableCell1264.Weight = 0.99995148459051331D;
+            // 
+            // xrTableCell1265
+            // 
+            this.xrTableCell1265.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1265.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_NG_M_HR],0)")});
+            this.xrTableCell1265.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1265.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1265.Multiline = true;
+            this.xrTableCell1265.Name = "xrTableCell1265";
+            this.xrTableCell1265.StylePriority.UseBorders = false;
+            this.xrTableCell1265.StylePriority.UseFont = false;
+            this.xrTableCell1265.StylePriority.UseForeColor = false;
+            this.xrTableCell1265.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1265.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1265.TextFormatString = "{0:n0}";
+            this.xrTableCell1265.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1266
+            // 
+            this.xrTableCell1266.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1266.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_CNG_CON_M],0)")});
+            this.xrTableCell1266.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1266.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1266.Multiline = true;
+            this.xrTableCell1266.Name = "xrTableCell1266";
+            this.xrTableCell1266.StylePriority.UseBorders = false;
+            this.xrTableCell1266.StylePriority.UseFont = false;
+            this.xrTableCell1266.StylePriority.UseForeColor = false;
+            this.xrTableCell1266.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1266.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1266.TextFormatString = "{0:n0}";
+            this.xrTableCell1266.Weight = 0.99995144684761472D;
+            // 
+            // xrTableCell1267
+            // 
+            this.xrTableCell1267.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1267.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_CNG_RH],0)")});
+            this.xrTableCell1267.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1267.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1267.Multiline = true;
+            this.xrTableCell1267.Name = "xrTableCell1267";
+            this.xrTableCell1267.StylePriority.UseBorders = false;
+            this.xrTableCell1267.StylePriority.UseFont = false;
+            this.xrTableCell1267.StylePriority.UseForeColor = false;
+            this.xrTableCell1267.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1267.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1267.TextFormatString = "{0:n2}";
+            this.xrTableCell1267.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1268
+            // 
+            this.xrTableCell1268.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1268.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_CNG_M_HR],0)")});
+            this.xrTableCell1268.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1268.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1268.Multiline = true;
+            this.xrTableCell1268.Name = "xrTableCell1268";
+            this.xrTableCell1268.StylePriority.UseBorders = false;
+            this.xrTableCell1268.StylePriority.UseFont = false;
+            this.xrTableCell1268.StylePriority.UseForeColor = false;
+            this.xrTableCell1268.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1268.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1268.TextFormatString = "{0:n0}";
+            this.xrTableCell1268.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1269
+            // 
+            this.xrTableCell1269.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1269.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_LPG_CON_KG],0)")});
+            this.xrTableCell1269.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1269.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1269.Multiline = true;
+            this.xrTableCell1269.Name = "xrTableCell1269";
+            this.xrTableCell1269.StylePriority.UseBorders = false;
+            this.xrTableCell1269.StylePriority.UseFont = false;
+            this.xrTableCell1269.StylePriority.UseForeColor = false;
+            this.xrTableCell1269.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1269.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1269.TextFormatString = "{0:n0}";
+            this.xrTableCell1269.Weight = 0.9999514468476145D;
+            // 
+            // xrTableCell1270
+            // 
+            this.xrTableCell1270.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1270.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_LPG_RH],0)")});
+            this.xrTableCell1270.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1270.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1270.Multiline = true;
+            this.xrTableCell1270.Name = "xrTableCell1270";
+            this.xrTableCell1270.StylePriority.UseBorders = false;
+            this.xrTableCell1270.StylePriority.UseFont = false;
+            this.xrTableCell1270.StylePriority.UseForeColor = false;
+            this.xrTableCell1270.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1270.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1270.TextFormatString = "{0:n2}";
+            this.xrTableCell1270.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1271
+            // 
+            this.xrTableCell1271.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1271.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_LPG_KG_HR],0)")});
+            this.xrTableCell1271.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1271.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1271.Multiline = true;
+            this.xrTableCell1271.Name = "xrTableCell1271";
+            this.xrTableCell1271.StylePriority.UseBorders = false;
+            this.xrTableCell1271.StylePriority.UseFont = false;
+            this.xrTableCell1271.StylePriority.UseForeColor = false;
+            this.xrTableCell1271.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1271.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1271.TextFormatString = "{0:n0}";
+            this.xrTableCell1271.Weight = 0.9999514468476145D;
+            // 
+            // xrTableCell1272
+            // 
+            this.xrTableCell1272.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1272.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_WATER_INLET_LTR],0)")});
+            this.xrTableCell1272.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1272.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1272.Multiline = true;
+            this.xrTableCell1272.Name = "xrTableCell1272";
+            this.xrTableCell1272.StylePriority.UseBorders = false;
+            this.xrTableCell1272.StylePriority.UseFont = false;
+            this.xrTableCell1272.StylePriority.UseForeColor = false;
+            this.xrTableCell1272.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1272.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1272.TextFormatString = "{0:n0}";
+            this.xrTableCell1272.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1273
+            // 
+            this.xrTableCell1273.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1273.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_STAEM_GEN_KG],0)")});
+            this.xrTableCell1273.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1273.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1273.Multiline = true;
+            this.xrTableCell1273.Name = "xrTableCell1273";
+            this.xrTableCell1273.StylePriority.UseBorders = false;
+            this.xrTableCell1273.StylePriority.UseFont = false;
+            this.xrTableCell1273.StylePriority.UseForeColor = false;
+            this.xrTableCell1273.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1273.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1273.TextFormatString = "{0:n0}";
+            this.xrTableCell1273.Weight = 0.99995144684761472D;
+            // 
+            // xrTableCell1274
+            // 
+            this.xrTableCell1274.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1274.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_TOTAL_RH],0)")});
+            this.xrTableCell1274.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1274.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1274.Multiline = true;
+            this.xrTableCell1274.Name = "xrTableCell1274";
+            this.xrTableCell1274.StylePriority.UseBorders = false;
+            this.xrTableCell1274.StylePriority.UseFont = false;
+            this.xrTableCell1274.StylePriority.UseForeColor = false;
+            this.xrTableCell1274.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1274.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1274.TextFormatString = "{0:n2}";
+            this.xrTableCell1274.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1275
+            // 
+            this.xrTableCell1275.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1275.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_STEAM_KG_HR],0)")});
+            this.xrTableCell1275.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1275.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1275.Multiline = true;
+            this.xrTableCell1275.Name = "xrTableCell1275";
+            this.xrTableCell1275.StylePriority.UseBorders = false;
+            this.xrTableCell1275.StylePriority.UseFont = false;
+            this.xrTableCell1275.StylePriority.UseForeColor = false;
+            this.xrTableCell1275.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1275.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1275.TextFormatString = "{0:n0}";
+            this.xrTableCell1275.Weight = 0.99995144684761472D;
+            // 
+            // xrTableCell1276
+            // 
+            this.xrTableCell1276.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1276.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_NG_TK_M],0)")});
+            this.xrTableCell1276.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1276.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1276.Multiline = true;
+            this.xrTableCell1276.Name = "xrTableCell1276";
+            this.xrTableCell1276.StylePriority.UseBorders = false;
+            this.xrTableCell1276.StylePriority.UseFont = false;
+            this.xrTableCell1276.StylePriority.UseForeColor = false;
+            this.xrTableCell1276.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1276.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1276.TextFormatString = "{0:n0}";
+            this.xrTableCell1276.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1277
+            // 
+            this.xrTableCell1277.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1277.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_DSL_TK_LTR],0)")});
+            this.xrTableCell1277.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1277.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1277.Multiline = true;
+            this.xrTableCell1277.Name = "xrTableCell1277";
+            this.xrTableCell1277.StylePriority.UseBorders = false;
+            this.xrTableCell1277.StylePriority.UseFont = false;
+            this.xrTableCell1277.StylePriority.UseForeColor = false;
+            this.xrTableCell1277.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1277.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1277.TextFormatString = "{0:n0}";
+            this.xrTableCell1277.Weight = 0.99995144684761472D;
+            // 
+            // xrTableCell1278
+            // 
+            this.xrTableCell1278.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1278.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_CNG_TK_M],0)")});
+            this.xrTableCell1278.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1278.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1278.Multiline = true;
+            this.xrTableCell1278.Name = "xrTableCell1278";
+            this.xrTableCell1278.StylePriority.UseBorders = false;
+            this.xrTableCell1278.StylePriority.UseFont = false;
+            this.xrTableCell1278.StylePriority.UseForeColor = false;
+            this.xrTableCell1278.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1278.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1278.TextFormatString = "{0:n0}";
+            this.xrTableCell1278.Weight = 0.99995144684761483D;
+            // 
+            // xrTableCell1279
+            // 
+            this.xrTableCell1279.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1279.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_LPG_TK_LTR],0)")});
+            this.xrTableCell1279.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1279.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1279.Multiline = true;
+            this.xrTableCell1279.Name = "xrTableCell1279";
+            this.xrTableCell1279.StylePriority.UseBorders = false;
+            this.xrTableCell1279.StylePriority.UseFont = false;
+            this.xrTableCell1279.StylePriority.UseForeColor = false;
+            this.xrTableCell1279.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1279.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1279.TextFormatString = "{0:n0}";
+            this.xrTableCell1279.Weight = 0.999951448270282D;
+            // 
+            // xrTableCell1280
+            // 
+            this.xrTableCell1280.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1280.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_CHEMICAL_TK],0)")});
+            this.xrTableCell1280.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1280.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1280.Multiline = true;
+            this.xrTableCell1280.Name = "xrTableCell1280";
+            this.xrTableCell1280.StylePriority.UseBorders = false;
+            this.xrTableCell1280.StylePriority.UseFont = false;
+            this.xrTableCell1280.StylePriority.UseForeColor = false;
+            this.xrTableCell1280.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1280.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1280.TextFormatString = "{0:n0}";
+            this.xrTableCell1280.Weight = 0.99995144827028193D;
+            // 
+            // xrTableCell1281
+            // 
+            this.xrTableCell1281.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1281.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_OTHER_CONSUMABLE],0)")});
+            this.xrTableCell1281.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1281.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1281.Multiline = true;
+            this.xrTableCell1281.Name = "xrTableCell1281";
+            this.xrTableCell1281.StylePriority.UseBorders = false;
+            this.xrTableCell1281.StylePriority.UseFont = false;
+            this.xrTableCell1281.StylePriority.UseForeColor = false;
+            this.xrTableCell1281.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1281.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1281.TextFormatString = "{0:n0}";
+            this.xrTableCell1281.Weight = 0.99995144827028193D;
+            // 
+            // xrTableCell1282
+            // 
+            this.xrTableCell1282.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1282.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_MAINTENANCE],0)")});
+            this.xrTableCell1282.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1282.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1282.Multiline = true;
+            this.xrTableCell1282.Name = "xrTableCell1282";
+            this.xrTableCell1282.StylePriority.UseBorders = false;
+            this.xrTableCell1282.StylePriority.UseFont = false;
+            this.xrTableCell1282.StylePriority.UseForeColor = false;
+            this.xrTableCell1282.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1282.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1282.TextFormatString = "{0:n0}";
+            this.xrTableCell1282.Weight = 0.999951448270282D;
+            // 
+            // xrTableCell1283
+            // 
+            this.xrTableCell1283.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1283.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_TROUBLESHOOTING],0)")});
+            this.xrTableCell1283.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1283.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1283.Multiline = true;
+            this.xrTableCell1283.Name = "xrTableCell1283";
+            this.xrTableCell1283.StylePriority.UseBorders = false;
+            this.xrTableCell1283.StylePriority.UseFont = false;
+            this.xrTableCell1283.StylePriority.UseForeColor = false;
+            this.xrTableCell1283.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1283.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1283.TextFormatString = "{0:n0}";
+            this.xrTableCell1283.Weight = 0.99995144827028193D;
+            // 
+            // xrTableCell1284
+            // 
+            this.xrTableCell1284.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1284.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_SERVICE_CHARGE],0)")});
+            this.xrTableCell1284.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1284.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1284.Multiline = true;
+            this.xrTableCell1284.Name = "xrTableCell1284";
+            this.xrTableCell1284.StylePriority.UseBorders = false;
+            this.xrTableCell1284.StylePriority.UseFont = false;
+            this.xrTableCell1284.StylePriority.UseForeColor = false;
+            this.xrTableCell1284.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1284.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1284.TextFormatString = "{0:n0}";
+            this.xrTableCell1284.Weight = 0.99995144827028193D;
+            // 
+            // xrTableCell1285
+            // 
+            this.xrTableCell1285.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1285.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_KWH],0)")});
+            this.xrTableCell1285.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1285.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1285.Multiline = true;
+            this.xrTableCell1285.Name = "xrTableCell1285";
+            this.xrTableCell1285.StylePriority.UseBorders = false;
+            this.xrTableCell1285.StylePriority.UseFont = false;
+            this.xrTableCell1285.StylePriority.UseForeColor = false;
+            this.xrTableCell1285.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1285.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1285.TextFormatString = "{0:n0}";
+            this.xrTableCell1285.Weight = 0.999951448270282D;
+            // 
+            // xrTableCell1286
+            // 
+            this.xrTableCell1286.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1286.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_TOTAL],0)")});
+            this.xrTableCell1286.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1286.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1286.Multiline = true;
+            this.xrTableCell1286.Name = "xrTableCell1286";
+            this.xrTableCell1286.StylePriority.UseBorders = false;
+            this.xrTableCell1286.StylePriority.UseFont = false;
+            this.xrTableCell1286.StylePriority.UseForeColor = false;
+            this.xrTableCell1286.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1286.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1286.TextFormatString = "{0:n0}";
+            this.xrTableCell1286.Weight = 0.99995144827028193D;
+            // 
+            // xrTableCell1287
+            // 
+            this.xrTableCell1287.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1287.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_TK_KG_STEAM_GEN_COST],0)")});
+            this.xrTableCell1287.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1287.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1287.Multiline = true;
+            this.xrTableCell1287.Name = "xrTableCell1287";
+            this.xrTableCell1287.StylePriority.UseBorders = false;
+            this.xrTableCell1287.StylePriority.UseFont = false;
+            this.xrTableCell1287.StylePriority.UseForeColor = false;
+            this.xrTableCell1287.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1287.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1287.TextFormatString = "{0:n2}";
+            this.xrTableCell1287.Weight = 1.1999495529837176D;
+            // 
+            // xrTableCell1288
+            // 
+            this.xrTableCell1288.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1288.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([WPC_TOTAL_DRAWING],0)")});
+            this.xrTableCell1288.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1288.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1288.Multiline = true;
+            this.xrTableCell1288.Name = "xrTableCell1288";
+            this.xrTableCell1288.StylePriority.UseBorders = false;
+            this.xrTableCell1288.StylePriority.UseFont = false;
+            this.xrTableCell1288.StylePriority.UseForeColor = false;
+            this.xrTableCell1288.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1288.Text = "xrTableCell405";
+            this.xrTableCell1288.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1288.TextFormatString = "{0:n0}";
+            this.xrTableCell1288.Weight = 1.0082130792499904D;
+            // 
+            // xrTableCell1289
+            // 
+            this.xrTableCell1289.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1289.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([WPC_SOFTNER_GENERATION],0)")});
+            this.xrTableCell1289.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1289.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1289.Multiline = true;
+            this.xrTableCell1289.Name = "xrTableCell1289";
+            this.xrTableCell1289.StylePriority.UseBorders = false;
+            this.xrTableCell1289.StylePriority.UseFont = false;
+            this.xrTableCell1289.StylePriority.UseForeColor = false;
+            this.xrTableCell1289.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1289.Text = "xrTableCell406";
+            this.xrTableCell1289.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1289.TextFormatString = "{0:n0}";
+            this.xrTableCell1289.Weight = 1.0082130792499904D;
+            // 
+            // xrTableCell1290
+            // 
+            this.xrTableCell1290.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1290.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([WPC_TOTAL_COST],0)")});
+            this.xrTableCell1290.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1290.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1290.Multiline = true;
+            this.xrTableCell1290.Name = "xrTableCell1290";
+            this.xrTableCell1290.StylePriority.UseBorders = false;
+            this.xrTableCell1290.StylePriority.UseFont = false;
+            this.xrTableCell1290.StylePriority.UseForeColor = false;
+            this.xrTableCell1290.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1290.Text = "xrTableCell410";
+            this.xrTableCell1290.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1290.TextFormatString = "{0:n0}";
+            this.xrTableCell1290.Weight = 1.0082130792499904D;
+            // 
+            // xrTableCell1291
+            // 
+            this.xrTableCell1291.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1291.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([WPC_TK_MC_SOFT_WATER],0)")});
+            this.xrTableCell1291.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1291.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1291.Multiline = true;
+            this.xrTableCell1291.Name = "xrTableCell1291";
+            this.xrTableCell1291.StylePriority.UseBorders = false;
+            this.xrTableCell1291.StylePriority.UseFont = false;
+            this.xrTableCell1291.StylePriority.UseForeColor = false;
+            this.xrTableCell1291.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1291.Text = "xrTableCell412";
+            this.xrTableCell1291.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1291.TextFormatString = "{0:n2}";
+            this.xrTableCell1291.Weight = 1.0082131224893285D;
+            // 
+            // xrTableCell1292
+            // 
+            this.xrTableCell1292.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1292.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DOSHION51_CONS],0)")});
+            this.xrTableCell1292.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1292.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1292.Multiline = true;
+            this.xrTableCell1292.Name = "xrTableCell1292";
+            this.xrTableCell1292.StylePriority.UseBorders = false;
+            this.xrTableCell1292.StylePriority.UseFont = false;
+            this.xrTableCell1292.StylePriority.UseForeColor = false;
+            this.xrTableCell1292.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1292.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1292.TextFormatString = "{0:n0}";
+            this.xrTableCell1292.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1293
+            // 
+            this.xrTableCell1293.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1293.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DOSHION51_COST],0)")});
+            this.xrTableCell1293.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1293.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1293.Multiline = true;
+            this.xrTableCell1293.Name = "xrTableCell1293";
+            this.xrTableCell1293.StylePriority.UseBorders = false;
+            this.xrTableCell1293.StylePriority.UseFont = false;
+            this.xrTableCell1293.StylePriority.UseForeColor = false;
+            this.xrTableCell1293.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1293.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1293.TextFormatString = "{0:n0}";
+            this.xrTableCell1293.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1294
+            // 
+            this.xrTableCell1294.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1294.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DOSHION52_CONS],0)")});
+            this.xrTableCell1294.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1294.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1294.Multiline = true;
+            this.xrTableCell1294.Name = "xrTableCell1294";
+            this.xrTableCell1294.StylePriority.UseBorders = false;
+            this.xrTableCell1294.StylePriority.UseFont = false;
+            this.xrTableCell1294.StylePriority.UseForeColor = false;
+            this.xrTableCell1294.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1294.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1294.TextFormatString = "{0:n0}";
+            this.xrTableCell1294.Weight = 1.00821312285205D;
+            // 
+            // xrTableCell1295
+            // 
+            this.xrTableCell1295.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1295.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DOSHION52_COST],0)")});
+            this.xrTableCell1295.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1295.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1295.Multiline = true;
+            this.xrTableCell1295.Name = "xrTableCell1295";
+            this.xrTableCell1295.StylePriority.UseBorders = false;
+            this.xrTableCell1295.StylePriority.UseFont = false;
+            this.xrTableCell1295.StylePriority.UseForeColor = false;
+            this.xrTableCell1295.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1295.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1295.TextFormatString = "{0:n0}";
+            this.xrTableCell1295.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1296
+            // 
+            this.xrTableCell1296.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1296.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DO_SCALE65_CONS],0)")});
+            this.xrTableCell1296.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1296.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1296.Multiline = true;
+            this.xrTableCell1296.Name = "xrTableCell1296";
+            this.xrTableCell1296.StylePriority.UseBorders = false;
+            this.xrTableCell1296.StylePriority.UseFont = false;
+            this.xrTableCell1296.StylePriority.UseForeColor = false;
+            this.xrTableCell1296.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1296.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1296.TextFormatString = "{0:n0}";
+            this.xrTableCell1296.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1297
+            // 
+            this.xrTableCell1297.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1297.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DO_SCALE65_COST],0)")});
+            this.xrTableCell1297.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1297.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1297.Multiline = true;
+            this.xrTableCell1297.Name = "xrTableCell1297";
+            this.xrTableCell1297.StylePriority.UseBorders = false;
+            this.xrTableCell1297.StylePriority.UseFont = false;
+            this.xrTableCell1297.StylePriority.UseForeColor = false;
+            this.xrTableCell1297.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1297.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1297.TextFormatString = "{0:n0}";
+            this.xrTableCell1297.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1298
+            // 
+            this.xrTableCell1298.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1298.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_H2SO4_CONS],0)")});
+            this.xrTableCell1298.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1298.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1298.Multiline = true;
+            this.xrTableCell1298.Name = "xrTableCell1298";
+            this.xrTableCell1298.StylePriority.UseBorders = false;
+            this.xrTableCell1298.StylePriority.UseFont = false;
+            this.xrTableCell1298.StylePriority.UseForeColor = false;
+            this.xrTableCell1298.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1298.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1298.TextFormatString = "{0:n0}";
+            this.xrTableCell1298.Weight = 1.00821312285205D;
+            // 
+            // xrTableCell1299
+            // 
+            this.xrTableCell1299.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1299.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_H2SO4_COST],0)")});
+            this.xrTableCell1299.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1299.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1299.Multiline = true;
+            this.xrTableCell1299.Name = "xrTableCell1299";
+            this.xrTableCell1299.StylePriority.UseBorders = false;
+            this.xrTableCell1299.StylePriority.UseFont = false;
+            this.xrTableCell1299.StylePriority.UseForeColor = false;
+            this.xrTableCell1299.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1299.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1299.TextFormatString = "{0:n0}";
+            this.xrTableCell1299.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1300
+            // 
+            this.xrTableCell1300.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1300.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DISPERGO_CONS],0)")});
+            this.xrTableCell1300.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1300.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1300.Multiline = true;
+            this.xrTableCell1300.Name = "xrTableCell1300";
+            this.xrTableCell1300.StylePriority.UseBorders = false;
+            this.xrTableCell1300.StylePriority.UseFont = false;
+            this.xrTableCell1300.StylePriority.UseForeColor = false;
+            this.xrTableCell1300.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1300.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1300.TextFormatString = "{0:n0}";
+            this.xrTableCell1300.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1301
+            // 
+            this.xrTableCell1301.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1301.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DISPERGO_COST],0)")});
+            this.xrTableCell1301.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1301.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1301.Multiline = true;
+            this.xrTableCell1301.Name = "xrTableCell1301";
+            this.xrTableCell1301.StylePriority.UseBorders = false;
+            this.xrTableCell1301.StylePriority.UseFont = false;
+            this.xrTableCell1301.StylePriority.UseForeColor = false;
+            this.xrTableCell1301.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1301.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1301.TextFormatString = "{0:n0}";
+            this.xrTableCell1301.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1302
+            // 
+            this.xrTableCell1302.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1302.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_NA2S2O5_CONS],0)")});
+            this.xrTableCell1302.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1302.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1302.Multiline = true;
+            this.xrTableCell1302.Name = "xrTableCell1302";
+            this.xrTableCell1302.StylePriority.UseBorders = false;
+            this.xrTableCell1302.StylePriority.UseFont = false;
+            this.xrTableCell1302.StylePriority.UseForeColor = false;
+            this.xrTableCell1302.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1302.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1302.TextFormatString = "{0:n0}";
+            this.xrTableCell1302.Weight = 1.00821312285205D;
+            // 
+            // xrTableCell1303
+            // 
+            this.xrTableCell1303.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1303.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_NA2S2O5_COST],0)")});
+            this.xrTableCell1303.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1303.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1303.Multiline = true;
+            this.xrTableCell1303.Name = "xrTableCell1303";
+            this.xrTableCell1303.StylePriority.UseBorders = false;
+            this.xrTableCell1303.StylePriority.UseFont = false;
+            this.xrTableCell1303.StylePriority.UseForeColor = false;
+            this.xrTableCell1303.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1303.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1303.TextFormatString = "{0:n0}";
+            this.xrTableCell1303.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1304
+            // 
+            this.xrTableCell1304.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1304.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_ACID_CLEANER_CONS],0)")});
+            this.xrTableCell1304.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1304.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1304.Multiline = true;
+            this.xrTableCell1304.Name = "xrTableCell1304";
+            this.xrTableCell1304.StylePriority.UseBorders = false;
+            this.xrTableCell1304.StylePriority.UseFont = false;
+            this.xrTableCell1304.StylePriority.UseForeColor = false;
+            this.xrTableCell1304.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1304.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1304.TextFormatString = "{0:n0}";
+            this.xrTableCell1304.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1305
+            // 
+            this.xrTableCell1305.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1305.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_ACID_CLEANER_COST],0)")});
+            this.xrTableCell1305.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1305.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1305.Multiline = true;
+            this.xrTableCell1305.Name = "xrTableCell1305";
+            this.xrTableCell1305.StylePriority.UseBorders = false;
+            this.xrTableCell1305.StylePriority.UseFont = false;
+            this.xrTableCell1305.StylePriority.UseForeColor = false;
+            this.xrTableCell1305.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1305.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1305.TextFormatString = "{0:n0}";
+            this.xrTableCell1305.Weight = 1.0082131228520501D;
+            // 
+            // xrTableCell1306
+            // 
+            this.xrTableCell1306.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1306.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_ALKALINE_CLEANER_CONS],0)")});
+            this.xrTableCell1306.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1306.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1306.Multiline = true;
+            this.xrTableCell1306.Name = "xrTableCell1306";
+            this.xrTableCell1306.StylePriority.UseBorders = false;
+            this.xrTableCell1306.StylePriority.UseFont = false;
+            this.xrTableCell1306.StylePriority.UseForeColor = false;
+            this.xrTableCell1306.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1306.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1306.TextFormatString = "{0:n0}";
+            this.xrTableCell1306.Weight = 1.0999895990228392D;
+            // 
+            // xrTableCell1307
+            // 
+            this.xrTableCell1307.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1307.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_ALKALINE_CLEANER_COST],0)")});
+            this.xrTableCell1307.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1307.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1307.Multiline = true;
+            this.xrTableCell1307.Name = "xrTableCell1307";
+            this.xrTableCell1307.StylePriority.UseBorders = false;
+            this.xrTableCell1307.StylePriority.UseFont = false;
+            this.xrTableCell1307.StylePriority.UseForeColor = false;
+            this.xrTableCell1307.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1307.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1307.TextFormatString = "{0:n0}";
+            this.xrTableCell1307.Weight = 1.0998528926425755D;
+            // 
+            // xrTableCell1308
+            // 
+            this.xrTableCell1308.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1308.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DAILY_RUNNING_HOUR],0)")});
+            this.xrTableCell1308.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1308.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1308.Multiline = true;
+            this.xrTableCell1308.Name = "xrTableCell1308";
+            this.xrTableCell1308.StylePriority.UseBorders = false;
+            this.xrTableCell1308.StylePriority.UseFont = false;
+            this.xrTableCell1308.StylePriority.UseForeColor = false;
+            this.xrTableCell1308.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1308.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1308.TextFormatString = "{0:n2}";
+            this.xrTableCell1308.Weight = 0.999873362303878D;
+            // 
+            // xrTableCell1309
+            // 
+            this.xrTableCell1309.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1309.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_TOTAL_CHEMICAL_COST],0)")});
+            this.xrTableCell1309.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1309.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1309.Multiline = true;
+            this.xrTableCell1309.Name = "xrTableCell1309";
+            this.xrTableCell1309.StylePriority.UseBorders = false;
+            this.xrTableCell1309.StylePriority.UseFont = false;
+            this.xrTableCell1309.StylePriority.UseForeColor = false;
+            this.xrTableCell1309.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1309.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1309.TextFormatString = "{0:n0}";
+            this.xrTableCell1309.Weight = 0.999873362303878D;
+            // 
+            // xrTableCell1310
+            // 
+            this.xrTableCell1310.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1310.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_SERVICE_CHARGE],0)")});
+            this.xrTableCell1310.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1310.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1310.Multiline = true;
+            this.xrTableCell1310.Name = "xrTableCell1310";
+            this.xrTableCell1310.StylePriority.UseBorders = false;
+            this.xrTableCell1310.StylePriority.UseFont = false;
+            this.xrTableCell1310.StylePriority.UseForeColor = false;
+            this.xrTableCell1310.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1310.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1310.TextFormatString = "{0:n0}";
+            this.xrTableCell1310.Weight = 0.99987336230387791D;
+            // 
+            // xrTableCell1311
+            // 
+            this.xrTableCell1311.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1311.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_MAINTENANCE_COST],0)")});
+            this.xrTableCell1311.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1311.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1311.Multiline = true;
+            this.xrTableCell1311.Name = "xrTableCell1311";
+            this.xrTableCell1311.StylePriority.UseBorders = false;
+            this.xrTableCell1311.StylePriority.UseFont = false;
+            this.xrTableCell1311.StylePriority.UseForeColor = false;
+            this.xrTableCell1311.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1311.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1311.TextFormatString = "{0:n0}";
+            this.xrTableCell1311.Weight = 0.99987336230387813D;
+            // 
+            // xrTableCell1312
+            // 
+            this.xrTableCell1312.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1312.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_MANPOWER_SALARY],0)")});
+            this.xrTableCell1312.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1312.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1312.Multiline = true;
+            this.xrTableCell1312.Name = "xrTableCell1312";
+            this.xrTableCell1312.StylePriority.UseBorders = false;
+            this.xrTableCell1312.StylePriority.UseFont = false;
+            this.xrTableCell1312.StylePriority.UseForeColor = false;
+            this.xrTableCell1312.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1312.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1312.TextFormatString = "{0:n0}";
+            this.xrTableCell1312.Weight = 0.999873362303878D;
+            // 
+            // xrTableCell1313
+            // 
+            this.xrTableCell1313.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1313.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_GRAND_TOTAL_COST],0)")});
+            this.xrTableCell1313.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1313.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1313.Multiline = true;
+            this.xrTableCell1313.Name = "xrTableCell1313";
+            this.xrTableCell1313.StylePriority.UseBorders = false;
+            this.xrTableCell1313.StylePriority.UseFont = false;
+            this.xrTableCell1313.StylePriority.UseForeColor = false;
+            this.xrTableCell1313.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1313.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1313.TextFormatString = "{0:n0}";
+            this.xrTableCell1313.Weight = 0.99987336230387813D;
+            // 
+            // xrTableCell1314
+            // 
+            this.xrTableCell1314.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1314.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_EFF_FLOW_RO_PLANT],0)")});
+            this.xrTableCell1314.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1314.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1314.Multiline = true;
+            this.xrTableCell1314.Name = "xrTableCell1314";
+            this.xrTableCell1314.StylePriority.UseBorders = false;
+            this.xrTableCell1314.StylePriority.UseFont = false;
+            this.xrTableCell1314.StylePriority.UseForeColor = false;
+            this.xrTableCell1314.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1314.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1314.TextFormatString = "{0:n0}";
+            this.xrTableCell1314.Weight = 0.99987336230387791D;
+            // 
+            // xrTableCell1315
+            // 
+            this.xrTableCell1315.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1315.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_EFF_FLOW_RO_SOFT],0)")});
+            this.xrTableCell1315.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1315.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1315.Multiline = true;
+            this.xrTableCell1315.Name = "xrTableCell1315";
+            this.xrTableCell1315.StylePriority.UseBorders = false;
+            this.xrTableCell1315.StylePriority.UseFont = false;
+            this.xrTableCell1315.StylePriority.UseForeColor = false;
+            this.xrTableCell1315.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1315.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1315.TextFormatString = "{0:n0}";
+            this.xrTableCell1315.Weight = 0.9998733472218454D;
+            // 
+            // xrTableCell1316
+            // 
+            this.xrTableCell1316.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1316.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_RO_SOFT_WATER_FLOW],0)")});
+            this.xrTableCell1316.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1316.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1316.Multiline = true;
+            this.xrTableCell1316.Name = "xrTableCell1316";
+            this.xrTableCell1316.StylePriority.UseBorders = false;
+            this.xrTableCell1316.StylePriority.UseFont = false;
+            this.xrTableCell1316.StylePriority.UseForeColor = false;
+            this.xrTableCell1316.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1316.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1316.TextFormatString = "{0:n0}";
+            this.xrTableCell1316.Weight = 1.0997942448256339D;
+            // 
+            // xrTableCell1317
+            // 
+            this.xrTableCell1317.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1317.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_EFF_FLOW_RO_REJECTION],0)")});
+            this.xrTableCell1317.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1317.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1317.Multiline = true;
+            this.xrTableCell1317.Name = "xrTableCell1317";
+            this.xrTableCell1317.StylePriority.UseBorders = false;
+            this.xrTableCell1317.StylePriority.UseFont = false;
+            this.xrTableCell1317.StylePriority.UseForeColor = false;
+            this.xrTableCell1317.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1317.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1317.TextFormatString = "{0:n0}";
+            this.xrTableCell1317.Weight = 1.0997942338060966D;
+            // 
+            // xrTableCell1318
+            // 
+            this.xrTableCell1318.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1318.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_CHEM_COST_EFF_TREATMENT],0)")});
+            this.xrTableCell1318.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1318.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1318.Multiline = true;
+            this.xrTableCell1318.Name = "xrTableCell1318";
+            this.xrTableCell1318.StylePriority.UseBorders = false;
+            this.xrTableCell1318.StylePriority.UseFont = false;
+            this.xrTableCell1318.StylePriority.UseForeColor = false;
+            this.xrTableCell1318.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1318.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1318.TextFormatString = "{0:n2}";
+            this.xrTableCell1318.Weight = 1.2497537625001289D;
+            // 
+            // xrTableCell1319
+            // 
+            this.xrTableCell1319.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1319.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_DAILY_RO_COST],0)")});
+            this.xrTableCell1319.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1319.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1319.Multiline = true;
+            this.xrTableCell1319.Name = "xrTableCell1319";
+            this.xrTableCell1319.StylePriority.UseBorders = false;
+            this.xrTableCell1319.StylePriority.UseFont = false;
+            this.xrTableCell1319.StylePriority.UseForeColor = false;
+            this.xrTableCell1319.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1319.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1319.TextFormatString = "{0:n0}";
+            this.xrTableCell1319.Weight = 0.99873303712812811D;
+            // 
+            // xrTableCell1320
+            // 
+            this.xrTableCell1320.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1320.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_UREA_CONSUMPTION],0 )\n")});
+            this.xrTableCell1320.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1320.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1320.Multiline = true;
+            this.xrTableCell1320.Name = "xrTableCell1320";
+            this.xrTableCell1320.StylePriority.UseBorders = false;
+            this.xrTableCell1320.StylePriority.UseFont = false;
+            this.xrTableCell1320.StylePriority.UseForeColor = false;
+            this.xrTableCell1320.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1320.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1320.TextFormatString = "{0:n0}";
+            this.xrTableCell1320.Weight = 1.0011331285424305D;
+            // 
+            // xrTableCell1321
+            // 
+            this.xrTableCell1321.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1321.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_UREA_COST],0 )\n")});
+            this.xrTableCell1321.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1321.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1321.Multiline = true;
+            this.xrTableCell1321.Name = "xrTableCell1321";
+            this.xrTableCell1321.StylePriority.UseBorders = false;
+            this.xrTableCell1321.StylePriority.UseFont = false;
+            this.xrTableCell1321.StylePriority.UseForeColor = false;
+            this.xrTableCell1321.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1321.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1321.TextFormatString = "{0:n0}";
+            this.xrTableCell1321.Weight = 0.99991435284844465D;
+            // 
+            // xrTableCell1322
+            // 
+            this.xrTableCell1322.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1322.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DECOLORING_CONSUMPTION],0 )\n")});
+            this.xrTableCell1322.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1322.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1322.Multiline = true;
+            this.xrTableCell1322.Name = "xrTableCell1322";
+            this.xrTableCell1322.StylePriority.UseBorders = false;
+            this.xrTableCell1322.StylePriority.UseFont = false;
+            this.xrTableCell1322.StylePriority.UseForeColor = false;
+            this.xrTableCell1322.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1322.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1322.TextFormatString = "{0:n0}";
+            this.xrTableCell1322.Weight = 0.99973689476942529D;
+            // 
+            // xrTableCell1323
+            // 
+            this.xrTableCell1323.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1323.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DECOLORING_COST],0 )\n")});
+            this.xrTableCell1323.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1323.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1323.Multiline = true;
+            this.xrTableCell1323.Name = "xrTableCell1323";
+            this.xrTableCell1323.StylePriority.UseBorders = false;
+            this.xrTableCell1323.StylePriority.UseFont = false;
+            this.xrTableCell1323.StylePriority.UseForeColor = false;
+            this.xrTableCell1323.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1323.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1323.TextFormatString = "{0:n0}";
+            this.xrTableCell1323.Weight = 1.0000918109274641D;
+            // 
+            // xrTableCell1324
+            // 
+            this.xrTableCell1324.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1324.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DAP_CONSUMPTION],0 )\n")});
+            this.xrTableCell1324.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1324.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1324.Multiline = true;
+            this.xrTableCell1324.Name = "xrTableCell1324";
+            this.xrTableCell1324.StylePriority.UseBorders = false;
+            this.xrTableCell1324.StylePriority.UseFont = false;
+            this.xrTableCell1324.StylePriority.UseForeColor = false;
+            this.xrTableCell1324.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1324.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1324.TextFormatString = "{0:n0}";
+            this.xrTableCell1324.Weight = 0.99991435284844465D;
+            // 
+            // xrTableCell1325
+            // 
+            this.xrTableCell1325.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1325.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DAP_COST],0 )\n")});
+            this.xrTableCell1325.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1325.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1325.Multiline = true;
+            this.xrTableCell1325.Name = "xrTableCell1325";
+            this.xrTableCell1325.StylePriority.UseBorders = false;
+            this.xrTableCell1325.StylePriority.UseFont = false;
+            this.xrTableCell1325.StylePriority.UseForeColor = false;
+            this.xrTableCell1325.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1325.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1325.TextFormatString = "{0:n0}";
+            this.xrTableCell1325.Weight = 0.99991435284844465D;
+            // 
+            // xrTableCell1326
+            // 
+            this.xrTableCell1326.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1326.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_POLYMER_CONSUMPTION],0 )\n")});
+            this.xrTableCell1326.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1326.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1326.Multiline = true;
+            this.xrTableCell1326.Name = "xrTableCell1326";
+            this.xrTableCell1326.StylePriority.UseBorders = false;
+            this.xrTableCell1326.StylePriority.UseFont = false;
+            this.xrTableCell1326.StylePriority.UseForeColor = false;
+            this.xrTableCell1326.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1326.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1326.TextFormatString = "{0:n0}";
+            this.xrTableCell1326.Weight = 0.99903545487940582D;
+            // 
+            // xrTableCell1327
+            // 
+            this.xrTableCell1327.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1327.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_POLYMER_COST],0 )\n")});
+            this.xrTableCell1327.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1327.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1327.Multiline = true;
+            this.xrTableCell1327.Name = "xrTableCell1327";
+            this.xrTableCell1327.StylePriority.UseBorders = false;
+            this.xrTableCell1327.StylePriority.UseFont = false;
+            this.xrTableCell1327.StylePriority.UseForeColor = false;
+            this.xrTableCell1327.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1327.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1327.TextFormatString = "{0:n0}";
+            this.xrTableCell1327.Weight = 0.99903545487940582D;
+            // 
+            // xrTableCell1328
+            // 
+            this.xrTableCell1328.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1328.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_MOLASSASES_CONSUMPTION],0 )\n")});
+            this.xrTableCell1328.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1328.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1328.Multiline = true;
+            this.xrTableCell1328.Name = "xrTableCell1328";
+            this.xrTableCell1328.StylePriority.UseBorders = false;
+            this.xrTableCell1328.StylePriority.UseFont = false;
+            this.xrTableCell1328.StylePriority.UseForeColor = false;
+            this.xrTableCell1328.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1328.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1328.TextFormatString = "{0:n0}";
+            this.xrTableCell1328.Weight = 0.99903545487940582D;
+            // 
+            // xrTableCell1329
+            // 
+            this.xrTableCell1329.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1329.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_MOLASSASES_COST],0 )\n")});
+            this.xrTableCell1329.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1329.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1329.Multiline = true;
+            this.xrTableCell1329.Name = "xrTableCell1329";
+            this.xrTableCell1329.StylePriority.UseBorders = false;
+            this.xrTableCell1329.StylePriority.UseFont = false;
+            this.xrTableCell1329.StylePriority.UseForeColor = false;
+            this.xrTableCell1329.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1329.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1329.TextFormatString = "{0:n0}";
+            this.xrTableCell1329.Weight = 0.99903545487940582D;
+            // 
+            // xrTableCell1330
+            // 
+            this.xrTableCell1330.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1330.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_ANTIFOAM_CONSUMPTION],0 )\n")});
+            this.xrTableCell1330.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1330.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1330.Multiline = true;
+            this.xrTableCell1330.Name = "xrTableCell1330";
+            this.xrTableCell1330.StylePriority.UseBorders = false;
+            this.xrTableCell1330.StylePriority.UseFont = false;
+            this.xrTableCell1330.StylePriority.UseForeColor = false;
+            this.xrTableCell1330.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1330.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1330.TextFormatString = "{0:n0}";
+            this.xrTableCell1330.Weight = 0.99903545487940582D;
+            // 
+            // xrTableCell1331
+            // 
+            this.xrTableCell1331.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1331.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_ANTIFOAM_COST],0 )\n")});
+            this.xrTableCell1331.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1331.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1331.Multiline = true;
+            this.xrTableCell1331.Name = "xrTableCell1331";
+            this.xrTableCell1331.StylePriority.UseBorders = false;
+            this.xrTableCell1331.StylePriority.UseFont = false;
+            this.xrTableCell1331.StylePriority.UseForeColor = false;
+            this.xrTableCell1331.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1331.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1331.TextFormatString = "{0:n0}";
+            this.xrTableCell1331.Weight = 0.99903545487940582D;
+            // 
+            // xrTableCell1332
+            // 
+            this.xrTableCell1332.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1332.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_H2SO4_CONSUMPTION],0 )\n")});
+            this.xrTableCell1332.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1332.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1332.Multiline = true;
+            this.xrTableCell1332.Name = "xrTableCell1332";
+            this.xrTableCell1332.StylePriority.UseBorders = false;
+            this.xrTableCell1332.StylePriority.UseFont = false;
+            this.xrTableCell1332.StylePriority.UseForeColor = false;
+            this.xrTableCell1332.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1332.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1332.TextFormatString = "{0:n0}";
+            this.xrTableCell1332.Weight = 1.0032541653272435D;
+            // 
+            // xrTableCell1333
+            // 
+            this.xrTableCell1333.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1333.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_H2SO4_COST],0 )\n")});
+            this.xrTableCell1333.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1333.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1333.Multiline = true;
+            this.xrTableCell1333.Name = "xrTableCell1333";
+            this.xrTableCell1333.StylePriority.UseBorders = false;
+            this.xrTableCell1333.StylePriority.UseFont = false;
+            this.xrTableCell1333.StylePriority.UseForeColor = false;
+            this.xrTableCell1333.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1333.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1333.TextFormatString = "{0:n0}";
+            this.xrTableCell1333.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1334
+            // 
+            this.xrTableCell1334.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1334.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_BIOCLEAN_CONSUMPTION],0 )\n")});
+            this.xrTableCell1334.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1334.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1334.Multiline = true;
+            this.xrTableCell1334.Name = "xrTableCell1334";
+            this.xrTableCell1334.StylePriority.UseBorders = false;
+            this.xrTableCell1334.StylePriority.UseFont = false;
+            this.xrTableCell1334.StylePriority.UseForeColor = false;
+            this.xrTableCell1334.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1334.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1334.TextFormatString = "{0:n0}";
+            this.xrTableCell1334.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1335
+            // 
+            this.xrTableCell1335.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1335.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_BIOCLEAN_COST],0 )\n")});
+            this.xrTableCell1335.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1335.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1335.Multiline = true;
+            this.xrTableCell1335.Name = "xrTableCell1335";
+            this.xrTableCell1335.StylePriority.UseBorders = false;
+            this.xrTableCell1335.StylePriority.UseFont = false;
+            this.xrTableCell1335.StylePriority.UseForeColor = false;
+            this.xrTableCell1335.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1335.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1335.TextFormatString = "{0:n0}";
+            this.xrTableCell1335.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1336
+            // 
+            this.xrTableCell1336.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1336.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_NAOCL_CONSUMPTION],0 )\n\n")});
+            this.xrTableCell1336.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1336.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1336.Multiline = true;
+            this.xrTableCell1336.Name = "xrTableCell1336";
+            this.xrTableCell1336.StylePriority.UseBorders = false;
+            this.xrTableCell1336.StylePriority.UseFont = false;
+            this.xrTableCell1336.StylePriority.UseForeColor = false;
+            this.xrTableCell1336.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1336.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1336.TextFormatString = "{0:n0}";
+            this.xrTableCell1336.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1337
+            // 
+            this.xrTableCell1337.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1337.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_NAOCL_COST],0 )\n\n\n")});
+            this.xrTableCell1337.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1337.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1337.Multiline = true;
+            this.xrTableCell1337.Name = "xrTableCell1337";
+            this.xrTableCell1337.StylePriority.UseBorders = false;
+            this.xrTableCell1337.StylePriority.UseFont = false;
+            this.xrTableCell1337.StylePriority.UseForeColor = false;
+            this.xrTableCell1337.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1337.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1337.TextFormatString = "{0:n0}";
+            this.xrTableCell1337.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1338
+            // 
+            this.xrTableCell1338.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1338.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_C6H807_CONSUMPTION],0 )\n")});
+            this.xrTableCell1338.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1338.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1338.Multiline = true;
+            this.xrTableCell1338.Name = "xrTableCell1338";
+            this.xrTableCell1338.StylePriority.UseBorders = false;
+            this.xrTableCell1338.StylePriority.UseFont = false;
+            this.xrTableCell1338.StylePriority.UseForeColor = false;
+            this.xrTableCell1338.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1338.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1338.TextFormatString = "{0:n0}";
+            this.xrTableCell1338.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1339
+            // 
+            this.xrTableCell1339.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1339.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_C6H807_COST],0 )\n")});
+            this.xrTableCell1339.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1339.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1339.Multiline = true;
+            this.xrTableCell1339.Name = "xrTableCell1339";
+            this.xrTableCell1339.StylePriority.UseBorders = false;
+            this.xrTableCell1339.StylePriority.UseFont = false;
+            this.xrTableCell1339.StylePriority.UseForeColor = false;
+            this.xrTableCell1339.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1339.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1339.TextFormatString = "{0:n0}";
+            this.xrTableCell1339.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1340
+            // 
+            this.xrTableCell1340.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1340.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_PAC_CONSUMPTION],0 )\n")});
+            this.xrTableCell1340.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1340.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1340.Multiline = true;
+            this.xrTableCell1340.Name = "xrTableCell1340";
+            this.xrTableCell1340.StylePriority.UseBorders = false;
+            this.xrTableCell1340.StylePriority.UseFont = false;
+            this.xrTableCell1340.StylePriority.UseForeColor = false;
+            this.xrTableCell1340.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1340.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1340.TextFormatString = "{0:n0}";
+            this.xrTableCell1340.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1341
+            // 
+            this.xrTableCell1341.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1341.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_PAC_COST],0 )\n")});
+            this.xrTableCell1341.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1341.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1341.Multiline = true;
+            this.xrTableCell1341.Name = "xrTableCell1341";
+            this.xrTableCell1341.StylePriority.UseBorders = false;
+            this.xrTableCell1341.StylePriority.UseFont = false;
+            this.xrTableCell1341.StylePriority.UseForeColor = false;
+            this.xrTableCell1341.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1341.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1341.TextFormatString = "{0:n0}";
+            this.xrTableCell1341.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1342
+            // 
+            this.xrTableCell1342.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1342.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_TOTAL_CHEMICAL_COST],0 )\n")});
+            this.xrTableCell1342.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1342.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1342.Multiline = true;
+            this.xrTableCell1342.Name = "xrTableCell1342";
+            this.xrTableCell1342.StylePriority.UseBorders = false;
+            this.xrTableCell1342.StylePriority.UseFont = false;
+            this.xrTableCell1342.StylePriority.UseForeColor = false;
+            this.xrTableCell1342.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1342.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1342.TextFormatString = "{0:n0}";
+            this.xrTableCell1342.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1343
+            // 
+            this.xrTableCell1343.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1343.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_MAINTENANCE_COST],0 )\n")});
+            this.xrTableCell1343.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1343.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1343.Multiline = true;
+            this.xrTableCell1343.Name = "xrTableCell1343";
+            this.xrTableCell1343.StylePriority.UseBorders = false;
+            this.xrTableCell1343.StylePriority.UseFont = false;
+            this.xrTableCell1343.StylePriority.UseForeColor = false;
+            this.xrTableCell1343.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1343.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1343.TextFormatString = "{0:n0}";
+            this.xrTableCell1343.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1344
+            // 
+            this.xrTableCell1344.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1344.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_MANPOWER_SALARY],0 )\n")});
+            this.xrTableCell1344.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1344.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1344.Multiline = true;
+            this.xrTableCell1344.Name = "xrTableCell1344";
+            this.xrTableCell1344.StylePriority.UseBorders = false;
+            this.xrTableCell1344.StylePriority.UseFont = false;
+            this.xrTableCell1344.StylePriority.UseForeColor = false;
+            this.xrTableCell1344.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1344.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1344.TextFormatString = "{0:n0}";
+            this.xrTableCell1344.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1345
+            // 
+            this.xrTableCell1345.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1345.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_MISCELLANEOUS_COST],0 )\n")});
+            this.xrTableCell1345.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1345.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1345.Multiline = true;
+            this.xrTableCell1345.Name = "xrTableCell1345";
+            this.xrTableCell1345.StylePriority.UseBorders = false;
+            this.xrTableCell1345.StylePriority.UseFont = false;
+            this.xrTableCell1345.StylePriority.UseForeColor = false;
+            this.xrTableCell1345.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1345.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1345.TextFormatString = "{0:n0}";
+            this.xrTableCell1345.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1346
+            // 
+            this.xrTableCell1346.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1346.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_GRAND_TOTAL_COST],0 )\n")});
+            this.xrTableCell1346.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1346.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1346.Multiline = true;
+            this.xrTableCell1346.Name = "xrTableCell1346";
+            this.xrTableCell1346.StylePriority.UseBorders = false;
+            this.xrTableCell1346.StylePriority.UseFont = false;
+            this.xrTableCell1346.StylePriority.UseForeColor = false;
+            this.xrTableCell1346.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1346.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1346.TextFormatString = "{0:n0}";
+            this.xrTableCell1346.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1347
+            // 
+            this.xrTableCell1347.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1347.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DAILY_EFFLUENT_FLOW],0 )\n")});
+            this.xrTableCell1347.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1347.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1347.Multiline = true;
+            this.xrTableCell1347.Name = "xrTableCell1347";
+            this.xrTableCell1347.StylePriority.UseBorders = false;
+            this.xrTableCell1347.StylePriority.UseFont = false;
+            this.xrTableCell1347.StylePriority.UseForeColor = false;
+            this.xrTableCell1347.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1347.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1347.TextFormatString = "{0:n0}";
+            this.xrTableCell1347.Weight = 0.99973857326087145D;
+            // 
+            // xrTableCell1348
+            // 
+            this.xrTableCell1348.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1348.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_EFFLUENT_FLOW_THROUGH],0 )\n")});
+            this.xrTableCell1348.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1348.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1348.Multiline = true;
+            this.xrTableCell1348.Name = "xrTableCell1348";
+            this.xrTableCell1348.StylePriority.UseBorders = false;
+            this.xrTableCell1348.StylePriority.UseFont = false;
+            this.xrTableCell1348.StylePriority.UseForeColor = false;
+            this.xrTableCell1348.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1348.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1348.TextFormatString = "{0:n0}";
+            this.xrTableCell1348.Weight = 1.3002436025688926D;
+            // 
+            // xrTableCell1349
+            // 
+            this.xrTableCell1349.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1349.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_CHEMICAL_COST],0 )\n")});
+            this.xrTableCell1349.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1349.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1349.Multiline = true;
+            this.xrTableCell1349.Name = "xrTableCell1349";
+            this.xrTableCell1349.StylePriority.UseBorders = false;
+            this.xrTableCell1349.StylePriority.UseFont = false;
+            this.xrTableCell1349.StylePriority.UseForeColor = false;
+            this.xrTableCell1349.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1349.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1349.TextFormatString = "{0:n2}";
+            this.xrTableCell1349.Weight = 0.99999247516878986D;
+            // 
+            // xrTableCell1350
+            // 
+            this.xrTableCell1350.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1350.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DAILY_ETP_COST],0 )\n")});
+            this.xrTableCell1350.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1350.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1350.Multiline = true;
+            this.xrTableCell1350.Name = "xrTableCell1350";
+            this.xrTableCell1350.StylePriority.UseBorders = false;
+            this.xrTableCell1350.StylePriority.UseFont = false;
+            this.xrTableCell1350.StylePriority.UseForeColor = false;
+            this.xrTableCell1350.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1350.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1350.TextFormatString = "{0:n2}";
+            this.xrTableCell1350.Weight = 0.99999247516878986D;
+            // 
+            // xrTableCell1351
+            // 
+            this.xrTableCell1351.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1351.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DYEING_PRODUCTION],0 )\n")});
+            this.xrTableCell1351.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1351.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1351.Multiline = true;
+            this.xrTableCell1351.Name = "xrTableCell1351";
+            this.xrTableCell1351.StylePriority.UseBorders = false;
+            this.xrTableCell1351.StylePriority.UseFont = false;
+            this.xrTableCell1351.StylePriority.UseForeColor = false;
+            this.xrTableCell1351.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1351.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1351.Weight = 0.99999247516878986D;
+            // 
+            // xrTableCell1352
+            // 
+            this.xrTableCell1352.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1352.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_ETP_CHEM_COST_PER_KG_DYEING],0 )\n")});
+            this.xrTableCell1352.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1352.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1352.Multiline = true;
+            this.xrTableCell1352.Name = "xrTableCell1352";
+            this.xrTableCell1352.StylePriority.UseBorders = false;
+            this.xrTableCell1352.StylePriority.UseFont = false;
+            this.xrTableCell1352.StylePriority.UseForeColor = false;
+            this.xrTableCell1352.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1352.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1352.TextFormatString = "{0:n0}";
+            this.xrTableCell1352.Weight = 1.5999869339215469D;
+            // 
+            // xrTableCell1353
+            // 
+            this.xrTableCell1353.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1353.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_EFLLUENT_TREATMENT_PER_KG_DYEING],0 )\n")});
+            this.xrTableCell1353.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1353.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1353.Multiline = true;
+            this.xrTableCell1353.Name = "xrTableCell1353";
+            this.xrTableCell1353.StylePriority.UseBorders = false;
+            this.xrTableCell1353.StylePriority.UseFont = false;
+            this.xrTableCell1353.StylePriority.UseForeColor = false;
+            this.xrTableCell1353.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1353.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1353.TextFormatString = "{0:n0}";
+            this.xrTableCell1353.Weight = 1.5999869339215469D;
+            // 
+            // xrTableCell1354
+            // 
+            this.xrTableCell1354.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1354.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_STEAM_CONS],0 )")});
+            this.xrTableCell1354.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1354.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1354.Multiline = true;
+            this.xrTableCell1354.Name = "xrTableCell1354";
+            this.xrTableCell1354.StylePriority.UseBorders = false;
+            this.xrTableCell1354.StylePriority.UseFont = false;
+            this.xrTableCell1354.StylePriority.UseForeColor = false;
+            this.xrTableCell1354.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1354.Text = "xrTableCell542";
+            this.xrTableCell1354.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1354.TextFormatString = "{0:n0}";
+            this.xrTableCell1354.Weight = 0.999567525131135D;
+            // 
+            // xrTableCell1355
+            // 
+            this.xrTableCell1355.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1355.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_STEAM_COST], 0)")});
+            this.xrTableCell1355.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1355.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1355.Multiline = true;
+            this.xrTableCell1355.Name = "xrTableCell1355";
+            this.xrTableCell1355.StylePriority.UseBorders = false;
+            this.xrTableCell1355.StylePriority.UseFont = false;
+            this.xrTableCell1355.StylePriority.UseForeColor = false;
+            this.xrTableCell1355.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1355.Text = "xrTableCell544";
+            this.xrTableCell1355.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1355.TextFormatString = "{0:n0}";
+            this.xrTableCell1355.Weight = 1.0001729881464954D;
+            // 
+            // xrTableCell1356
+            // 
+            this.xrTableCell1356.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1356.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C114_CONS], 0)")});
+            this.xrTableCell1356.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1356.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1356.Multiline = true;
+            this.xrTableCell1356.Name = "xrTableCell1356";
+            this.xrTableCell1356.StylePriority.UseBorders = false;
+            this.xrTableCell1356.StylePriority.UseFont = false;
+            this.xrTableCell1356.StylePriority.UseForeColor = false;
+            this.xrTableCell1356.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1356.Text = "xrTableCell546";
+            this.xrTableCell1356.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1356.TextFormatString = "{0:n0}";
+            this.xrTableCell1356.Weight = 1.0998985797254548D;
+            // 
+            // xrTableCell1357
+            // 
+            this.xrTableCell1357.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1357.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C114_COST],0 )")});
+            this.xrTableCell1357.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1357.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1357.Multiline = true;
+            this.xrTableCell1357.Name = "xrTableCell1357";
+            this.xrTableCell1357.StylePriority.UseBorders = false;
+            this.xrTableCell1357.StylePriority.UseFont = false;
+            this.xrTableCell1357.StylePriority.UseForeColor = false;
+            this.xrTableCell1357.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1357.Text = "xrTableCell552";
+            this.xrTableCell1357.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1357.TextFormatString = "{0:n0}";
+            this.xrTableCell1357.Weight = 1.0999813571220745D;
+            // 
+            // xrTableCell1358
+            // 
+            this.xrTableCell1358.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1358.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C2100B_CONS],0 )")});
+            this.xrTableCell1358.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1358.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1358.Multiline = true;
+            this.xrTableCell1358.Name = "xrTableCell1358";
+            this.xrTableCell1358.StylePriority.UseBorders = false;
+            this.xrTableCell1358.StylePriority.UseFont = false;
+            this.xrTableCell1358.StylePriority.UseForeColor = false;
+            this.xrTableCell1358.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1358.Text = "xrTableCell554";
+            this.xrTableCell1358.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1358.TextFormatString = "{0:n0}";
+            this.xrTableCell1358.Weight = 1.2496383444972528D;
+            // 
+            // xrTableCell1359
+            // 
+            this.xrTableCell1359.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1359.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C2100B_COST],0 )")});
+            this.xrTableCell1359.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1359.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1359.Multiline = true;
+            this.xrTableCell1359.Name = "xrTableCell1359";
+            this.xrTableCell1359.StylePriority.UseBorders = false;
+            this.xrTableCell1359.StylePriority.UseFont = false;
+            this.xrTableCell1359.StylePriority.UseForeColor = false;
+            this.xrTableCell1359.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1359.Text = "xrTableCell556";
+            this.xrTableCell1359.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1359.TextFormatString = "{0:n0}";
+            this.xrTableCell1359.Weight = 1.2499788377888652D;
+            // 
+            // xrTableCell1360
+            // 
+            this.xrTableCell1360.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1360.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C2150_CONS],0 )")});
+            this.xrTableCell1360.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1360.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1360.Multiline = true;
+            this.xrTableCell1360.Name = "xrTableCell1360";
+            this.xrTableCell1360.StylePriority.UseBorders = false;
+            this.xrTableCell1360.StylePriority.UseFont = false;
+            this.xrTableCell1360.StylePriority.UseForeColor = false;
+            this.xrTableCell1360.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1360.Text = "xrTableCell558";
+            this.xrTableCell1360.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1360.TextFormatString = "{0:n0}";
+            this.xrTableCell1360.Weight = 1.2501788010791539D;
+            // 
+            // xrTableCell1361
+            // 
+            this.xrTableCell1361.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1361.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C2150_COST],0 )")});
+            this.xrTableCell1361.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1361.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1361.Multiline = true;
+            this.xrTableCell1361.Name = "xrTableCell1361";
+            this.xrTableCell1361.StylePriority.UseBorders = false;
+            this.xrTableCell1361.StylePriority.UseFont = false;
+            this.xrTableCell1361.StylePriority.UseForeColor = false;
+            this.xrTableCell1361.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1361.Text = "xrTableCell560";
+            this.xrTableCell1361.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1361.TextFormatString = "{0:n0}";
+            this.xrTableCell1361.Weight = 1.250178801633292D;
+            // 
+            // xrTableCell1362
+            // 
+            this.xrTableCell1362.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1362.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C317_CONS], 0)")});
+            this.xrTableCell1362.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1362.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1362.Multiline = true;
+            this.xrTableCell1362.Name = "xrTableCell1362";
+            this.xrTableCell1362.StylePriority.UseBorders = false;
+            this.xrTableCell1362.StylePriority.UseFont = false;
+            this.xrTableCell1362.StylePriority.UseForeColor = false;
+            this.xrTableCell1362.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1362.Text = "xrTableCell562";
+            this.xrTableCell1362.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1362.TextFormatString = "{0:n0}";
+            this.xrTableCell1362.Weight = 1.2501788015464277D;
+            // 
+            // xrTableCell1363
+            // 
+            this.xrTableCell1363.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1363.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C317_COST],0 )")});
+            this.xrTableCell1363.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1363.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1363.Multiline = true;
+            this.xrTableCell1363.Name = "xrTableCell1363";
+            this.xrTableCell1363.StylePriority.UseBorders = false;
+            this.xrTableCell1363.StylePriority.UseFont = false;
+            this.xrTableCell1363.StylePriority.UseForeColor = false;
+            this.xrTableCell1363.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1363.Text = "xrTableCell564";
+            this.xrTableCell1363.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1363.TextFormatString = "{0:n0}";
+            this.xrTableCell1363.Weight = 1.2501788015058584D;
+            // 
+            // xrTableCell1364
+            // 
+            this.xrTableCell1364.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1364.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C615_CONS],0 )")});
+            this.xrTableCell1364.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1364.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1364.Multiline = true;
+            this.xrTableCell1364.Name = "xrTableCell1364";
+            this.xrTableCell1364.StylePriority.UseBorders = false;
+            this.xrTableCell1364.StylePriority.UseFont = false;
+            this.xrTableCell1364.StylePriority.UseForeColor = false;
+            this.xrTableCell1364.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1364.Text = "xrTableCell566";
+            this.xrTableCell1364.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1364.TextFormatString = "{0:n0}";
+            this.xrTableCell1364.Weight = 1.2501788015058581D;
+            // 
+            // xrTableCell1365
+            // 
+            this.xrTableCell1365.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1365.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_CH_C615_COST],0 )")});
+            this.xrTableCell1365.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1365.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1365.Multiline = true;
+            this.xrTableCell1365.Name = "xrTableCell1365";
+            this.xrTableCell1365.StylePriority.UseBorders = false;
+            this.xrTableCell1365.StylePriority.UseFont = false;
+            this.xrTableCell1365.StylePriority.UseForeColor = false;
+            this.xrTableCell1365.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1365.Text = "xrTableCell568";
+            this.xrTableCell1365.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1365.TextFormatString = "{0:n0}";
+            this.xrTableCell1365.Weight = 1.1999796863497858D;
+            // 
+            // xrTableCell1366
+            // 
+            this.xrTableCell1366.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1366.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_SERVICE_CHARGE],0 )")});
+            this.xrTableCell1366.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1366.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1366.Multiline = true;
+            this.xrTableCell1366.Name = "xrTableCell1366";
+            this.xrTableCell1366.StylePriority.UseBorders = false;
+            this.xrTableCell1366.StylePriority.UseFont = false;
+            this.xrTableCell1366.StylePriority.UseForeColor = false;
+            this.xrTableCell1366.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1366.Text = "xrTableCell570";
+            this.xrTableCell1366.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1366.TextFormatString = "{0:n0}";
+            this.xrTableCell1366.Weight = 0.79908645622349639D;
+            // 
+            // xrTableCell1367
+            // 
+            this.xrTableCell1367.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1367.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_MAINTENANCE_COST],0 )")});
+            this.xrTableCell1367.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1367.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1367.Multiline = true;
+            this.xrTableCell1367.Name = "xrTableCell1367";
+            this.xrTableCell1367.StylePriority.UseBorders = false;
+            this.xrTableCell1367.StylePriority.UseFont = false;
+            this.xrTableCell1367.StylePriority.UseForeColor = false;
+            this.xrTableCell1367.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1367.Text = "xrTableCell572";
+            this.xrTableCell1367.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1367.TextFormatString = "{0:n0}";
+            this.xrTableCell1367.Weight = 0.99948299622562531D;
+            // 
+            // xrTableCell1368
+            // 
+            this.xrTableCell1368.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1368.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_SPARE_PARTS_COST],0 )")});
+            this.xrTableCell1368.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1368.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1368.Multiline = true;
+            this.xrTableCell1368.Name = "xrTableCell1368";
+            this.xrTableCell1368.StylePriority.UseBorders = false;
+            this.xrTableCell1368.StylePriority.UseFont = false;
+            this.xrTableCell1368.StylePriority.UseForeColor = false;
+            this.xrTableCell1368.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1368.Text = "xrTableCell574";
+            this.xrTableCell1368.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1368.TextFormatString = "{0:n0}";
+            this.xrTableCell1368.Weight = 0.99948299622562531D;
+            // 
+            // xrTableCell1369
+            // 
+            this.xrTableCell1369.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1369.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_TOTAL_COST],0 )")});
+            this.xrTableCell1369.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1369.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1369.Multiline = true;
+            this.xrTableCell1369.Name = "xrTableCell1369";
+            this.xrTableCell1369.StylePriority.UseBorders = false;
+            this.xrTableCell1369.StylePriority.UseFont = false;
+            this.xrTableCell1369.StylePriority.UseForeColor = false;
+            this.xrTableCell1369.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1369.Text = "xrTableCell576";
+            this.xrTableCell1369.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1369.TextFormatString = "{0:n0}";
+            this.xrTableCell1369.Weight = 0.9994829955503195D;
+            // 
+            // xrTableCell1370
+            // 
+            this.xrTableCell1370.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1370.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_TOTAL_COOLING_WATER],0 )")});
+            this.xrTableCell1370.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1370.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1370.Multiline = true;
+            this.xrTableCell1370.Name = "xrTableCell1370";
+            this.xrTableCell1370.StylePriority.UseBorders = false;
+            this.xrTableCell1370.StylePriority.UseFont = false;
+            this.xrTableCell1370.StylePriority.UseForeColor = false;
+            this.xrTableCell1370.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1370.Text = "xrTableCell577";
+            this.xrTableCell1370.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1370.TextFormatString = "{0:n0}";
+            this.xrTableCell1370.Weight = 0.9994829955503195D;
+            // 
+            // xrTableCell1371
+            // 
+            this.xrTableCell1371.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1371.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_COOLING_COST],0 )")});
+            this.xrTableCell1371.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1371.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1371.Multiline = true;
+            this.xrTableCell1371.Name = "xrTableCell1371";
+            this.xrTableCell1371.StylePriority.UseBorders = false;
+            this.xrTableCell1371.StylePriority.UseFont = false;
+            this.xrTableCell1371.StylePriority.UseForeColor = false;
+            this.xrTableCell1371.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1371.Text = "xrTableCell578";
+            this.xrTableCell1371.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1371.TextFormatString = "{0:n2}";
+            this.xrTableCell1371.Weight = 0.9994829955503195D;
+            // 
+            // xrTableCell1372
+            // 
+            this.xrTableCell1372.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1372.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_DYEING_CONS], 0)")});
+            this.xrTableCell1372.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1372.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1372.Multiline = true;
+            this.xrTableCell1372.Name = "xrTableCell1372";
+            this.xrTableCell1372.StylePriority.UseBorders = false;
+            this.xrTableCell1372.StylePriority.UseFont = false;
+            this.xrTableCell1372.StylePriority.UseForeColor = false;
+            this.xrTableCell1372.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1372.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1372.TextFormatString = "{0:n0}";
+            this.xrTableCell1372.Weight = 0.99864118357637743D;
+            // 
+            // xrTableCell1373
+            // 
+            this.xrTableCell1373.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1373.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_DYEING_FIN_CONS],0 )")});
+            this.xrTableCell1373.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1373.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1373.Multiline = true;
+            this.xrTableCell1373.Name = "xrTableCell1373";
+            this.xrTableCell1373.StylePriority.UseBorders = false;
+            this.xrTableCell1373.StylePriority.UseFont = false;
+            this.xrTableCell1373.StylePriority.UseForeColor = false;
+            this.xrTableCell1373.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1373.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1373.TextFormatString = "{0:n0}";
+            this.xrTableCell1373.Weight = 0.99884282505441024D;
+            // 
+            // xrTableCell1374
+            // 
+            this.xrTableCell1374.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1374.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_WASHING_CONS],0 )")});
+            this.xrTableCell1374.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1374.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1374.Multiline = true;
+            this.xrTableCell1374.Name = "xrTableCell1374";
+            this.xrTableCell1374.StylePriority.UseBorders = false;
+            this.xrTableCell1374.StylePriority.UseFont = false;
+            this.xrTableCell1374.StylePriority.UseForeColor = false;
+            this.xrTableCell1374.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1374.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1374.TextFormatString = "{0:n0}";
+            this.xrTableCell1374.Weight = 0.99884282505441024D;
+            // 
+            // xrTableCell1375
+            // 
+            this.xrTableCell1375.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1375.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_GARMENTS_CONS],0 )")});
+            this.xrTableCell1375.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1375.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1375.Multiline = true;
+            this.xrTableCell1375.Name = "xrTableCell1375";
+            this.xrTableCell1375.StylePriority.UseBorders = false;
+            this.xrTableCell1375.StylePriority.UseFont = false;
+            this.xrTableCell1375.StylePriority.UseForeColor = false;
+            this.xrTableCell1375.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1375.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1375.TextFormatString = "{0:n0}";
+            this.xrTableCell1375.Weight = 0.99884282505441024D;
+            // 
+            // xrTableCell1376
+            // 
+            this.xrTableCell1376.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1376.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_CHILLER_CONS],0 )")});
+            this.xrTableCell1376.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1376.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1376.Multiline = true;
+            this.xrTableCell1376.Name = "xrTableCell1376";
+            this.xrTableCell1376.StylePriority.UseBorders = false;
+            this.xrTableCell1376.StylePriority.UseFont = false;
+            this.xrTableCell1376.StylePriority.UseForeColor = false;
+            this.xrTableCell1376.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1376.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1376.TextFormatString = "{0:n0}";
+            this.xrTableCell1376.Weight = 0.99884282505441024D;
+            // 
+            // xrTableCell1377
+            // 
+            this.xrTableCell1377.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1377.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_SEAMLESS_DYEING_CONS],0 )")});
+            this.xrTableCell1377.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1377.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1377.Multiline = true;
+            this.xrTableCell1377.Name = "xrTableCell1377";
+            this.xrTableCell1377.StylePriority.UseBorders = false;
+            this.xrTableCell1377.StylePriority.UseFont = false;
+            this.xrTableCell1377.StylePriority.UseForeColor = false;
+            this.xrTableCell1377.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1377.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1377.TextFormatString = "{0:n0}";
+            this.xrTableCell1377.Weight = 1.2529009323772071D;
+            // 
+            // xrTableCell1378
+            // 
+            this.xrTableCell1378.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1378.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_SEAMLESS_GARMENTS_CONS],0 )")});
+            this.xrTableCell1378.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1378.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1378.Multiline = true;
+            this.xrTableCell1378.Name = "xrTableCell1378";
+            this.xrTableCell1378.StylePriority.UseBorders = false;
+            this.xrTableCell1378.StylePriority.UseFont = false;
+            this.xrTableCell1378.StylePriority.UseForeColor = false;
+            this.xrTableCell1378.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1378.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1378.TextFormatString = "{0:n0}";
+            this.xrTableCell1378.Weight = 1.2499322337776158D;
+            // 
+            // xrTableCell1379
+            // 
+            this.xrTableCell1379.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1379.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_LAB_CONS],0 )")});
+            this.xrTableCell1379.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1379.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1379.Multiline = true;
+            this.xrTableCell1379.Name = "xrTableCell1379";
+            this.xrTableCell1379.StylePriority.UseBorders = false;
+            this.xrTableCell1379.StylePriority.UseFont = false;
+            this.xrTableCell1379.StylePriority.UseForeColor = false;
+            this.xrTableCell1379.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1379.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1379.TextFormatString = "{0:n0}";
+            this.xrTableCell1379.Weight = 0.99979985176925512D;
+            // 
+            // xrTableCell1380
+            // 
+            this.xrTableCell1380.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1380.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SCR_TOTAL_CONS],0 )")});
+            this.xrTableCell1380.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1380.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1380.Multiline = true;
+            this.xrTableCell1380.Name = "xrTableCell1380";
+            this.xrTableCell1380.StylePriority.UseBorders = false;
+            this.xrTableCell1380.StylePriority.UseFont = false;
+            this.xrTableCell1380.StylePriority.UseForeColor = false;
+            this.xrTableCell1380.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1380.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1380.TextFormatString = "{0:n0}";
+            this.xrTableCell1380.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1381
+            // 
+            this.xrTableCell1381.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1381.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_DYEING_CONS],0 )")});
+            this.xrTableCell1381.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1381.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1381.Multiline = true;
+            this.xrTableCell1381.Name = "xrTableCell1381";
+            this.xrTableCell1381.StylePriority.UseBorders = false;
+            this.xrTableCell1381.StylePriority.UseFont = false;
+            this.xrTableCell1381.StylePriority.UseForeColor = false;
+            this.xrTableCell1381.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1381.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1381.TextFormatString = "{0:n0}";
+            this.xrTableCell1381.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1382
+            // 
+            this.xrTableCell1382.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1382.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_DYEING_FIN_CONS],0 )")});
+            this.xrTableCell1382.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1382.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1382.Multiline = true;
+            this.xrTableCell1382.Name = "xrTableCell1382";
+            this.xrTableCell1382.StylePriority.UseBorders = false;
+            this.xrTableCell1382.StylePriority.UseFont = false;
+            this.xrTableCell1382.StylePriority.UseForeColor = false;
+            this.xrTableCell1382.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1382.Text = "xrTableCell629";
+            this.xrTableCell1382.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1382.TextFormatString = "{0:n0}";
+            this.xrTableCell1382.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1383
+            // 
+            this.xrTableCell1383.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1383.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_TESTING_LAB_CONS],0 )")});
+            this.xrTableCell1383.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1383.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1383.Multiline = true;
+            this.xrTableCell1383.Name = "xrTableCell1383";
+            this.xrTableCell1383.StylePriority.UseBorders = false;
+            this.xrTableCell1383.StylePriority.UseFont = false;
+            this.xrTableCell1383.StylePriority.UseForeColor = false;
+            this.xrTableCell1383.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1383.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1383.TextFormatString = "{0:n0}";
+            this.xrTableCell1383.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1384
+            // 
+            this.xrTableCell1384.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1384.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_WASHING_CONS],0 )")});
+            this.xrTableCell1384.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1384.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1384.Multiline = true;
+            this.xrTableCell1384.Name = "xrTableCell1384";
+            this.xrTableCell1384.StylePriority.UseBorders = false;
+            this.xrTableCell1384.StylePriority.UseFont = false;
+            this.xrTableCell1384.StylePriority.UseForeColor = false;
+            this.xrTableCell1384.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1384.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1384.TextFormatString = "{0:n0}";
+            this.xrTableCell1384.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1385
+            // 
+            this.xrTableCell1385.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1385.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_GMNTS_FIN_CONS],0 )")});
+            this.xrTableCell1385.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1385.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1385.Multiline = true;
+            this.xrTableCell1385.Name = "xrTableCell1385";
+            this.xrTableCell1385.StylePriority.UseBorders = false;
+            this.xrTableCell1385.StylePriority.UseFont = false;
+            this.xrTableCell1385.StylePriority.UseForeColor = false;
+            this.xrTableCell1385.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1385.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1385.TextFormatString = "{0:n0}";
+            this.xrTableCell1385.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1386
+            // 
+            this.xrTableCell1386.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1386.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_CUTTING_CONS],0 )")});
+            this.xrTableCell1386.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1386.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1386.Multiline = true;
+            this.xrTableCell1386.Name = "xrTableCell1386";
+            this.xrTableCell1386.StylePriority.UseBorders = false;
+            this.xrTableCell1386.StylePriority.UseFont = false;
+            this.xrTableCell1386.StylePriority.UseForeColor = false;
+            this.xrTableCell1386.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1386.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1386.TextFormatString = "{0:n0}";
+            this.xrTableCell1386.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1387
+            // 
+            this.xrTableCell1387.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1387.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_ALL_UTILITY_CONS],0 )")});
+            this.xrTableCell1387.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1387.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1387.Multiline = true;
+            this.xrTableCell1387.Name = "xrTableCell1387";
+            this.xrTableCell1387.StylePriority.UseBorders = false;
+            this.xrTableCell1387.StylePriority.UseFont = false;
+            this.xrTableCell1387.StylePriority.UseForeColor = false;
+            this.xrTableCell1387.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1387.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1387.TextFormatString = "{0:n0}";
+            this.xrTableCell1387.Weight = 1.0000342228082004D;
+            // 
+            // xrTableCell1388
+            // 
+            this.xrTableCell1388.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1388.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_PRINTING_HEATSEAL_CONS],0 )")});
+            this.xrTableCell1388.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1388.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1388.Multiline = true;
+            this.xrTableCell1388.Name = "xrTableCell1388";
+            this.xrTableCell1388.StylePriority.UseBorders = false;
+            this.xrTableCell1388.StylePriority.UseFont = false;
+            this.xrTableCell1388.StylePriority.UseForeColor = false;
+            this.xrTableCell1388.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1388.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1388.TextFormatString = "{0:n0}";
+            this.xrTableCell1388.Weight = 0.99837409685720468D;
+            // 
+            // xrTableCell1389
+            // 
+            this.xrTableCell1389.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1389.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_EMBROIDERY_CONS],0 )")});
+            this.xrTableCell1389.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1389.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1389.Multiline = true;
+            this.xrTableCell1389.Name = "xrTableCell1389";
+            this.xrTableCell1389.StylePriority.UseBorders = false;
+            this.xrTableCell1389.StylePriority.UseFont = false;
+            this.xrTableCell1389.StylePriority.UseForeColor = false;
+            this.xrTableCell1389.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1389.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1389.TextFormatString = "{0:n0}";
+            this.xrTableCell1389.Weight = 0.99837409685720468D;
+            // 
+            // xrTableCell1390
+            // 
+            this.xrTableCell1390.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1390.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_KNITTING_CONS],0 )")});
+            this.xrTableCell1390.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1390.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1390.Multiline = true;
+            this.xrTableCell1390.Name = "xrTableCell1390";
+            this.xrTableCell1390.StylePriority.UseBorders = false;
+            this.xrTableCell1390.StylePriority.UseFont = false;
+            this.xrTableCell1390.StylePriority.UseForeColor = false;
+            this.xrTableCell1390.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1390.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1390.TextFormatString = "{0:n0}";
+            this.xrTableCell1390.Weight = 0.99837409685720468D;
+            // 
+            // xrTableCell1391
+            // 
+            this.xrTableCell1391.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1391.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_SEAMLESS_KNIT_CONS],0 )")});
+            this.xrTableCell1391.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1391.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1391.Multiline = true;
+            this.xrTableCell1391.Name = "xrTableCell1391";
+            this.xrTableCell1391.StylePriority.UseBorders = false;
+            this.xrTableCell1391.StylePriority.UseFont = false;
+            this.xrTableCell1391.StylePriority.UseForeColor = false;
+            this.xrTableCell1391.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1391.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1391.TextFormatString = "{0:n0}";
+            this.xrTableCell1391.Weight = 1.2029406895752566D;
+            // 
+            // xrTableCell1392
+            // 
+            this.xrTableCell1392.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1392.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_SEAMLESS_DYE_CONS],0 )")});
+            this.xrTableCell1392.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1392.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1392.Multiline = true;
+            this.xrTableCell1392.Name = "xrTableCell1392";
+            this.xrTableCell1392.StylePriority.UseBorders = false;
+            this.xrTableCell1392.StylePriority.UseFont = false;
+            this.xrTableCell1392.StylePriority.UseForeColor = false;
+            this.xrTableCell1392.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1392.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1392.TextFormatString = "{0:n0}";
+            this.xrTableCell1392.Weight = 1.2029406895752566D;
+            // 
+            // xrTableCell1393
+            // 
+            this.xrTableCell1393.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1393.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_SEAMLESS_GMNT_CONS],0 )")});
+            this.xrTableCell1393.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1393.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1393.Multiline = true;
+            this.xrTableCell1393.Name = "xrTableCell1393";
+            this.xrTableCell1393.StylePriority.UseBorders = false;
+            this.xrTableCell1393.StylePriority.UseFont = false;
+            this.xrTableCell1393.StylePriority.UseForeColor = false;
+            this.xrTableCell1393.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1393.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1393.TextFormatString = "{0:n0}";
+            this.xrTableCell1393.Weight = 1.2029406895752566D;
+            // 
+            // xrTableCell1394
+            // 
+            this.xrTableCell1394.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1394.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_ALL_OFFICE_CONS],0 )")});
+            this.xrTableCell1394.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1394.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1394.Multiline = true;
+            this.xrTableCell1394.Name = "xrTableCell1394";
+            this.xrTableCell1394.StylePriority.UseBorders = false;
+            this.xrTableCell1394.StylePriority.UseFont = false;
+            this.xrTableCell1394.StylePriority.UseForeColor = false;
+            this.xrTableCell1394.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1394.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1394.TextFormatString = "{0:n0}";
+            this.xrTableCell1394.Weight = 1.2029406895752566D;
+            // 
+            // xrTableCell1395
+            // 
+            this.xrTableCell1395.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1395.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_OTHERS_AREA_CONS],0 )")});
+            this.xrTableCell1395.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1395.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1395.Multiline = true;
+            this.xrTableCell1395.Name = "xrTableCell1395";
+            this.xrTableCell1395.StylePriority.UseBorders = false;
+            this.xrTableCell1395.StylePriority.UseFont = false;
+            this.xrTableCell1395.StylePriority.UseForeColor = false;
+            this.xrTableCell1395.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1395.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1395.TextFormatString = "{0:n0}";
+            this.xrTableCell1395.Weight = 1.2029406895752566D;
+            // 
+            // xrTableCell1396
+            // 
+            this.xrTableCell1396.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1396.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([ECR_TOTAL_CONS],0)")});
+            this.xrTableCell1396.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1396.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1396.Multiline = true;
+            this.xrTableCell1396.Name = "xrTableCell1396";
+            this.xrTableCell1396.StylePriority.UseBorders = false;
+            this.xrTableCell1396.StylePriority.UseFont = false;
+            this.xrTableCell1396.StylePriority.UseForeColor = false;
+            this.xrTableCell1396.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1396.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1396.TextFormatString = "{0:n0}";
+            this.xrTableCell1396.Weight = 1.1945500315276947D;
+            // 
+            // xrTableCell1397
+            // 
+            this.xrTableCell1397.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1397.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([REB_ELEC_GEN],0)")});
+            this.xrTableCell1397.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1397.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1397.Multiline = true;
+            this.xrTableCell1397.Name = "xrTableCell1397";
+            this.xrTableCell1397.StylePriority.UseBorders = false;
+            this.xrTableCell1397.StylePriority.UseFont = false;
+            this.xrTableCell1397.StylePriority.UseForeColor = false;
+            this.xrTableCell1397.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1397.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1397.TextFormatString = "{0:n0}";
+            this.xrTableCell1397.Weight = 0.99351052584442479D;
+            // 
+            // xrTableCell1398
+            // 
+            this.xrTableCell1398.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1398.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([REB_TOTAL],0)")});
+            this.xrTableCell1398.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1398.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1398.Multiline = true;
+            this.xrTableCell1398.Name = "xrTableCell1398";
+            this.xrTableCell1398.StylePriority.UseBorders = false;
+            this.xrTableCell1398.StylePriority.UseFont = false;
+            this.xrTableCell1398.StylePriority.UseForeColor = false;
+            this.xrTableCell1398.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1398.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1398.TextFormatString = "{0:n0}";
+            this.xrTableCell1398.Weight = 0.99998288925758283D;
+            // 
+            // xrTableCell1399
+            // 
+            this.xrTableCell1399.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1399.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1399.ExpressionBindings"))});
+            this.xrTableCell1399.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1399.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1399.Multiline = true;
+            this.xrTableCell1399.Name = "xrTableCell1399";
+            this.xrTableCell1399.StylePriority.UseBorders = false;
+            this.xrTableCell1399.StylePriority.UseFont = false;
+            this.xrTableCell1399.StylePriority.UseForeColor = false;
+            this.xrTableCell1399.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1399.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1399.TextFormatString = "{0:n2}";
+            this.xrTableCell1399.Weight = 1.5995038980759022D;
+            // 
+            // xrTableCell1400
+            // 
+            this.xrTableCell1400.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1400.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG01_E_GENERATION], 0) +\nIsNull([NG02_E_GENERATION], 0) +\nIsNull([NG03_E_" +
+                    "GENERATION], 0)")});
+            this.xrTableCell1400.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1400.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1400.Multiline = true;
+            this.xrTableCell1400.Name = "xrTableCell1400";
+            this.xrTableCell1400.StylePriority.UseBorders = false;
+            this.xrTableCell1400.StylePriority.UseFont = false;
+            this.xrTableCell1400.StylePriority.UseForeColor = false;
+            this.xrTableCell1400.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1400.Text = "xrTableCell634";
+            this.xrTableCell1400.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1400.TextFormatString = "{0:n0}";
+            this.xrTableCell1400.Weight = 0.99998288925758294D;
+            // 
+            // xrTableCell1401
+            // 
+            this.xrTableCell1401.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1401.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([NG01_TOTAL], 0) +\nIsNull([NG02_TOTAL], 0) +\nIsNull([NG03_TOTAL], 0)")});
+            this.xrTableCell1401.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1401.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1401.Multiline = true;
+            this.xrTableCell1401.Name = "xrTableCell1401";
+            this.xrTableCell1401.StylePriority.UseBorders = false;
+            this.xrTableCell1401.StylePriority.UseFont = false;
+            this.xrTableCell1401.StylePriority.UseForeColor = false;
+            this.xrTableCell1401.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1401.Text = "xrTableCell635";
+            this.xrTableCell1401.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1401.TextFormatString = "{0:n0}";
+            this.xrTableCell1401.Weight = 0.99998288925758283D;
+            // 
+            // xrTableCell1402
+            // 
+            this.xrTableCell1402.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1402.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1402.ExpressionBindings"))});
+            this.xrTableCell1402.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1402.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1402.Multiline = true;
+            this.xrTableCell1402.Name = "xrTableCell1402";
+            this.xrTableCell1402.StylePriority.UseBorders = false;
+            this.xrTableCell1402.StylePriority.UseFont = false;
+            this.xrTableCell1402.StylePriority.UseForeColor = false;
+            this.xrTableCell1402.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1402.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1402.TextFormatString = "{0:n2}";
+            this.xrTableCell1402.Weight = 1.5995039311651038D;
+            // 
+            // xrTableCell1403
+            // 
+            this.xrTableCell1403.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1403.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_ELECTRICITY_GENERATION_KWH], 0) +\nIsNull([DGR02_ELECTRICITY_GENERAT" +
+                    "ION_KWH], 0) +\nIsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0)")});
+            this.xrTableCell1403.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1403.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1403.Multiline = true;
+            this.xrTableCell1403.Name = "xrTableCell1403";
+            this.xrTableCell1403.StylePriority.UseBorders = false;
+            this.xrTableCell1403.StylePriority.UseFont = false;
+            this.xrTableCell1403.StylePriority.UseForeColor = false;
+            this.xrTableCell1403.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1403.Text = "xrTableCell638";
+            this.xrTableCell1403.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1403.TextFormatString = "{0:n0}";
+            this.xrTableCell1403.Weight = 0.979983274100652D;
+            // 
+            // xrTableCell1404
+            // 
+            this.xrTableCell1404.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1404.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DGR01_TOTAL], 0) +\nIsNull([DGR02_TOTAL], 0) +\nIsNull([DGR03_TOTAL], 0)")});
+            this.xrTableCell1404.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1404.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1404.Multiline = true;
+            this.xrTableCell1404.Name = "xrTableCell1404";
+            this.xrTableCell1404.StylePriority.UseBorders = false;
+            this.xrTableCell1404.StylePriority.UseFont = false;
+            this.xrTableCell1404.StylePriority.UseForeColor = false;
+            this.xrTableCell1404.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1404.Text = "xrTableCell639";
+            this.xrTableCell1404.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1404.TextFormatString = "{0:n0}";
+            this.xrTableCell1404.Weight = 0.97998323089721173D;
+            // 
+            // xrTableCell1405
+            // 
+            this.xrTableCell1405.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1405.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1405.ExpressionBindings"))});
+            this.xrTableCell1405.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1405.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1405.Multiline = true;
+            this.xrTableCell1405.Name = "xrTableCell1405";
+            this.xrTableCell1405.StylePriority.UseBorders = false;
+            this.xrTableCell1405.StylePriority.UseFont = false;
+            this.xrTableCell1405.StylePriority.UseForeColor = false;
+            this.xrTableCell1405.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1405.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1405.TextFormatString = "{0:n2}";
+            this.xrTableCell1405.Weight = 1.6386808677136131D;
+            // 
+            // xrTableCell1406
+            // 
+            this.xrTableCell1406.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1406.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SOLAR_GENERATION_KWH],0)")});
+            this.xrTableCell1406.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1406.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1406.Multiline = true;
+            this.xrTableCell1406.Name = "xrTableCell1406";
+            this.xrTableCell1406.StylePriority.UseBorders = false;
+            this.xrTableCell1406.StylePriority.UseFont = false;
+            this.xrTableCell1406.StylePriority.UseForeColor = false;
+            this.xrTableCell1406.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1406.Text = "xrTableCell641";
+            this.xrTableCell1406.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1406.TextFormatString = "{0:n0}";
+            this.xrTableCell1406.Weight = 1.0008032326195642D;
+            // 
+            // xrTableCell1407
+            // 
+            this.xrTableCell1407.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1407.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([SOLAR_TOTAL_COST],0)")});
+            this.xrTableCell1407.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1407.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1407.Multiline = true;
+            this.xrTableCell1407.Name = "xrTableCell1407";
+            this.xrTableCell1407.StylePriority.UseBorders = false;
+            this.xrTableCell1407.StylePriority.UseFont = false;
+            this.xrTableCell1407.StylePriority.UseForeColor = false;
+            this.xrTableCell1407.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1407.Text = "xrTableCell642";
+            this.xrTableCell1407.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1407.TextFormatString = "{0:n0}";
+            this.xrTableCell1407.Weight = 0.99998293413212691D;
+            // 
+            // xrTableCell1408
+            // 
+            this.xrTableCell1408.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1408.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1408.ExpressionBindings"))});
+            this.xrTableCell1408.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1408.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1408.Multiline = true;
+            this.xrTableCell1408.Name = "xrTableCell1408";
+            this.xrTableCell1408.StylePriority.UseBorders = false;
+            this.xrTableCell1408.StylePriority.UseFont = false;
+            this.xrTableCell1408.StylePriority.UseForeColor = false;
+            this.xrTableCell1408.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1408.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1408.TextFormatString = "{0:n2}";
+            this.xrTableCell1408.Weight = 1.5993437282448979D;
+            // 
+            // xrTableCell1409
+            // 
+            this.xrTableCell1409.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1409.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1409.ExpressionBindings"))});
+            this.xrTableCell1409.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1409.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1409.Multiline = true;
+            this.xrTableCell1409.Name = "xrTableCell1409";
+            this.xrTableCell1409.StylePriority.UseBorders = false;
+            this.xrTableCell1409.StylePriority.UseFont = false;
+            this.xrTableCell1409.StylePriority.UseForeColor = false;
+            this.xrTableCell1409.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1409.Text = "xrTableCell645";
+            this.xrTableCell1409.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1409.TextFormatString = "{0:n0}";
+            this.xrTableCell1409.Weight = 1.2001728431336016D;
+            // 
+            // xrTableCell1410
+            // 
+            this.xrTableCell1410.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1410.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1410.ExpressionBindings"))});
+            this.xrTableCell1410.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1410.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1410.Multiline = true;
+            this.xrTableCell1410.Name = "xrTableCell1410";
+            this.xrTableCell1410.StylePriority.UseBorders = false;
+            this.xrTableCell1410.StylePriority.UseFont = false;
+            this.xrTableCell1410.StylePriority.UseForeColor = false;
+            this.xrTableCell1410.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1410.Text = "xrTableCell646";
+            this.xrTableCell1410.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1410.TextFormatString = "{0:n0}";
+            this.xrTableCell1410.Weight = 1.2001728431336016D;
+            // 
+            // xrTableCell1411
+            // 
+            this.xrTableCell1411.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1411.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1411.ExpressionBindings"))});
+            this.xrTableCell1411.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1411.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1411.Multiline = true;
+            this.xrTableCell1411.Name = "xrTableCell1411";
+            this.xrTableCell1411.StylePriority.UseBorders = false;
+            this.xrTableCell1411.StylePriority.UseFont = false;
+            this.xrTableCell1411.StylePriority.UseForeColor = false;
+            this.xrTableCell1411.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1411.Text = "xrTableCell647";
+            this.xrTableCell1411.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1411.TextFormatString = "{0:n2}";
+            this.xrTableCell1411.Weight = 1.2001728431336016D;
+            // 
+            // xrTableCell1412
+            // 
+            this.xrTableCell1412.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1412.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR01_STAEM_GEN_KG],0)")});
+            this.xrTableCell1412.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1412.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1412.Multiline = true;
+            this.xrTableCell1412.Name = "xrTableCell1412";
+            this.xrTableCell1412.StylePriority.UseBorders = false;
+            this.xrTableCell1412.StylePriority.UseFont = false;
+            this.xrTableCell1412.StylePriority.UseForeColor = false;
+            this.xrTableCell1412.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1412.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1412.Weight = 1.2995852074444318D;
+            // 
+            // xrTableCell1413
+            // 
+            this.xrTableCell1413.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1413.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR02_STAEM_GEN_KG],0)")});
+            this.xrTableCell1413.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1413.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1413.Multiline = true;
+            this.xrTableCell1413.Name = "xrTableCell1413";
+            this.xrTableCell1413.StylePriority.UseBorders = false;
+            this.xrTableCell1413.StylePriority.UseFont = false;
+            this.xrTableCell1413.StylePriority.UseForeColor = false;
+            this.xrTableCell1413.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1413.Text = "xrTableCell973";
+            this.xrTableCell1413.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1413.Weight = 1.2995852074444318D;
+            // 
+            // xrTableCell1414
+            // 
+            this.xrTableCell1414.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1414.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([BLR03_STAEM_GEN_KG],0)")});
+            this.xrTableCell1414.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1414.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1414.Multiline = true;
+            this.xrTableCell1414.Name = "xrTableCell1414";
+            this.xrTableCell1414.StylePriority.UseBorders = false;
+            this.xrTableCell1414.StylePriority.UseFont = false;
+            this.xrTableCell1414.StylePriority.UseForeColor = false;
+            this.xrTableCell1414.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1414.Text = "xrTableCell976";
+            this.xrTableCell1414.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1414.Weight = 1.1498613611118964D;
+            // 
+            // xrTableCell1415
+            // 
+            this.xrTableCell1415.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1415.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "ISNULL([BLR01_STAEM_GEN_KG], 0)+ ISNULL([BLR02_STAEM_GEN_KG], 0)+ ISNULL([BLR03_S" +
+                    "TAEM_GEN_KG], 0)")});
+            this.xrTableCell1415.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1415.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1415.Multiline = true;
+            this.xrTableCell1415.Name = "xrTableCell1415";
+            this.xrTableCell1415.StylePriority.UseBorders = false;
+            this.xrTableCell1415.StylePriority.UseFont = false;
+            this.xrTableCell1415.StylePriority.UseForeColor = false;
+            this.xrTableCell1415.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1415.Text = "xrTableCell979";
+            this.xrTableCell1415.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1415.Weight = 1.2502111262551394D;
+            // 
+            // xrTableCell1416
+            // 
+            this.xrTableCell1416.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1416.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "ISNULL([BLR01_TOTAL],0) + ISNULL([BLR02_TOTAL],0)+ ISNULL([BLR03_TOTAL],0)")});
+            this.xrTableCell1416.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1416.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1416.Multiline = true;
+            this.xrTableCell1416.Name = "xrTableCell1416";
+            this.xrTableCell1416.StylePriority.UseBorders = false;
+            this.xrTableCell1416.StylePriority.UseFont = false;
+            this.xrTableCell1416.StylePriority.UseForeColor = false;
+            this.xrTableCell1416.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1416.Text = "xrTableCell982";
+            this.xrTableCell1416.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1416.TextFormatString = "{0:n0}";
+            this.xrTableCell1416.Weight = 1.2502892498917824D;
+            // 
+            // xrTableCell1417
+            // 
+            this.xrTableCell1417.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1417.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1417.ExpressionBindings"))});
+            this.xrTableCell1417.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1417.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1417.Multiline = true;
+            this.xrTableCell1417.Name = "xrTableCell1417";
+            this.xrTableCell1417.StylePriority.UseBorders = false;
+            this.xrTableCell1417.StylePriority.UseFont = false;
+            this.xrTableCell1417.StylePriority.UseForeColor = false;
+            this.xrTableCell1417.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1417.Text = "xrTableCell985";
+            this.xrTableCell1417.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1417.TextFormatString = "{0:n2}";
+            this.xrTableCell1417.Weight = 1.2503673735820562D;
+            // 
+            // xrTableCell1418
+            // 
+            this.xrTableCell1418.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1418.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[WPC_TOTAL_COST]")});
+            this.xrTableCell1418.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1418.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1418.Multiline = true;
+            this.xrTableCell1418.Name = "xrTableCell1418";
+            this.xrTableCell1418.StylePriority.UseBorders = false;
+            this.xrTableCell1418.StylePriority.UseFont = false;
+            this.xrTableCell1418.StylePriority.UseForeColor = false;
+            this.xrTableCell1418.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1418.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1418.Weight = 1.2497814465137651D;
+            // 
+            // xrTableCell1419
+            // 
+            this.xrTableCell1419.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1419.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[WPC_SOFTNER_GENERATION]")});
+            this.xrTableCell1419.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1419.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1419.Multiline = true;
+            this.xrTableCell1419.Name = "xrTableCell1419";
+            this.xrTableCell1419.StylePriority.UseBorders = false;
+            this.xrTableCell1419.StylePriority.UseFont = false;
+            this.xrTableCell1419.StylePriority.UseForeColor = false;
+            this.xrTableCell1419.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1419.Text = "xrTableCell1002";
+            this.xrTableCell1419.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1419.Weight = 1.2503283120883855D;
+            // 
+            // xrTableCell1420
+            // 
+            this.xrTableCell1420.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1420.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    IsNull([WPC_SOFTNER_GENERATION], 0) = 0,\n    0,\n    IsNull([WPC_TOTAL_CO" +
+                    "ST], 0) /\n    IsNull([WPC_SOFTNER_GENERATION], 0)\n)")});
+            this.xrTableCell1420.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1420.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1420.Multiline = true;
+            this.xrTableCell1420.Name = "xrTableCell1420";
+            this.xrTableCell1420.StylePriority.UseBorders = false;
+            this.xrTableCell1420.StylePriority.UseFont = false;
+            this.xrTableCell1420.StylePriority.UseForeColor = false;
+            this.xrTableCell1420.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1420.Text = "xrTableCell1003";
+            this.xrTableCell1420.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1420.TextFormatString = "{0:n2}";
+            this.xrTableCell1420.Weight = 1.2503283120883855D;
+            // 
+            // xrTableCell1421
+            // 
+            this.xrTableCell1421.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1421.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_GRAND_TOTAL_COST],0)")});
+            this.xrTableCell1421.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1421.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1421.Multiline = true;
+            this.xrTableCell1421.Name = "xrTableCell1421";
+            this.xrTableCell1421.StylePriority.UseBorders = false;
+            this.xrTableCell1421.StylePriority.UseFont = false;
+            this.xrTableCell1421.StylePriority.UseForeColor = false;
+            this.xrTableCell1421.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1421.Text = "xrTableCell991";
+            this.xrTableCell1421.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1421.Weight = 1.2497814467673243D;
+            // 
+            // xrTableCell1422
+            // 
+            this.xrTableCell1422.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1422.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([RPC_RO_SOFT_WATER_FLOW],0)")});
+            this.xrTableCell1422.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1422.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1422.Multiline = true;
+            this.xrTableCell1422.Name = "xrTableCell1422";
+            this.xrTableCell1422.StylePriority.UseBorders = false;
+            this.xrTableCell1422.StylePriority.UseFont = false;
+            this.xrTableCell1422.StylePriority.UseForeColor = false;
+            this.xrTableCell1422.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1422.Text = "xrTableCell1004";
+            this.xrTableCell1422.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1422.Weight = 1.2497814467673243D;
+            // 
+            // xrTableCell1423
+            // 
+            this.xrTableCell1423.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1423.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    IsNull([RPC_RO_SOFT_WATER_FLOW], 0) = 0,\n    0,\n    IsNull([RPC_GRAND_TO" +
+                    "TAL_COST], 0) /\n    IsNull([RPC_RO_SOFT_WATER_FLOW], 0)\n)")});
+            this.xrTableCell1423.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1423.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1423.Multiline = true;
+            this.xrTableCell1423.Name = "xrTableCell1423";
+            this.xrTableCell1423.StylePriority.UseBorders = false;
+            this.xrTableCell1423.StylePriority.UseFont = false;
+            this.xrTableCell1423.StylePriority.UseForeColor = false;
+            this.xrTableCell1423.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1423.Text = "xrTableCell1010";
+            this.xrTableCell1423.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1423.TextFormatString = "{0:n2}";
+            this.xrTableCell1423.Weight = 1.2497814467673243D;
+            // 
+            // xrTableCell1424
+            // 
+            this.xrTableCell1424.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1424.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_GRAND_TOTAL_COST],0)")});
+            this.xrTableCell1424.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1424.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1424.Multiline = true;
+            this.xrTableCell1424.Name = "xrTableCell1424";
+            this.xrTableCell1424.StylePriority.UseBorders = false;
+            this.xrTableCell1424.StylePriority.UseFont = false;
+            this.xrTableCell1424.StylePriority.UseForeColor = false;
+            this.xrTableCell1424.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1424.Text = "xrTableCell1011";
+            this.xrTableCell1424.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1424.Weight = 1.2497814467673243D;
+            // 
+            // xrTableCell1425
+            // 
+            this.xrTableCell1425.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1425.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([EPC_DAILY_EFFLUENT_FLOW_OUT], 0)")});
+            this.xrTableCell1425.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1425.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1425.Multiline = true;
+            this.xrTableCell1425.Name = "xrTableCell1425";
+            this.xrTableCell1425.StylePriority.UseBorders = false;
+            this.xrTableCell1425.StylePriority.UseFont = false;
+            this.xrTableCell1425.StylePriority.UseForeColor = false;
+            this.xrTableCell1425.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1425.Text = "xrTableCell1012";
+            this.xrTableCell1425.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1425.TextFormatString = "{0:n0}";
+            this.xrTableCell1425.Weight = 1.2497814467673243D;
+            // 
+            // xrTableCell1426
+            // 
+            this.xrTableCell1426.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1426.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "Iif(\n    IsNull([EPC_DAILY_EFFLUENT_FLOW_OUT], 0) = 0,\n    0,\n    IsNull([EPC_GRA" +
+                    "ND_TOTAL_COST], 0) /\n    IsNull([EPC_DAILY_EFFLUENT_FLOW_OUT], 0)\n)")});
+            this.xrTableCell1426.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1426.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1426.Multiline = true;
+            this.xrTableCell1426.Name = "xrTableCell1426";
+            this.xrTableCell1426.StylePriority.UseBorders = false;
+            this.xrTableCell1426.StylePriority.UseFont = false;
+            this.xrTableCell1426.StylePriority.UseForeColor = false;
+            this.xrTableCell1426.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1426.Text = "xrTableCell1015";
+            this.xrTableCell1426.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1426.TextFormatString = "{0:n2}";
+            this.xrTableCell1426.Weight = 1.2497814467673243D;
+            // 
+            // xrTableCell1427
+            // 
+            this.xrTableCell1427.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1427.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_TOTAL_COST],0)+IsNull([CR02_TOTAL_COST],0)\n")});
+            this.xrTableCell1427.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1427.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1427.Multiline = true;
+            this.xrTableCell1427.Name = "xrTableCell1427";
+            this.xrTableCell1427.StylePriority.UseBorders = false;
+            this.xrTableCell1427.StylePriority.UseFont = false;
+            this.xrTableCell1427.StylePriority.UseForeColor = false;
+            this.xrTableCell1427.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1427.Text = "xrTableCell1021";
+            this.xrTableCell1427.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1427.Weight = 1.2501787788965695D;
+            // 
+            // xrTableCell1428
+            // 
+            this.xrTableCell1428.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1428.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([CR01_TOTAL_COOLING_WATER],0)+IsNull([CR02_TOTAL_COOLING_WATER],0)\n")});
+            this.xrTableCell1428.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1428.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1428.Multiline = true;
+            this.xrTableCell1428.Name = "xrTableCell1428";
+            this.xrTableCell1428.StylePriority.UseBorders = false;
+            this.xrTableCell1428.StylePriority.UseFont = false;
+            this.xrTableCell1428.StylePriority.UseForeColor = false;
+            this.xrTableCell1428.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1428.Text = "xrTableCell1024";
+            this.xrTableCell1428.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1428.Weight = 1.2501787788965693D;
+            // 
+            // xrTableCell1429
+            // 
+            this.xrTableCell1429.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1429.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1429.ExpressionBindings"))});
+            this.xrTableCell1429.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1429.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1429.Multiline = true;
+            this.xrTableCell1429.Name = "xrTableCell1429";
+            this.xrTableCell1429.StylePriority.UseBorders = false;
+            this.xrTableCell1429.StylePriority.UseFont = false;
+            this.xrTableCell1429.StylePriority.UseForeColor = false;
+            this.xrTableCell1429.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1429.Text = "xrTableCell1030";
+            this.xrTableCell1429.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1429.TextFormatString = "{0:n2}";
+            this.xrTableCell1429.Weight = 1.2501787788965695D;
+            // 
+            // xrTableCell1430
+            // 
+            this.xrTableCell1430.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1430.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", resources.GetString("xrTableCell1430.ExpressionBindings"))});
+            this.xrTableCell1430.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1430.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1430.Multiline = true;
+            this.xrTableCell1430.Name = "xrTableCell1430";
+            this.xrTableCell1430.StylePriority.UseBorders = false;
+            this.xrTableCell1430.StylePriority.UseFont = false;
+            this.xrTableCell1430.StylePriority.UseForeColor = false;
+            this.xrTableCell1430.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1430.Text = "xrTableCell1034";
+            this.xrTableCell1430.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1430.TextFormatString = "{0:n0}";
+            this.xrTableCell1430.Weight = 1.2511840871659747D;
+            // 
+            // xrTableCell1431
+            // 
+            this.xrTableCell1431.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1431.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_NG_GENERATOR],0)")});
+            this.xrTableCell1431.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1431.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1431.Multiline = true;
+            this.xrTableCell1431.Name = "xrTableCell1431";
+            this.xrTableCell1431.StylePriority.UseBorders = false;
+            this.xrTableCell1431.StylePriority.UseFont = false;
+            this.xrTableCell1431.StylePriority.UseForeColor = false;
+            this.xrTableCell1431.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1431.Text = "xrTableCell1035";
+            this.xrTableCell1431.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1431.TextFormatString = "{0:n0}";
+            this.xrTableCell1431.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1432
+            // 
+            this.xrTableCell1432.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1432.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_NG_BOILER],0)")});
+            this.xrTableCell1432.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1432.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1432.Multiline = true;
+            this.xrTableCell1432.Name = "xrTableCell1432";
+            this.xrTableCell1432.StylePriority.UseBorders = false;
+            this.xrTableCell1432.StylePriority.UseFont = false;
+            this.xrTableCell1432.StylePriority.UseForeColor = false;
+            this.xrTableCell1432.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1432.Text = "xrTableCell1038";
+            this.xrTableCell1432.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1432.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1433
+            // 
+            this.xrTableCell1433.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1433.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_NG_DFMA],0)")});
+            this.xrTableCell1433.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1433.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1433.Multiline = true;
+            this.xrTableCell1433.Name = "xrTableCell1433";
+            this.xrTableCell1433.StylePriority.UseBorders = false;
+            this.xrTableCell1433.StylePriority.UseFont = false;
+            this.xrTableCell1433.StylePriority.UseForeColor = false;
+            this.xrTableCell1433.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1433.Text = "xrTableCell1041";
+            this.xrTableCell1433.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1433.Weight = 1.2500788330585466D;
+            // 
+            // xrTableCell1434
+            // 
+            this.xrTableCell1434.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1434.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_NG_THERMAL_HEATER],0)")});
+            this.xrTableCell1434.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1434.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1434.Multiline = true;
+            this.xrTableCell1434.Name = "xrTableCell1434";
+            this.xrTableCell1434.StylePriority.UseBorders = false;
+            this.xrTableCell1434.StylePriority.UseFont = false;
+            this.xrTableCell1434.StylePriority.UseForeColor = false;
+            this.xrTableCell1434.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1434.Text = "xrTableCell1044";
+            this.xrTableCell1434.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1434.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1435
+            // 
+            this.xrTableCell1435.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1435.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_NG_TOTAL],0)")});
+            this.xrTableCell1435.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1435.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1435.Multiline = true;
+            this.xrTableCell1435.Name = "xrTableCell1435";
+            this.xrTableCell1435.StylePriority.UseBorders = false;
+            this.xrTableCell1435.StylePriority.UseFont = false;
+            this.xrTableCell1435.StylePriority.UseForeColor = false;
+            this.xrTableCell1435.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1435.Text = "xrTableCell1047";
+            this.xrTableCell1435.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1435.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1436
+            // 
+            this.xrTableCell1436.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1436.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_NG_TOTAL],0)*[NG_LATEST_RATE]")});
+            this.xrTableCell1436.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1436.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1436.Multiline = true;
+            this.xrTableCell1436.Name = "xrTableCell1436";
+            this.xrTableCell1436.StylePriority.UseBorders = false;
+            this.xrTableCell1436.StylePriority.UseFont = false;
+            this.xrTableCell1436.StylePriority.UseForeColor = false;
+            this.xrTableCell1436.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1436.Text = "xrTableCell1053";
+            this.xrTableCell1436.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1436.TextFormatString = "{0:n0}";
+            this.xrTableCell1436.Weight = 1.2500788330585466D;
+            // 
+            // xrTableCell1437
+            // 
+            this.xrTableCell1437.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1437.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_DIESEL_GENERATOR],0)")});
+            this.xrTableCell1437.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1437.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1437.Multiline = true;
+            this.xrTableCell1437.Name = "xrTableCell1437";
+            this.xrTableCell1437.StylePriority.UseBorders = false;
+            this.xrTableCell1437.StylePriority.UseFont = false;
+            this.xrTableCell1437.StylePriority.UseForeColor = false;
+            this.xrTableCell1437.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1437.Text = "xrTableCell1056";
+            this.xrTableCell1437.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1437.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1438
+            // 
+            this.xrTableCell1438.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1438.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_DIESEL_BOILER],0)")});
+            this.xrTableCell1438.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1438.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1438.Multiline = true;
+            this.xrTableCell1438.Name = "xrTableCell1438";
+            this.xrTableCell1438.StylePriority.UseBorders = false;
+            this.xrTableCell1438.StylePriority.UseFont = false;
+            this.xrTableCell1438.StylePriority.UseForeColor = false;
+            this.xrTableCell1438.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1438.Text = "xrTableCell1059";
+            this.xrTableCell1438.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1438.Weight = 1.2500788330585466D;
+            // 
+            // xrTableCell1439
+            // 
+            this.xrTableCell1439.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1439.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_DIESEL_FL],0)")});
+            this.xrTableCell1439.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1439.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1439.Multiline = true;
+            this.xrTableCell1439.Name = "xrTableCell1439";
+            this.xrTableCell1439.StylePriority.UseBorders = false;
+            this.xrTableCell1439.StylePriority.UseFont = false;
+            this.xrTableCell1439.StylePriority.UseForeColor = false;
+            this.xrTableCell1439.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1439.Text = "xrTableCell1062";
+            this.xrTableCell1439.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1439.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1440
+            // 
+            this.xrTableCell1440.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1440.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_DIESEL_THERMAL_HEATER],0)")});
+            this.xrTableCell1440.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1440.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1440.Multiline = true;
+            this.xrTableCell1440.Name = "xrTableCell1440";
+            this.xrTableCell1440.StylePriority.UseBorders = false;
+            this.xrTableCell1440.StylePriority.UseFont = false;
+            this.xrTableCell1440.StylePriority.UseForeColor = false;
+            this.xrTableCell1440.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1440.Text = "xrTableCell1065";
+            this.xrTableCell1440.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1440.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1441
+            // 
+            this.xrTableCell1441.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1441.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_DIESEL_TOTAL],0)")});
+            this.xrTableCell1441.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1441.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1441.Multiline = true;
+            this.xrTableCell1441.Name = "xrTableCell1441";
+            this.xrTableCell1441.StylePriority.UseBorders = false;
+            this.xrTableCell1441.StylePriority.UseFont = false;
+            this.xrTableCell1441.StylePriority.UseForeColor = false;
+            this.xrTableCell1441.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1441.Text = "xrTableCell1071";
+            this.xrTableCell1441.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1441.Weight = 1.2500788330585466D;
+            // 
+            // xrTableCell1442
+            // 
+            this.xrTableCell1442.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1442.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_DIESEL_TOTAL],0)*[DIESEL_LATEST_RATE]\n")});
+            this.xrTableCell1442.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1442.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1442.Multiline = true;
+            this.xrTableCell1442.Name = "xrTableCell1442";
+            this.xrTableCell1442.StylePriority.UseBorders = false;
+            this.xrTableCell1442.StylePriority.UseFont = false;
+            this.xrTableCell1442.StylePriority.UseForeColor = false;
+            this.xrTableCell1442.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1442.Text = "xrTableCell1074";
+            this.xrTableCell1442.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1442.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1443
+            // 
+            this.xrTableCell1443.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1443.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_CNG_GENERATOR],0)")});
+            this.xrTableCell1443.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1443.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1443.Multiline = true;
+            this.xrTableCell1443.Name = "xrTableCell1443";
+            this.xrTableCell1443.StylePriority.UseBorders = false;
+            this.xrTableCell1443.StylePriority.UseFont = false;
+            this.xrTableCell1443.StylePriority.UseForeColor = false;
+            this.xrTableCell1443.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1443.Text = "xrTableCell1077";
+            this.xrTableCell1443.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1443.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1444
+            // 
+            this.xrTableCell1444.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1444.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_CNG_BOILER],0)")});
+            this.xrTableCell1444.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1444.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1444.Multiline = true;
+            this.xrTableCell1444.Name = "xrTableCell1444";
+            this.xrTableCell1444.StylePriority.UseBorders = false;
+            this.xrTableCell1444.StylePriority.UseFont = false;
+            this.xrTableCell1444.StylePriority.UseForeColor = false;
+            this.xrTableCell1444.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1444.Text = "xrTableCell1080";
+            this.xrTableCell1444.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1444.TextFormatString = "{0:n0}";
+            this.xrTableCell1444.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1445
+            // 
+            this.xrTableCell1445.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1445.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_CNG_DFMA],0)")});
+            this.xrTableCell1445.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1445.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1445.Multiline = true;
+            this.xrTableCell1445.Name = "xrTableCell1445";
+            this.xrTableCell1445.StylePriority.UseBorders = false;
+            this.xrTableCell1445.StylePriority.UseFont = false;
+            this.xrTableCell1445.StylePriority.UseForeColor = false;
+            this.xrTableCell1445.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1445.Text = "xrTableCell1083";
+            this.xrTableCell1445.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1445.Weight = 1.2500788330585466D;
+            // 
+            // xrTableCell1446
+            // 
+            this.xrTableCell1446.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1446.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_CNG_THERMAL_HEATER],0)")});
+            this.xrTableCell1446.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1446.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1446.Multiline = true;
+            this.xrTableCell1446.Name = "xrTableCell1446";
+            this.xrTableCell1446.StylePriority.UseBorders = false;
+            this.xrTableCell1446.StylePriority.UseFont = false;
+            this.xrTableCell1446.StylePriority.UseForeColor = false;
+            this.xrTableCell1446.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1446.Text = "xrTableCell1089";
+            this.xrTableCell1446.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1446.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1447
+            // 
+            this.xrTableCell1447.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1447.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_CNG_TOTAL],0)")});
+            this.xrTableCell1447.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1447.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1447.Multiline = true;
+            this.xrTableCell1447.Name = "xrTableCell1447";
+            this.xrTableCell1447.StylePriority.UseBorders = false;
+            this.xrTableCell1447.StylePriority.UseFont = false;
+            this.xrTableCell1447.StylePriority.UseForeColor = false;
+            this.xrTableCell1447.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1447.Text = "xrTableCell1090";
+            this.xrTableCell1447.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1447.Weight = 1.2500788330585464D;
+            // 
+            // xrTableCell1448
+            // 
+            this.xrTableCell1448.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1448.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_CNG_TOTAL],0)*[CNG_LATEST_RATE]\n")});
+            this.xrTableCell1448.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1448.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1448.Multiline = true;
+            this.xrTableCell1448.Name = "xrTableCell1448";
+            this.xrTableCell1448.StylePriority.UseBorders = false;
+            this.xrTableCell1448.StylePriority.UseFont = false;
+            this.xrTableCell1448.StylePriority.UseForeColor = false;
+            this.xrTableCell1448.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1448.Text = "xrTableCell1091";
+            this.xrTableCell1448.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1448.Weight = 1.2499788133923715D;
+            // 
+            // xrTableCell1449
+            // 
+            this.xrTableCell1449.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell1449.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull([DFC_NG_TOTAL],0)*[NG_LATEST_RATE]\n+IsNull([DFC_DIESEL_TOTAL],0)*[DIESEL_L" +
+                    "ATEST_RATE]\n+IsNull([DFC_CNG_TOTAL],0)*[CNG_LATEST_RATE]\n")});
+            this.xrTableCell1449.Font = new DevExpress.Drawing.DXFont("Calibri", 8F);
+            this.xrTableCell1449.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell1449.Multiline = true;
+            this.xrTableCell1449.Name = "xrTableCell1449";
+            this.xrTableCell1449.StylePriority.UseBorders = false;
+            this.xrTableCell1449.StylePriority.UseFont = false;
+            this.xrTableCell1449.StylePriority.UseForeColor = false;
+            this.xrTableCell1449.StylePriority.UseTextAlignment = false;
+            this.xrTableCell1449.Text = "xrTableCell1092";
+            this.xrTableCell1449.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1449.TextFormatString = "{0:n0}";
+            this.xrTableCell1449.Weight = 1.2497852589354022D;
+            // 
             // rptTklUtilityMaster
             // 
             this.Bands.AddRange(new DevExpress.XtraReports.UI.Band[] {
@@ -19083,7 +26501,8 @@
             this.BottomMargin,
             this.ReportHeader,
             this.Detail,
-            this.PageHeader});
+            this.PageHeader,
+            this.ReportFooter});
             this.BorderColor = System.Drawing.Color.DarkGray;
             this.ComponentStorage.AddRange(new System.ComponentModel.IComponent[] {
             this.sqlDataSource1});
@@ -19091,7 +26510,7 @@
             this.DataSource = this.sqlDataSource1;
             this.Font = new DevExpress.Drawing.DXFont("Arial", 9.75F);
             this.ForeColor = System.Drawing.Color.Transparent;
-            this.Margins = new DevExpress.Drawing.DXMargins(0F, 0F, 13.54167F, 46.93101F);
+            this.Margins = new DevExpress.Drawing.DXMargins(0F, 0F, 13.54167F, 53.59764F);
             this.PageHeight = 1169;
             this.PageWidth = 37935;
             this.PaperKind = DevExpress.Drawing.Printing.DXPaperKind.Custom;
@@ -19113,6 +26532,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTable2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTable1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.xrTable3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this)).EndInit();
 
         }
@@ -20239,5 +27659,365 @@
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell1090;
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell1091;
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell1092;
+        private DevExpress.XtraReports.UI.ReportFooterBand ReportFooter;
+        private DevExpress.XtraReports.UI.XRTable xrTable3;
+        private DevExpress.XtraReports.UI.XRTableRow xrTableRow5;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1093;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1094;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1095;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1096;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1097;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1098;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1099;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1100;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1101;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1102;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1103;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1104;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1105;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1106;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1107;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1108;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1109;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1110;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1111;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1112;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1113;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1114;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1115;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1116;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1117;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1118;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1119;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1120;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1121;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1122;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1123;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1124;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1125;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1126;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1127;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1128;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1129;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1130;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1131;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1132;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1133;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1134;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1135;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1136;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1137;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1138;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1139;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1140;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1141;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1142;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1143;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1144;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1145;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1146;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1147;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1148;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1149;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1150;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1151;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1152;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1153;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1154;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1155;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1156;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1157;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1158;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1159;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1160;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1161;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1162;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1163;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1164;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1165;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1166;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1167;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1168;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1169;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1170;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1171;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1172;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1173;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1174;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1175;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1176;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1177;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1178;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1179;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1180;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1181;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1182;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1183;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1184;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1185;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1186;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1187;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1188;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1189;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1190;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1191;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1192;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1193;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1194;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1195;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1196;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1197;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1198;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1199;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1200;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1201;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1202;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1203;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1204;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1205;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1206;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1207;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1208;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1209;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1210;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1211;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1212;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1213;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1214;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1215;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1216;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1217;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1218;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1219;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1220;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1221;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1222;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1223;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1224;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1225;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1226;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1227;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1228;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1229;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1230;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1231;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1232;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1233;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1234;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1235;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1236;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1237;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1238;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1239;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1240;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1241;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1242;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1243;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1244;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1245;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1246;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1247;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1248;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1249;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1250;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1251;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1252;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1253;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1254;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1255;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1256;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1257;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1258;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1259;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1260;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1261;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1262;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1263;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1264;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1265;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1266;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1267;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1268;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1269;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1270;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1271;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1272;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1273;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1274;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1275;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1276;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1277;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1278;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1279;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1280;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1281;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1282;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1283;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1284;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1285;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1286;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1287;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1288;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1289;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1290;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1291;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1292;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1293;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1294;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1295;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1296;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1297;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1298;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1299;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1300;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1301;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1302;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1303;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1304;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1305;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1306;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1307;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1308;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1309;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1310;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1311;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1312;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1313;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1314;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1315;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1316;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1317;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1318;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1319;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1320;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1321;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1322;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1323;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1324;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1325;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1326;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1327;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1328;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1329;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1330;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1331;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1332;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1333;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1334;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1335;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1336;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1337;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1338;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1339;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1340;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1341;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1342;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1343;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1344;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1345;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1346;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1347;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1348;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1349;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1350;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1351;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1352;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1353;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1354;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1355;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1356;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1357;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1358;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1359;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1360;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1361;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1362;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1363;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1364;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1365;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1366;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1367;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1368;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1369;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1370;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1371;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1372;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1373;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1374;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1375;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1376;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1377;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1378;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1379;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1380;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1381;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1382;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1383;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1384;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1385;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1386;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1387;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1388;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1389;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1390;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1391;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1392;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1393;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1394;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1395;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1396;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1397;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1398;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1399;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1400;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1401;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1402;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1403;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1404;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1405;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1406;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1407;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1408;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1409;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1410;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1411;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1412;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1413;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1414;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1415;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1416;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1417;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1418;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1419;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1420;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1421;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1422;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1423;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1424;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1425;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1426;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1427;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1428;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1429;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1430;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1431;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1432;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1433;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1434;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1435;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1436;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1437;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1438;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1439;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1440;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1441;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1442;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1443;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1444;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1445;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1446;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1447;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1448;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell1449;
     }
 }

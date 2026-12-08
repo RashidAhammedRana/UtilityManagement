@@ -1374,7 +1374,7 @@
             this.xrTableCell18.Borders = DevExpress.XtraPrinting.BorderSide.Top;
             this.xrTableCell18.BorderWidth = 1F;
             this.xrTableCell18.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
-            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull(sumSum([TK_MC_SOFT_WATER]),0)\n")});
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "IsNull(sumSum([TOTAL_COST]),0)/IsNull(sumSum([SOFTNER_GENERATION]),0)\n")});
             this.xrTableCell18.Font = new DevExpress.Drawing.DXFont("Calibri", 8F, DevExpress.Drawing.DXFontStyle.Bold);
             this.xrTableCell18.Multiline = true;
             this.xrTableCell18.Name = "xrTableCell18";
@@ -1390,7 +1390,7 @@
             this.xrTableCell18.Summary = xrSummary16;
             this.xrTableCell18.Text = "xrTableCell55";
             this.xrTableCell18.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
-            this.xrTableCell18.TextFormatString = "{0:n0}";
+            this.xrTableCell18.TextFormatString = "{0:n2}";
             this.xrTableCell18.Weight = 0.10521170643758374D;
             // 
             // rptWtpPlantCostDetails

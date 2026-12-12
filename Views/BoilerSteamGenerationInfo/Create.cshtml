@@ -11,6 +11,16 @@
         ?? new List<string>();
 
     var nextAvailableTime = ViewBag.NextAvailableTime as string ?? "";
+
+    // Centralized fuel options so all three dropdowns stay in sync.
+    var fuelOptions = new List<string>
+    {
+        "NG",
+        "CNG",
+        "LPG",
+        "DIESEL",
+        "NG+CNG Mixing"
+    };
 }
 
 <link href="~/css/boilersteamgeneration.css"
@@ -259,22 +269,12 @@
                                                 Select
                                             </option>
 
-                                            <option value="NG">
-                                                NG
-                                            </option>
-
-                                            <option value="CNG">
-                                                CNG
-                                            </option>
-
-                                            <option value="LPG">
-                                                LPG
-                                            </option>
-
-                                            <option value="DIESEL">
-                                                DIESEL
-                                            </option>
-                                            <option value="NG+CNG Mixing">NG+CNG Mixing</option>
+                                            @foreach (var fuel in fuelOptions)
+                                            {
+                                                <option value="@fuel">
+                                                    @fuel
+                                                </option>
+                                            }
 
                                         </select>
 
@@ -310,24 +310,12 @@
                                                 Select
                                             </option>
 
-                                            <option value="NG">
-                                                NG
-                                            </option>
-
-                                            <option value="CNG">
-                                                CNG
-                                            </option>
-
-                                            <option value="LPG">
-                                                LPG
-                                            </option>
-
-                                            <option value="DIESEL">
-                                                DIESEL
-                                            </option>
-                                            <option value="DIESEL">
-                                                NG+CNG Mixing
-                                            </option>
+                                            @foreach (var fuel in fuelOptions)
+                                            {
+                                                <option value="@fuel">
+                                                    @fuel
+                                                </option>
+                                            }
 
                                         </select>
 
@@ -363,24 +351,12 @@
                                                 Select
                                             </option>
 
-                                            <option value="NG">
-                                                NG
-                                            </option>
-
-                                            <option value="CNG">
-                                                CNG
-                                            </option>
-
-                                            <option value="LPG">
-                                                LPG
-                                            </option>
-
-                                            <option value="DIESEL">
-                                                DIESEL
-                                            </option>
-                                            <option value="DIESEL">
-                                                NG+CNG Mixing
-                                            </option>
+                                            @foreach (var fuel in fuelOptions)
+                                            {
+                                                <option value="@fuel">
+                                                    @fuel
+                                                </option>
+                                            }
 
                                         </select>
 

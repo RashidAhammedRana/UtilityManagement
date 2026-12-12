@@ -5,6 +5,7 @@
     // =========================================================
 
     const START_HOUR = 6;
+
     const TOTAL_SLOTS = 24;
 
 
@@ -12,7 +13,8 @@
     // SERVER CONFIG
     // =========================================================
 
-    const config = window.boilerSteamConfig || {};
+    const config =
+        window.boilerSteamConfig || {};
 
     const currentCompany =
         config.currentCompany || "";
@@ -155,6 +157,11 @@
 
     // =========================================================
     // FUEL OPTIONS
+    //
+    // IMPORTANT:
+    // Keep this list in sync with the <select> options in
+    // Create.cshtml. Both are the source of truth for the
+    // temporary list table and the input row dropdowns.
     // =========================================================
 
     const fuelOptions = [
@@ -162,7 +169,8 @@
         "NG",
         "CNG",
         "LPG",
-        "DIESEL"
+        "DIESEL",
+        "NG+CNG Mixing"
 
     ];
 
@@ -973,6 +981,11 @@
 
     // =========================================================
     // CREATE FUEL CELL
+    //
+    // Renders a <select> for the temporary list row using the
+    // shared `fuelOptions` array. This guarantees "NG+CNG Mixing"
+    // is displayed in the list table exactly as selected in
+    // the input row.
     // =========================================================
 
     function createFuelCell(
@@ -2054,6 +2067,11 @@
     console.log(
         "Next available:",
         nextAvailableTime
+    );
+
+    console.log(
+        "Fuel options:",
+        fuelOptions
     );
 
 });

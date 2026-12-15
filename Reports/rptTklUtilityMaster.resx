@@ -357,6 +357,136 @@ IsNull([EPC_GRAND_TOTAL_COST], 0) +
 IsNull([CR01_TOTAL_COST], 0) +
 IsNull([CR02_TOTAL_COST], 0)</value>
   </data>
+  <data name="xrTableCell1474.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif(IsNull([NG01_E_GENERATION], 0) != 0
+        AND IsNull([NG01_TOTAL], 0) != 0, 1, 0)) = 0,
+    0,
+    Sum(Iif(
+        IsNull([NG01_E_GENERATION], 0) != 0
+        AND IsNull([NG01_TOTAL], 0) != 0,
+        [NG01_TOTAL] / [NG01_E_GENERATION],
+        0
+    ))
+    /
+    Sum(Iif(
+        IsNull([NG01_E_GENERATION], 0) != 0
+        AND IsNull([NG01_TOTAL], 0) != 0,
+        1, 0
+    ))
+)
+</value>
+  </data>
+  <data name="xrTableCell1490.ExpressionBindings" xml:space="preserve">
+    <value>(Sum(Iif([NG02_TOTAL] != 0, [NG02_TOTAL], 0))
+    /
+    Iif(
+        Sum(Iif([NG02_TOTAL] != 0, 1, 0)) == 0,
+        1,
+        Sum(Iif([NG02_TOTAL] != 0, 1, 0))
+    )
+)
+/
+(
+    Sum(Iif([NG02_E_GENERATION] != 0, [NG02_E_GENERATION], 0))
+    /
+    Iif(
+        Sum(Iif([NG02_E_GENERATION] != 0, 1, 0)) == 0,
+        1,
+        Sum(Iif([NG02_E_GENERATION] != 0, 1, 0))
+    )
+)
+</value>
+  </data>
+  <data name="xrTableCell1506.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([NG03_E_GENERATION] != 0 AND [NG03_TOTAL] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif(
+        [NG03_E_GENERATION] != 0 AND [NG03_TOTAL] != 0,
+        [NG03_TOTAL] / [NG03_E_GENERATION],
+        0
+    )) /
+    Sum(Iif(
+        [NG03_E_GENERATION] != 0 AND [NG03_TOTAL] != 0,
+        1,
+        0
+    ))
+)
+</value>
+  </data>
+  <data name="xrTableCell1523.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    sumSum(IsNull([DGR02_RUNNING_HR], 0)) == 0,
+    0,
+    IsNull(
+        sumSum(IsNull([DGR02_DIESEL_CONSUMPTION_LTR], 0))
+        /
+        sumSum(IsNull([DGR02_RUNNING_HR], 0)),
+        0
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1524.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    sumSum(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0)) == 0,
+    0,
+    IsNull(
+        sumSum(IsNull([DGR02_DIESEL_CONSUMPTION_LTR], 0))
+        /
+        sumSum(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0)),
+        0
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1532.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    sumSum(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0)) == 0,
+    0,
+    IsNull(
+        sumSum(IsNull([DGR02_TOTAL], 0))
+        /
+        sumSum(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0)),
+        0
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1536.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    sumSum(IsNull([DGR03_RUNNING_HR], 0)) == 0,
+    0,
+    IsNull(
+        sumSum(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0))
+        /
+        sumSum(IsNull([DGR03_RUNNING_HR], 0)),
+        0
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1537.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    sumSum(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0)) == 0,
+    0,
+    IsNull(
+        sumSum(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0))
+        /
+        sumSum(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0)),
+        0
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1545.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    sumSum(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0)) == 0,
+    0,
+    IsNull(
+        sumSum(IsNull([DGR03_TOTAL], 0))
+        /
+        sumSum(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0)),
+        0
+    )
+)</value>
+  </data>
   <data name="xrTableCell1756.ExpressionBindings" xml:space="preserve">
     <value>sumSum(Iif(
     (
@@ -588,6 +718,45 @@ IsNull([EPC_GRAND_TOTAL_COST], 0) +
 IsNull([CR01_TOTAL_COST], 0) +
 IsNull([CR02_TOTAL_COST], 0))</value>
   </data>
+  <data name="xrTableCell1101.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([REB_TOTAL] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([REB_TOTAL] != 0, [REB_TOTAL], 0)) /
+    Sum(Iif([REB_TOTAL] != 0, 1, 0))
+)/
+Iif(
+    Sum(Iif([REB_ELEC_GEN] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([REB_ELEC_GEN] != 0, [REB_ELEC_GEN], 0)) /
+    Sum(Iif([REB_ELEC_GEN] != 0, 1, 0))
+)
+
+</value>
+  </data>
+  <data name="xrTableCell1107.ExpressionBindings" xml:space="preserve">
+    <value>(Iif(
+        Sum(Iif([NG01_CONSUMPTION_M] != 0, 1, 0)) == 0,
+        0,
+        Sum(Iif([NG01_CONSUMPTION_M] != 0, [NG01_CONSUMPTION_M], 0))
+        / Sum(Iif([NG01_CONSUMPTION_M] != 0, 1, 0))
+    )
+    +
+    Iif(
+        Sum(Iif([NG01_CNG_CONSUMPTION] != 0, 1, 0)) == 0,
+        0,
+        Sum(Iif([NG01_CNG_CONSUMPTION] != 0, [NG01_CNG_CONSUMPTION], 0))
+        / Sum(Iif([NG01_CNG_CONSUMPTION] != 0, 1, 0))
+    )
+)
+/
+Iif(
+    Sum(Iif([NG01_E_GENERATION] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([NG01_E_GENERATION] != 0, [NG01_E_GENERATION], 0))
+    / Sum(Iif([NG01_E_GENERATION] != 0, 1, 0))
+)</value>
+  </data>
   <data name="xrTableCell1117.ExpressionBindings" xml:space="preserve">
     <value>Iif(
     Sum(Iif(IsNull([NG01_E_GENERATION], 0) != 0
@@ -608,19 +777,23 @@ IsNull([CR02_TOTAL_COST], 0))</value>
 )</value>
   </data>
   <data name="xrTableCell1133.ExpressionBindings" xml:space="preserve">
-    <value>Iif(
-    Sum(Iif([NG02_E_GENERATION] != 0 AND [NG02_TOTAL] != 0, 1, 0)) == 0,
-    0,
-    Sum(Iif(
-        [NG02_E_GENERATION] != 0 AND [NG02_TOTAL] != 0,
-        [NG02_TOTAL] / [NG02_E_GENERATION],
-        0
-    )) /
-    Sum(Iif(
-        [NG02_E_GENERATION] != 0 AND [NG02_TOTAL] != 0,
+    <value>(Sum(Iif([NG02_TOTAL] != 0, [NG02_TOTAL], 0))
+    /
+    Iif(
+        Sum(Iif([NG02_TOTAL] != 0, 1, 0)) == 0,
         1,
-        0
-    ))
+        Sum(Iif([NG02_TOTAL] != 0, 1, 0))
+    )
+)
+/
+(
+    Sum(Iif([NG02_E_GENERATION] != 0, [NG02_E_GENERATION], 0))
+    /
+    Iif(
+        Sum(Iif([NG02_E_GENERATION] != 0, 1, 0)) == 0,
+        1,
+        Sum(Iif([NG02_E_GENERATION] != 0, 1, 0))
+    )
 )</value>
   </data>
   <data name="xrTableCell1149.ExpressionBindings" xml:space="preserve">
@@ -662,23 +835,43 @@ IsNull([CR02_TOTAL_COST], 0))</value>
 </value>
   </data>
   <data name="xrTableCell1153.ExpressionBindings" xml:space="preserve">
-    <value>Iif(
-    Sum(Iif([DGR01_DIESEL_CONSUMPTION_HR] != 0, 1, 0)) == 0,
-    0,
-    Sum(Iif([DGR01_DIESEL_CONSUMPTION_HR] != 0, [DGR01_DIESEL_CONSUMPTION_HR], 0)) /
-    Sum(Iif([DGR01_DIESEL_CONSUMPTION_HR] != 0, 1, 0))
+    <value>IsNull(
+    Iif(
+        Sum(Iif([DGR01_DIESEL_CONSUMPTION_LTR] != 0, 1, 0)) == 0,
+        0,
+        Sum(Iif([DGR01_DIESEL_CONSUMPTION_LTR] != 0, [DGR01_DIESEL_CONSUMPTION_LTR], 0)) /
+        Sum(Iif([DGR01_DIESEL_CONSUMPTION_LTR] != 0, 1, 0))
+    )
+    /
+    Iif(
+        Sum(Iif([DGR01_RUNNING_HR] != 0, 1, 0)) == 0,
+        0,
+        Sum(Iif([DGR01_RUNNING_HR] != 0, [DGR01_RUNNING_HR], 0)) /
+        Sum(Iif([DGR01_RUNNING_HR] != 0, 1, 0))
+    ),
+    0
 )
+
+
 
 
 </value>
   </data>
   <data name="xrTableCell1154.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([DGR01_DIESEL_CONSUMPTION_KWH] != 0, 1, 0)) == 0,
+    Sum(Iif([DGR01_DIESEL_CONSUMPTION_LTR] != 0, 1, 0)) == 0,
     0,
-    Sum(Iif([DGR01_DIESEL_CONSUMPTION_KWH] != 0, [DGR01_DIESEL_CONSUMPTION_KWH], 0)) /
-    Sum(Iif([DGR01_DIESEL_CONSUMPTION_KWH] != 0, 1, 0))
+    Sum(Iif([DGR01_DIESEL_CONSUMPTION_LTR] != 0, [DGR01_DIESEL_CONSUMPTION_LTR], 0)) /
+    Sum(Iif([DGR01_DIESEL_CONSUMPTION_LTR] != 0, 1, 0))
 )
+/
+Iif(
+    Sum(Iif([DGR01_ELECTRICITY_GENERATION_KWH] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([DGR01_ELECTRICITY_GENERATION_KWH] != 0, [DGR01_ELECTRICITY_GENERATION_KWH], 0)) /
+    Sum(Iif([DGR01_ELECTRICITY_GENERATION_KWH] != 0, 1, 0))
+)
+
 
 
 </value>
@@ -701,6 +894,28 @@ IsNull([CR02_TOTAL_COST], 0))</value>
     Sum(Iif([DGR01_OTHERS_CONSUMABLE] != 0, [DGR01_OTHERS_CONSUMABLE], 0)) /
     Sum(Iif([DGR01_OTHERS_CONSUMABLE] != 0, 1, 0))
 )
+
+
+</value>
+  </data>
+  <data name="xrTableCell1162.ExpressionBindings" xml:space="preserve">
+    <value>IsNull(
+    Iif(
+        Sum(Iif([DGR01_TOTAL] != 0, 1, 0)) == 0,
+        0,
+        Sum(Iif([DGR01_TOTAL] != 0, [DGR01_TOTAL], 0)) /
+        Sum(Iif([DGR01_TOTAL] != 0, 1, 0))
+    )
+    /
+    Iif(
+        Sum(Iif([DGR01_ELECTRICITY_GENERATION_KWH] != 0, 1, 0)) == 0,
+        0,
+        Sum(Iif([DGR01_ELECTRICITY_GENERATION_KWH] != 0, [DGR01_ELECTRICITY_GENERATION_KWH], 0)) /
+        Sum(Iif([DGR01_ELECTRICITY_GENERATION_KWH] != 0, 1, 0))
+    ),
+    0
+)
+
 
 
 </value>
@@ -729,25 +944,56 @@ IsNull([CR02_TOTAL_COST], 0))</value>
   </data>
   <data name="xrTableCell1166.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([DGR02_DIESEL_CONSUMPTION_HR] != 0, 1, 0)) == 0,
+    Sum(Iif(IsNull([DGR02_RUNNING_HR], 0) != 0, 1, 0)) == 0,
     0,
-    Sum(Iif([DGR02_DIESEL_CONSUMPTION_HR] != 0, [DGR02_DIESEL_CONSUMPTION_HR], 0)) /
-    Sum(Iif([DGR02_DIESEL_CONSUMPTION_HR] != 0, 1, 0))
+    IsNull(
+        (
+            Sum(Iif(IsNull([DGR02_DIESEL_CONSUMPTION_LTR], 0) != 0,
+                [DGR02_DIESEL_CONSUMPTION_LTR], 0))
+            /
+            Sum(Iif(IsNull([DGR02_DIESEL_CONSUMPTION_LTR], 0) != 0, 1, 0))
+        )
+        /
+        (
+            Sum(Iif(IsNull([DGR02_RUNNING_HR], 0) != 0,
+                [DGR02_RUNNING_HR], 0))
+            /
+            Sum(Iif(IsNull([DGR02_RUNNING_HR], 0) != 0, 1, 0))
+        ),
+        0
+    )
 )
+
+
 
 
 </value>
   </data>
   <data name="xrTableCell1167.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([DGR02_DIESEL_CONSUMPTION_KWH] != 0, 1, 0)) == 0,
+    sumSum(Iif(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0)) == 0,
     0,
-    Sum(Iif([DGR02_DIESEL_CONSUMPTION_KWH] != 0, [DGR02_DIESEL_CONSUMPTION_KWH], 0)) /
-    Sum(Iif([DGR02_DIESEL_CONSUMPTION_KWH] != 0, 1, 0))
-)
-
-
-</value>
+    IsNull(
+        (
+            sumSum(Iif(IsNull([DGR02_DIESEL_CONSUMPTION_LTR], 0) != 0,
+                [DGR02_DIESEL_CONSUMPTION_LTR], 0))
+            /
+            Iif(
+                sumSum(Iif(IsNull([DGR02_DIESEL_CONSUMPTION_LTR], 0) != 0, 1, 0)) == 0,
+                1,
+                sumSum(Iif(IsNull([DGR02_DIESEL_CONSUMPTION_LTR], 0) != 0, 1, 0))
+            )
+        )
+        /
+        (
+            sumSum(Iif(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0) != 0,
+                [DGR02_ELECTRICITY_GENERATION_KWH], 0))
+            /
+            sumSum(Iif(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0))
+        ),
+        0
+    )
+)</value>
   </data>
   <data name="xrTableCell1168.ExpressionBindings" xml:space="preserve">
     <value>Iif(
@@ -770,6 +1016,32 @@ IsNull([CR02_TOTAL_COST], 0))</value>
 
 
 </value>
+  </data>
+  <data name="xrTableCell1175.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0)) == 0,
+    0,
+    IsNull(
+        (
+            Sum(Iif(IsNull([DGR02_TOTAL], 0) != 0,
+                [DGR02_TOTAL], 0))
+            /
+            Iif(
+                Sum(Iif(IsNull([DGR02_TOTAL], 0) != 0, 1, 0)) == 0,
+                1,
+                Sum(Iif(IsNull([DGR02_TOTAL], 0) != 0, 1, 0))
+            )
+        )
+        /
+        (
+            Sum(Iif(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0) != 0,
+                [DGR02_ELECTRICITY_GENERATION_KWH], 0))
+            /
+            Sum(Iif(IsNull([DGR02_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0))
+        ),
+        0
+    )
+)</value>
   </data>
   <data name="xrTableCell1176.ExpressionBindings" xml:space="preserve">
     <value>Iif(
@@ -795,25 +1067,55 @@ IsNull([CR02_TOTAL_COST], 0))</value>
   </data>
   <data name="xrTableCell1179.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([DGR03_DIESEL_CONSUMPTION_HR] != 0, 1, 0)) == 0,
+    Sum(Iif(IsNull([DGR03_RUNNING_HR], 0) != 0, 1, 0)) == 0,
     0,
-    Sum(Iif([DGR03_DIESEL_CONSUMPTION_HR] != 0, [DGR03_DIESEL_CONSUMPTION_HR], 0)) /
-    Sum(Iif([DGR03_DIESEL_CONSUMPTION_HR] != 0, 1, 0))
-)
-
-
-</value>
+    IsNull(
+        (
+            Sum(Iif(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0) != 0,
+                [DGR03_DIESEL_CONSUMPTION_LTR], 0))
+            /
+            Iif(
+                Sum(Iif(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0) != 0, 1, 0)) == 0,
+                1,
+                Sum(Iif(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0) != 0, 1, 0))
+            )
+        )
+        /
+        (
+            Sum(Iif(IsNull([DGR03_RUNNING_HR], 0) != 0,
+                [DGR03_RUNNING_HR], 0))
+            /
+            Sum(Iif(IsNull([DGR03_RUNNING_HR], 0) != 0, 1, 0))
+        ),
+        0
+    )
+)</value>
   </data>
   <data name="xrTableCell1180.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([DGR03_DIESEL_CONSUMPTION_KWH] != 0, 1, 0)) == 0,
+    sumSum(Iif(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0)) == 0,
     0,
-    Sum(Iif([DGR03_DIESEL_CONSUMPTION_KWH] != 0, [DGR03_DIESEL_CONSUMPTION_KWH], 0)) /
-    Sum(Iif([DGR03_DIESEL_CONSUMPTION_KWH] != 0, 1, 0))
-)
-
-
-</value>
+    IsNull(
+        (
+            sumSum(Iif(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0) != 0,
+                [DGR03_DIESEL_CONSUMPTION_LTR], 0))
+            /
+            Iif(
+                sumSum(Iif(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0) != 0, 1, 0)) == 0,
+                1,
+                sumSum(Iif(IsNull([DGR03_DIESEL_CONSUMPTION_LTR], 0) != 0, 1, 0))
+            )
+        )
+        /
+        (
+            sumSum(Iif(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0) != 0,
+                [DGR03_ELECTRICITY_GENERATION_KWH], 0))
+            /
+            sumSum(Iif(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0))
+        ),
+        0
+    )
+)</value>
   </data>
   <data name="xrTableCell1181.ExpressionBindings" xml:space="preserve">
     <value>Iif(
@@ -836,6 +1138,32 @@ IsNull([CR02_TOTAL_COST], 0))</value>
 
 
 </value>
+  </data>
+  <data name="xrTableCell1188.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0)) == 0,
+    0,
+    IsNull(
+        (
+            Sum(Iif(IsNull([DGR03_TOTAL], 0) != 0,
+                [DGR03_TOTAL], 0))
+            /
+            Iif(
+                Sum(Iif(IsNull([DGR03_TOTAL], 0) != 0, 1, 0)) == 0,
+                1,
+                Sum(Iif(IsNull([DGR03_TOTAL], 0) != 0, 1, 0))
+            )
+        )
+        /
+        (
+            Sum(Iif(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0) != 0,
+                [DGR03_ELECTRICITY_GENERATION_KWH], 0))
+            /
+            Sum(Iif(IsNull([DGR03_ELECTRICITY_GENERATION_KWH], 0) != 0, 1, 0))
+        ),
+        0
+    )
+)</value>
   </data>
   <data name="xrTableCell1189.ExpressionBindings" xml:space="preserve">
     <value>Iif(

@@ -487,6 +487,17 @@ IsNull([CR02_TOTAL_COST], 0)</value>
     )
 )</value>
   </data>
+  <data name="xrTableCell1597.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    IsNull(sumSum([BLR02_CNG_RH])) OR sumSum([BLR02_CNG_RH]) == 0,
+    0,
+    Iif(
+        IsNull(sumSum([BLR02_CNG_CON_M])),
+        0,
+        sumSum([BLR02_CNG_CON_M]) / sumSum([BLR02_CNG_RH])
+    )
+)</value>
+  </data>
   <data name="xrTableCell1756.ExpressionBindings" xml:space="preserve">
     <value>sumSum(Iif(
     (
@@ -1178,36 +1189,314 @@ Iif(
   </data>
   <data name="xrTableCell1193.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([SOLAR_PER_UNIT_GEN_COST] != 0, 1, 0)) == 0,
+    Sum(Iif([SOLAR_TOTAL_COST] != 0, 1, 0)) == 0,
     0,
-    Sum(Iif([SOLAR_PER_UNIT_GEN_COST] != 0, [SOLAR_PER_UNIT_GEN_COST], 0)) /
-    Sum(Iif([SOLAR_PER_UNIT_GEN_COST] != 0, 1, 0))
+    Sum(Iif([SOLAR_TOTAL_COST] != 0, [SOLAR_TOTAL_COST], 0)) /
+    Sum(Iif([SOLAR_TOTAL_COST] != 0, 1, 0))
+)
+/Iif(
+    Sum(Iif([SOLAR_GENERATION_KWH] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([SOLAR_GENERATION_KWH] != 0, [SOLAR_GENERATION_KWH], 0)) /
+    Sum(Iif([SOLAR_GENERATION_KWH] != 0, 1, 0))
+)</value>
+  </data>
+  <data name="xrTableCell1197.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([GGRR_NG_TK] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([GGRR_NG_TK] != 0, [GGRR_NG_TK], 0)) /
+    Sum(Iif([GGRR_NG_TK]!= 0, 1, 0))
+)
+/
+Iif(
+    Sum(Iif([GGRR_TOAL_RH]!= 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([GGRR_TOAL_RH] != 0, [GGRR_TOAL_RH], 0)) /
+    Sum(Iif([GGRR_TOAL_RH] != 0, 1, 0))
+)
+
+
+
+</value>
+  </data>
+  <data name="xrTableCell1198.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([GGRR_NG_CONSUMPTION] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([GGRR_NG_CONSUMPTION] != 0, [GGRR_NG_CONSUMPTION], 0)) /
+    Sum(Iif([GGRR_NG_CONSUMPTION] != 0, 1, 0))
+)
+/
+Iif(
+    Sum(Iif([GGRR_TOAL_RH]!= 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([GGRR_TOAL_RH] != 0, [GGRR_TOAL_RH], 0)) /
+    Sum(Iif([GGRR_TOAL_RH] != 0, 1, 0))
+)
+
+</value>
+  </data>
+  <data name="xrTableCell1202.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BRR_NG_TK] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BRR_NG_TK] != 0, [BRR_NG_TK], 0)) /
+    Sum(Iif([BRR_NG_TK] != 0, 1, 0))
+)
+/
+Iif(
+    Sum(Iif([BRR_TOAL_RH] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BRR_TOAL_RH]!= 0, [BRR_TOAL_RH], 0)) /
+    Sum(Iif([BRR_TOAL_RH] != 0, 1, 0))
+)
+
+
+
+
+</value>
+  </data>
+  <data name="xrTableCell1203.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BRR_NG_CONSUMPTION] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BRR_NG_CONSUMPTION] != 0, [BRR_NG_CONSUMPTION], 0)) /
+    Sum(Iif([BRR_NG_CONSUMPTION] != 0, 1, 0))
+)
+/
+Iif(
+    Sum(Iif([BRR_TOAL_RH] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BRR_TOAL_RH]!= 0, [BRR_TOAL_RH], 0)) /
+    Sum(Iif([BRR_TOAL_RH] != 0, 1, 0))
+)
+
+
+
+
+</value>
+  </data>
+  <data name="xrTableCell1206.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BLR01_DSL_RH] != 0, 1, 0)) == 0,
+    0,
+    IsNull(
+        (
+            Sum(Iif([BLR01_DSL_CON_LTR] != 0, [BLR01_DSL_CON_LTR], 0)) /
+            Iif(Sum(Iif([BLR01_DSL_CON_LTR] != 0, 1, 0)) == 0, 1,
+                Sum(Iif([BLR01_DSL_CON_LTR] != 0, 1, 0)))
+        )
+        /
+        (
+            Sum(Iif([BLR01_DSL_RH] != 0, [BLR01_DSL_RH], 0)) /
+            Sum(Iif([BLR01_DSL_RH] != 0, 1, 0))
+        ),
+        0
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1209.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BLR01_NG_CON_M] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BLR01_NG_CON_M] != 0, [BLR01_NG_CON_M], 0)) /
+    Sum(Iif([BLR01_NG_CON_M] != 0, 1, 0))
+)
+/
+Iif(
+    Sum(Iif([BLR01_NG_RH] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BLR01_NG_RH] != 0, [BLR01_NG_RH], 0)) /
+    Sum(Iif([BLR01_NG_RH] != 0, 1, 0))
+)
+
+</value>
+  </data>
+  <data name="xrTableCell1212.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    IsNull(
+        (
+            Sum(Iif([BLR01_CNG_CON_M] != 0, [BLR01_CNG_CON_M], 0)) /
+            Sum(Iif([BLR01_CNG_CON_M] != 0, 1, 0))
+        )
+        /
+        (
+            Sum(Iif([BLR01_CNG_RH] != 0, [BLR01_CNG_RH], 0)) /
+            Sum(Iif([BLR01_CNG_RH] != 0, 1, 0))
+        )
+    ),
+    0,
+    Iif(
+        Sum(Iif([BLR01_CNG_CON_M] != 0, 1, 0)) == 0 OR
+        Sum(Iif([BLR01_CNG_RH] != 0, 1, 0)) == 0,
+        0,
+        (
+            Sum(Iif([BLR01_CNG_CON_M] != 0, [BLR01_CNG_CON_M], 0)) /
+            Sum(Iif([BLR01_CNG_CON_M] != 0, 1, 0))
+        )
+        /
+        (
+            Sum(Iif([BLR01_CNG_RH] != 0, [BLR01_CNG_RH], 0)) /
+            Sum(Iif([BLR01_CNG_RH] != 0, 1, 0))
+        )
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1219.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BLR01_TOTAL_RH] != 0, 1, 0)) == 0,
+    0,
+    IsNull(
+        (
+            Sum(Iif([BLR01_STAEM_GEN_KG] != 0, [BLR01_STAEM_GEN_KG], 0)) /
+            Iif(
+                Sum(Iif([BLR01_STAEM_GEN_KG] != 0, 1, 0)) == 0,
+                1,
+                Sum(Iif([BLR01_STAEM_GEN_KG] != 0, 1, 0))
+            )
+        )
+        /
+        (
+            Sum(Iif([BLR01_TOTAL_RH] != 0, [BLR01_TOTAL_RH], 0)) /
+            Sum(Iif([BLR01_TOTAL_RH] != 0, 1, 0))
+        ),
+        0
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1231.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    IsNull([BLR01_TOTAL]) OR IsNull([BLR01_STAEM_GEN_KG]),
+    0,
+    Iif(
+        Sum(Iif([BLR01_STAEM_GEN_KG] != 0, 1, 0)) == 0,
+        0,
+        (
+            Sum(Iif([BLR01_TOTAL] != 0, [BLR01_TOTAL], 0)) /
+            Iif(Sum(Iif([BLR01_TOTAL] != 0, 1, 0)) == 0, 1,
+                Sum(Iif([BLR01_TOTAL] != 0, 1, 0)))
+        )
+        /
+        (
+            Sum(Iif([BLR01_STAEM_GEN_KG] != 0, [BLR01_STAEM_GEN_KG], 0)) /
+            Sum(Iif([BLR01_STAEM_GEN_KG] != 0, 1, 0))
+        )
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1234.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BLR02_DSL_RH] != 0, 1, 0)) == 0,
+    0,
+    IsNull(
+        (
+            Sum(Iif([BLR02_DSL_CON_LTR] != 0, [BLR02_DSL_CON_LTR], 0)) /
+            Iif(Sum(Iif([BLR02_DSL_CON_LTR] != 0, 1, 0)) == 0, 1,
+                Sum(Iif([BLR02_DSL_CON_LTR] != 0, 1, 0)))
+        )
+        /
+        (
+            Sum(Iif([BLR02_DSL_RH] != 0, [BLR02_DSL_RH], 0)) /
+            Sum(Iif([BLR02_DSL_RH] != 0, 1, 0))
+        ),
+        0
+    )
+)
+</value>
+  </data>
+  <data name="xrTableCell1237.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BLR02_NG_CON_M] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BLR02_NG_CON_M] != 0, [BLR02_NG_CON_M], 0)) /
+    Sum(Iif([BLR02_NG_CON_M] != 0, 1, 0))
+)
+/
+Iif(
+    Sum(Iif([BLR02_NG_RH] != 0, 1, 0)) == 0,
+    0,
+    Sum(Iif([BLR02_NG_RH] != 0, [BLR02_NG_RH], 0)) /
+    Sum(Iif([BLR02_NG_RH] != 0, 1, 0))
 )
 
 
 </value>
   </data>
-  <data name="xrTableCell1231.ExpressionBindings" xml:space="preserve">
+  <data name="xrTableCell1240.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([BLR01_TK_KG_STEAM_GEN_COST] != 0, 1, 0)) == 0,
+    Sum(Iif(IsNull([BLR02_CNG_CON_M]) OR [BLR02_CNG_CON_M] == 0, 0, 1)) == 0 OR
+    Sum(Iif(IsNull([BLR02_CNG_RH]) OR [BLR02_CNG_RH] == 0, 0, 1)) == 0,
     0,
-    Sum(Iif([BLR01_TK_KG_STEAM_GEN_COST] != 0, [BLR01_TK_KG_STEAM_GEN_COST], 0)) /
-    Sum(Iif([BLR01_TK_KG_STEAM_GEN_COST] != 0, 1, 0))
+    (
+        Sum(Iif(IsNull([BLR02_CNG_CON_M]), 0, [BLR02_CNG_CON_M])) /
+        Sum(Iif(IsNull([BLR02_CNG_CON_M]) OR [BLR02_CNG_CON_M] == 0, 0, 1))
+    )
+    /
+    (
+        Sum(Iif(IsNull([BLR02_CNG_RH]), 0, [BLR02_CNG_RH])) /
+        Sum(Iif(IsNull([BLR02_CNG_RH]) OR [BLR02_CNG_RH] == 0, 0, 1))
+    )
+)</value>
+  </data>
+  <data name="xrTableCell1247.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    Sum(Iif([BLR02_TOTAL_RH] != 0, 1, 0)) == 0,
+    0,
+    IsNull(
+        (
+            Sum(Iif([BLR02_STAEM_GEN_KG] != 0, [BLR02_STAEM_GEN_KG], 0)) /
+            Iif(
+                Sum(Iif([BLR02_STAEM_GEN_KG] != 0, 1, 0)) == 0,
+                1,
+                Sum(Iif([BLR02_STAEM_GEN_KG] != 0, 1, 0))
+            )
+        )
+        /
+        (
+            Sum(Iif([BLR02_TOTAL_RH] != 0, [BLR02_TOTAL_RH], 0)) /
+            Sum(Iif([BLR02_TOTAL_RH] != 0, 1, 0))
+        ),
+        0
+    )
 )
-
-
 </value>
   </data>
   <data name="xrTableCell1259.ExpressionBindings" xml:space="preserve">
     <value>Iif(
-    Sum(Iif([BLR02_TK_KG_STEAM_GEN_COST] != 0, 1, 0)) == 0,
+    IsNull([BLR02_TOTAL]) OR IsNull([BLR02_STAEM_GEN_KG]),
     0,
-    Sum(Iif([BLR02_TK_KG_STEAM_GEN_COST] != 0, [BLR02_TK_KG_STEAM_GEN_COST], 0)) /
-    Sum(Iif([BLR02_TK_KG_STEAM_GEN_COST] != 0, 1, 0))
+    Iif(
+        Sum(Iif([BLR02_STAEM_GEN_KG] != 0, 1, 0)) == 0,
+        0,
+        (
+            Sum(Iif([BLR02_TOTAL] != 0, [BLR02_TOTAL], 0)) /
+            Iif(Sum(Iif([BLR02_TOTAL] != 0, 1, 0)) == 0, 1,
+                Sum(Iif([BLR02_TOTAL] != 0, 1, 0)))
+        )
+        /
+        (
+            Sum(Iif([BLR02_STAEM_GEN_KG] != 0, [BLR02_STAEM_GEN_KG], 0)) /
+            Sum(Iif([BLR02_STAEM_GEN_KG] != 0, 1, 0))
+        )
+    )
 )
-
-
 </value>
+  </data>
+  <data name="xrTableCell1268.ExpressionBindings" xml:space="preserve">
+    <value>Iif(
+    IsNull(
+        Sum(Iif([BLR03_CNG_M_HR] != 0, [BLR03_CNG_M_HR], 0)) /
+        Sum(Iif([BLR03_CNG_M_HR] != 0, 1, 0))
+    ),
+    0,
+    Iif(
+        Sum(Iif([BLR03_CNG_M_HR] != 0, 1, 0)) == 0,
+        0,
+        Sum(Iif([BLR03_CNG_M_HR] != 0, [BLR03_CNG_M_HR], 0)) /
+        Sum(Iif([BLR03_CNG_M_HR] != 0, 1, 0))
+    )
+)</value>
   </data>
   <data name="xrTableCell1287.ExpressionBindings" xml:space="preserve">
     <value>Iif(
